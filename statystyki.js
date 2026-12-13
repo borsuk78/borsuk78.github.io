@@ -3,7 +3,7 @@
 const BORSUK = {
   suby: 1973,
   live: 117,
-  wyswietlenia: 405 282,
+  wyswietlenia: 405282,
   rekord: 31,
   data: '14 grudnia 2026',
   historia: [
