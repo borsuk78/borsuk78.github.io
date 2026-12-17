@@ -1,11 +1,11 @@
 
 // ===== AKTUALIZUJ STATYSTYKI TUTAJ =====
 const BORSUK = {
-  suby: 2001,
+  suby: 2004,
   live: 118,
-  wyswietlenia: 412654,
+  wyswietlenia: 414240,
   rekord: 31,
-  data: '17 grudnia 2026',
+  data: '18 grudnia 2026',
   historia: [
     ['Lipiec 2026',1100,80],
     ['Sierpień 2026',1290,82],
