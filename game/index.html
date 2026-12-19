@@ -256,7 +256,7 @@ body.game-playing482 [data-game-privacy482]{visibility:hidden!important;pointer-
 #pirateRoot473 .pirateArrival486 canvas{display:block;width:100%;height:100%;max-width:none;max-height:none;object-fit:fill;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none}
 #pirateRoot473 [data-scene-skip]:focus-visible{outline:2px solid #ffdc91;outline-offset:3px}
 </style>
-<main><a href="https://borsuk78.github.io/">← Strona główna</a><h1>Borsuk78: The Game</h1><div id="installArea" style="margin:8px"><button id="installApp">Zainstaluj grę</button><small id="installHint" style="display:block" aria-live="polite"></small></div><small>Legenda zaginionych 6 zł • Powstanie Czosnkowego Imperium • 4.7.0 Beta 16</small><div id="hud"></div><small id="buildVersion" style="position:fixed;top:2px;right:5px;z-index:1000;pointer-events:none;color:#f5d477;font-size:10px">v4.7.0 Beta 16</small><button id="fullscreenGame" aria-pressed="false">⛶ Pełny ekran</button><div id="stage"><canvas id="c" width="1920" height="1008" aria-label="Platformówka Borsuk78"></canvas><div id="panel"></div></div><div id="controls"><div><button data-k="left">◀</button> <button data-k="right">▶</button></div><div><button data-k="dash" aria-label="Unik">»</button> <button data-k="jump" aria-label="Skok">↑</button> <button data-k="attack">⚔</button> <button data-k="fire" aria-label="Armata">🧈</button><button data-k="silk" aria-label="Rzuć pajęczą nić">🕸</button></div></div><div><button id="pause">Menu / pauza</button> <button id="shop">Sklep</button> <button id="inventory">🎒 Ekwipunek</button> <button id="badges">Odznaki</button> <button id="sound">Dźwięk: wł.</button></div><p id="notice" aria-live="polite"></p><section id="aboutGame" aria-labelledby="aboutGameTitle" style="max-width:760px;margin:28px auto 12px;text-align:left;line-height:1.6"><h2 id="aboutGameTitle">O grze Borsuk78: The Game</h2><p>Maślana to darmowa polska gra platformowa pixel art, w której walczysz z Czosnkowym Imperium. Kampania obejmuje 31 poziomów, walki z bossami, rozwój wyposażenia, wyprawy po Maślanych Morzach i sekretne krainy.</p><p>Graj w przeglądarce na komputerze lub telefonie, korzystając z klawiatury, sterowania dotykowego albo kontrolera. Grę można również zainstalować jako aplikację PWA.</p><p><a href="https://borsuk78.github.io/">Poznaj twórcę i społeczność Borsuk78</a>.</p></section></main><script src="/analytics.js"></script>
+<main><a href="https://borsuk78.github.io/">← Strona główna</a><h1>Borsuk78: The Game</h1><div id="installArea" style="margin:8px"><button id="installApp">Zainstaluj grę</button><small id="installHint" style="display:block" aria-live="polite"></small></div><small>Legenda zaginionych 6 zł • Powstanie Czosnkowego Imperium • 4.7.0 Beta 17</small><div id="hud"></div><small id="buildVersion" style="position:fixed;top:2px;right:5px;z-index:1000;pointer-events:none;color:#f5d477;font-size:10px">v4.7.0 Beta 17</small><button id="fullscreenGame" aria-pressed="false">⛶ Pełny ekran</button><div id="stage"><canvas id="c" width="1920" height="1008" aria-label="Platformówka Borsuk78"></canvas><div id="panel"></div></div><div id="controls"><div><button data-k="left">◀</button> <button data-k="right">▶</button></div><div><button data-k="dash" aria-label="Unik">»</button> <button data-k="jump" aria-label="Skok">↑</button> <button data-k="attack">⚔</button> <button data-k="fire" aria-label="Armata">🧈</button><button data-k="silk" aria-label="Rzuć pajęczą nić">🕸</button></div></div><div><button id="pause">Menu / pauza</button> <button id="shop">Sklep</button> <button id="inventory">🎒 Ekwipunek</button> <button id="badges">Odznaki</button> <button id="sound">Dźwięk: wł.</button></div><p id="notice" aria-live="polite"></p><section id="aboutGame" aria-labelledby="aboutGameTitle" style="max-width:760px;margin:28px auto 12px;text-align:left;line-height:1.6"><h2 id="aboutGameTitle">O grze Borsuk78: The Game</h2><p>Maślana to darmowa polska gra platformowa pixel art, w której walczysz z Czosnkowym Imperium. Kampania obejmuje 31 poziomów, walki z bossami, rozwój wyposażenia, wyprawy po Maślanych Morzach i sekretne krainy.</p><p>Graj w przeglądarce na komputerze lub telefonie, korzystając z klawiatury, sterowania dotykowego albo kontrolera. Grę można również zainstalować jako aplikację PWA.</p><p><a href="https://borsuk78.github.io/">Poznaj twórcę i społeczność Borsuk78</a>.</p></section></main><script src="/analytics.js"></script>
 <script>
 'use strict';const $=s=>document.querySelector(s),c=$('#c'),g=c.getContext('2d'),panel=$('#panel'),keys={},W=800,H=420;const stages=[['Maślana Polana','#375b58','#86a963','Witaj, Borsuku! Ktoś ukradł legendarne 6 zł. Ruszaj za śladami masła!'],['Jaskinia Bez Masła','#29263e','#8b79ae','Uważaj na kolce i latające czosnki. Ukryte masło czeka wysoko.'],['Lodowe Wzgórza','#33556e','#b6e0e7','Lód skrywa skarb. Nie daj się zamrozić!'],['Bagna Czosnku','#384b37','#9da54c','Czosnkowy strażnik pluje pociskami. Użyj uniku!'],['Maślana Kuźnia','#603b35','#e5a060','Kuźnia czosnkowej armii. Kup ulepszenia w sklepie.'],['Twierdza Zaginionej Monety','#382b48','#c5a16d','Czosnkowy generał strzeże drogi do skarbca.'],['Pustynia Grzanek','#785333','#f1c27a','Przeskakuj kolce i unikaj czosnkowych magów.'],['Las Ząbków','#294638','#87a96c','Latające ząbki patrolują las.'],['Kopalnia Masła','#514536','#f5d477','Zbierz zapasy przed oblężeniem.'],['Czosnkowa Cytadela','#49354e','#c5a5d6','Generał broni wejścia do pałacu.'],['Pałac Białego Ząbka','#39445b','#e6e1d4','Ostatnie zapasy przed królem.'],['Skarbiec 6 zł','#4b3038','#f5d477','Król Czosnku strzeże przejścia do katakumb!'],["Zapomniane Katakumby", "#343044", "#a99bb8", "Serca ukryte wysoko pomagają przetrwać."],["Wulkan Roztopionego Masła", "#843b2d", "#ffad54", "Przejdź po skalnych stopniach."],["Czosnkowe Laboratorium", "#254e50", "#75e0bd", "Uważaj na eksperymenty czosnków."],["Świątynia Masła", "#6d5835", "#ffe49a", "Strażnik świątyni nie odda klucza bez walki."],["Kraina Wiecznej Zimy", "#426b88", "#d8f6ff", "Szukaj serc na lodowych półkach."],["Podniebna Forteca", "#647ba4", "#e4d7ff", "Wspinaj się po bocznych stopniach."],["Otchłań Czosnku", "#39213e", "#e183b0", "Ostatnie zapasy przed finałem."],["Tron Maślanego Imperium", "#523b25", "#ffdf72", "Pokonaj cesarza i odzyskaj 6 zł!"],["Ruiny Maślanego Tronu","#443b36","#aa8d68","Unikaj spadających odłamków."],["Przeklęty Las","#203c32","#69ad79","Pnącza unieruchamiają bez obrażeń."],["Morze Roztopionego Masła","#773b22","#ffb54d","Wskakuj na platformy przed falami gorącego masła."],["Nekropolia Czosnków","#343044","#b7a4da","Duchy przywołuje wyłącznie Nekromanta."],["Kryształowe Jaskinie","#264b60","#73d9ef","Spadają sople; bezruch powoduje mróz."],["Mechaniczna Twierdza","#414954","#aab8c7","Ostrza przemierzają ziemię."],["Kraina Cieni","#28213e","#9978c5","Ciemność ogranicza widoczność."],["Piekielna Kuźnia","#633027","#f47b45","Ogień i boss Czosnkowy Kowal."],["Pęknięcie Rzeczywistości","#493354","#e890dc","Okresowo zanika grawitacja."],["Pałac Czosnkowego Cesarza","#51402c","#f5d477","Deszcz odłamków i Cesarz w sześciu fazach."]];const fresh=()=>({level:0,butter:0,hpUp:0,staminaUp:0,power:0,butterShieldLevel473:0,butterShieldActive473:0,butterShieldWait473:0,saveSchema:2,xp:0,rank:1,points:0,skills:{},loot:{},armor:"none",weapon:"classic",reputation:0,damageDone:0,broken:0,dashUp:0,ach:[],secrets:[],deaths:0,difficulty:'normal',won:false,ticks:0,kills:0,collected:0,picked:[],cannon:false,rate:0,damage:0,range:0,pierce:0,economy:0,blast:0,gear:[],skins:["classic"],skin:"classic",plus:0,chests:[],heartPicked:[],health:null,endurance:null});function profile465Copy(v){return JSON.parse(JSON.stringify(v))}
 const profile465Keys=['butter','butterShieldLevel473','butterShieldActive473','butterShieldWait473','hpUp','staminaUp','power','xp','rank','points','skills','loot','armor','weapon','reputation','damageDone','broken','dashUp','cannon','rate','damage','range','pierce','economy','blast','gear','blade','blades','curse','curses','alchemyEffects','health','endurance','kittyParcel','kittyTalked','popQuestDone','spiderContract','spiderMaps','xartiQuest','xartiRep','village'];
@@ -522,7 +522,7 @@ function difficultyName440(d){return ({easy:'Łatwy',normal:'Normalny',hard:'Tru
 function difficultyMenu440(){mode='difficulty';screen('Poziom trudności',hardcore?'HARDCORE • jedno serce, osobny zapis.':'Osobne wyposażenie i masło dla każdej trudności. Poziomy i statek są wspólne.',[...['easy','normal','hard','hell'].map(d=>[difficultyName440(d)+(s.difficulty===d?' ✓':''),()=>changeDifficulty465(d)]),[hardcore?'Wróć do zwykłej kampanii':'Włącz / kontynuuj Hardcore',()=>switchHardcore440(!hardcore)],['Wróć',menu]])}
 function switchHardcore440(on){if(dev||replay||challenge||training||voyage||village)return;if(!save())return;try{let key=on?'borsukHardcore440':'borsukGame05';let v=JSON.parse(localStorage.getItem(key)||'null');let ns={...fresh(),...(v||{})};let nc=Number(localStorage.getItem(on?'borsukHardcoreCompleted440':'borsukCompleted09'))||0;localStorage.setItem('borsukHardcoreActive440',on?'1':'0');hardcore=on;s=ns;if(!on){if(v)profile465Migrate(s);else s.profiles465={easy:profile465Extract(fresh())}}completed=Math.max(nc,s.level,s.won||s.plus>0?30:0);if(on)s.health=1;init();introPending=true;save();difficultyMenu440()}catch(e){notify('Nie udało się przełączyć zapisu.')}}
 function hardcoreDeath440(){let d=s.difficulty;voyage=null;village=null;travel421=null;completed=0;s=fresh();s.difficulty=d;s.health=1;Object.keys(keys).forEach(k=>keys[k]=false);try{localStorage.setItem('borsukHardcoreCompleted440','0')}catch{}init();introPending=true;save();mode='dead';screen('HARDCORE • koniec próby','Utracono jedyne życie. Zapis Hardcore został zresetowany. Zwykła kampania jest bez zmian.',[['Rozpocznij od poziomu 1',()=>{init();levelIntro()}],['Menu główne',menu]])}
-function menu(){if(typeof piratePanel482!=='undefined'&&piratePanel482){pirateOpenPanel482('menu');return;}if(voyage){seaPause();return}if(village){villagePause();return}legacyMenu();if(mode!=='menu')return;let buttons=[...panel.querySelectorAll('.group button')];let find=t=>buttons.find(b=>b.textContent.startsWith(t));let group=(title,names)=>()=>{if(hardcore&&title==='Tryby gry'){mode='submenu';screen(title,'Hardcore: kampania bez powtórek i trybów treningowych.',[['Wróć',menu]]);return}mode='submenu';screen(title,'Wybierz opcję',[...names.map(n=>find(n)).filter(Boolean).map(b=>[b.textContent,()=>b.click(),b.disabled]),['← Menu główne',menu]])};screen('Borsuk78: The Game','Maślana Ewolucja • 4.7.0 Beta 16',[['▶ Kontynuuj przygodę',()=>find('Kontynuuj').click()],['⌂ Maślana Wioska',enterVillage],['🏴‍☠️ Maślane Morza',seaMenu],['▤ Wybór poziomu',levelMenu,hardcore],['⚔ Tryby gry',group('Tryby gry',['Boss Rush','Arena','Codzienne','Trening','Sekretne','Strażnik'])],['◆ Rozwój postaci',group('Rozwój postaci',['Rozwój RPG','Skórki'])],['▣ Kolekcje',group('Kolekcje',['Scenki','Maślane muzeum','Odznaki','Bestiariusz','📖'])],['Poziom trudności • '+difficultyName440(s.difficulty)+(hardcore?' • HARDCORE':''),difficultyMenu440],['⚔ Umiejętności bojowe',combatMenu450],['Rozbudowana walka: '+(combatEnabled450()?'WŁ.':'WYŁ.')+' (zalecana na komputerze)',()=>{localStorage.setItem('combat450',combatEnabled450()?'off':'on');menu()}],['🎮 Tryb kontrolera',padHub462],['⚙ Ustawienia',()=>find('Ustawienia').click()],['Kod specjalny',()=>find('Kod specjalny').click(),hardcore],['Informacje prawne',legalMenu444]]);panel.classList.add('village-title');let info=document.createElement('small');info.className='save-card';info.textContent='KRAINA '+(s.level+1)+'/31 • RPG '+s.rank+' • 🧈 '+s.butter;panel.append(info);let copyright=document.createElement('small');copyright.textContent='© 2026 Borsuk78 – Maślana Ewolucja. Wszelkie prawa zastrzeżone.';panel.append(copyright)}
+function menu(){if(typeof piratePanel482!=='undefined'&&piratePanel482){pirateOpenPanel482('menu');return;}if(voyage){seaPause();return}if(village){villagePause();return}legacyMenu();if(mode!=='menu')return;let buttons=[...panel.querySelectorAll('.group button')];let find=t=>buttons.find(b=>b.textContent.startsWith(t));let group=(title,names)=>()=>{if(hardcore&&title==='Tryby gry'){mode='submenu';screen(title,'Hardcore: kampania bez powtórek i trybów treningowych.',[['Wróć',menu]]);return}mode='submenu';screen(title,'Wybierz opcję',[...names.map(n=>find(n)).filter(Boolean).map(b=>[b.textContent,()=>b.click(),b.disabled]),['← Menu główne',menu]])};screen('Borsuk78: The Game','Maślana Ewolucja • 4.7.0 Beta 17',[['▶ Kontynuuj przygodę',()=>find('Kontynuuj').click()],['⌂ Maślana Wioska',enterVillage],['🏴‍☠️ Maślane Morza',seaMenu],['▤ Wybór poziomu',levelMenu,hardcore],['⚔ Tryby gry',group('Tryby gry',['Boss Rush','Arena','Codzienne','Trening','Sekretne','Strażnik'])],['◆ Rozwój postaci',group('Rozwój postaci',['Rozwój RPG','Skórki'])],['▣ Kolekcje',group('Kolekcje',['Scenki','Maślane muzeum','Odznaki','Bestiariusz','📖'])],['Poziom trudności • '+difficultyName440(s.difficulty)+(hardcore?' • HARDCORE':''),difficultyMenu440],['⚔ Umiejętności bojowe',combatMenu450],['Rozbudowana walka: '+(combatEnabled450()?'WŁ.':'WYŁ.')+' (zalecana na komputerze)',()=>{localStorage.setItem('combat450',combatEnabled450()?'off':'on');menu()}],['🎮 Tryb kontrolera',padHub462],['⚙ Ustawienia',()=>find('Ustawienia').click()],['Kod specjalny',()=>find('Kod specjalny').click(),hardcore],['Informacje prawne',legalMenu444]]);panel.classList.add('village-title');let info=document.createElement('small');info.className='save-card';info.textContent='KRAINA '+(s.level+1)+'/31 • RPG '+s.rank+' • 🧈 '+s.butter;panel.append(info);let copyright=document.createElement('small');copyright.textContent='© 2026 Borsuk78 – Maślana Ewolucja. Wszelkie prawa zastrzeżone.';panel.append(copyright)}
 function legalMenu444(){mode='submenu';screen('Informacje prawne','© 2026 Borsuk78 – Maślana Ewolucja. Wszelkie prawa zastrzeżone.',[['← Menu główne',menu]]);let text=document.createElement('p');text.style.cssText='max-width:680px;text-align:left;font-size:12px;line-height:1.45';text.textContent='Gra jest udostępniana bezpłatnie do osobistej rozgrywki. Kopiowanie techniczne niezbędne do uruchomienia gry, w tym zapis offline, jest dozwolone. Bez zgody uprawnionego nie wolno rozpowszechniać, publikować kopii, sprzedawać ani modyfikować i rozpowszechniać chronionych elementów gry. Dozwolone jest publikowanie nagrań rozgrywki, transmisji i zrzutów ekranu. Postanowienia nie ograniczają uprawnień wynikających z prawa, w tym dozwolonego użytku i ustawowych wyjątków dotyczących programów komputerowych. Ochrona dotyczy elementów, do których Borsuk78 posiada prawa; elementy osób trzecich podlegają ich własnym zasadom. Gra powstała z pomocą AI. Kontakt: kontakt.borsuk78@gmail.com.';panel.insertBefore(text,panel.querySelector('.group'));panel.style.removeProperty('justify-content');panel.scrollTop=0;}
 function enterVillage(){if(dev||replay||challenge||village)return;save();villageData();village={x:100,dir:1,inside:null,t:0,from:mode};villageResume()}
 function villageResume(){mode='village';panel.hidden=true;Object.keys(keys).forEach(k=>keys[k]=false)}
@@ -701,6 +701,7 @@ function piratePause482(){
  ['Ekwipunek',()=>pirateOpenPanel482('inventory')],
  ['Dziennik kapitana',()=>{pirateResume482();if(!deck474&&!treasure481)pirateTools473();},!!deck474||!!treasure481||!!pirateActivity483],
  ['Ustawienia',settings],['Menu główne',pirateReturnToCampaign482]];
+ if(treasure481)rows.splice(4,0,['Wróć na statek',()=>{pirateResume482();treasureLeave481();}]);
  if(pirateActivity483)rows.splice(4,0,['Odwrót z wyprawy',()=>{pirateResume482();pirateActivityRetreat483();}]);
  if(deck474&&deck474.phase==='play')rows.splice(4,0,[deck474.kind==='fight'?'Wycofaj się z walki':'Przerwij naprawę',()=>{pirateResume482();deckEnd474(false);}]);
  if(pirateAccess470)rows.splice(3,0,[data.testKit482?'✓ Łopata i mapy (test)':'Łopata + 4 mapy (test)',()=>{treasureTestKit482();piratePause482();},!!data.testKit482]);
@@ -760,7 +761,7 @@ function pirateShopExtras482(){
  if(pirateIsPort483()&&!deck474&&!treasure481&&!pirateActivity483){const b=document.createElement('button');b.textContent='Sklep poszukiwacza skarbów w porcie';b.onclick=()=>{pirateResume482();treasureShop481();};panel.append(b);}
 }
 function piratePrivacy482(){
- const active=!!pirateOverlay470?!piratePanel482&&(!piratePreview470||!!deck474||!!pirateActivity483||!!(treasure481&&!treasure481.chart)):
+ const active=!!pirateOverlay470?!piratePanel482&&(!piratePreview470||!!deck474||!!pirateActivity483||!!pirateArrival486||!!(treasure481&&!treasure481.chart)):
   ['play','voyage','village'].includes(mode)&&panel.hidden;
  document.body.classList.toggle('game-playing482',active);
  // The floating control is injected by /analytics.js; match its visible label after it appears.
@@ -1237,9 +1238,14 @@ function pirateActivityOpen483(a,title,left,right,info,draw,tick){
  requestAnimationFrame(frame);return true;
 }
 function pirateActivityClose483(){
- const a=pirateActivity483;if(!a)return;pirateActivity483=null;pirateUndock470();pirateSave473();
+ const a=pirateActivity483;if(!a)return;
+ const diving=a.kind==='dive'||a.kind==='wreck';
+ pirateActivity483=null;a.keys={};pirateSave473();
+ if(diving&&pirateArrivalScene486('dive-return',{name:a.kind==='wreck'?'Zatopiony wrak':'Maślane głębiny',theme:a.theme484,depth:a.y,complete:!!a.rewarded},()=>{}))return;
+ pirateUndock470();
  if(a.done&&a.e?.endless483&&pirateState473.endless&&pirateMeta483().waveReady)pirateEndlessMenu483();
 }
+
 function pirateActivityRetreat483(){
  const a=pirateActivity483;if(!a)return;if(a.done){pirateActivityClose483();return;}if(a.sink484)return;
  if(a.kind==='naval'){const d=pirateState473;d.enemy=null;if(a.e?.endless483){d.endless=false;pirateMeta483().waveReady=false;}pirateDamageHull484(pirateAccess470?0:8);d.event='Odwrót z potyczki morskiej';}
@@ -1247,7 +1253,7 @@ function pirateActivityRetreat483(){
 }
 function pirateActivityResult483(a,title,description){
  if(a.done)return;a.done=true;a.keys={};
- if(!a.box)return;const box=document.createElement('div');box.className='pirateActResult483';const h=document.createElement('h2');h.textContent=title;const p=document.createElement('p');p.textContent=description;const b=document.createElement('button');b.textContent=a.e?.endless483&&pirateMeta483().waveReady?'Przerwa między falami':'Wróć na mapę';b.onclick=pirateActivityClose483;box.append(h,p,b);
+ if(!a.box)return;const box=document.createElement('div');box.className='pirateActResult483';const h=document.createElement('h2');h.textContent=title;const p=document.createElement('p');p.textContent=description;const b=document.createElement('button');b.textContent=a.e?.endless483&&pirateMeta483().waveReady?'Przerwa między falami':a.kind==='dive'||a.kind==='wreck'?'Wróć na statek':'Wróć na mapę';b.onclick=pirateActivityClose483;box.append(h,p,b);
  if(a.storyNotice483){let note=document.createElement('p');note.textContent=a.storyNotice483;box.insertBefore(note,b);}
  a.box.append(box);a.controls.hidden=true;b.focus();
 }
@@ -1492,24 +1498,31 @@ function pirateScenePad486(now,b,edge,gp,box){
  if([12,13,14,15].some(i=>edge(i))||Math.abs(axes[0]||0)>.6||Math.abs(axes[1]||0)>.6){skip.focus();return;}
  if(document.activeElement===skip&&edge(padMap460.interact))skip.click();
 }
-function pirateFinishArrival486(){
- const a=pirateArrival486;if(!a)return;pirateArrival486=null;pirateUndock470();a.finish();
+function pirateFinishArrival486(expected=pirateArrival486){
+ const a=pirateArrival486;if(!a||a!==expected)return false;
+ pirateArrival486=null;pirateUndock470();a.finish();return true;
 }
+
 function pirateArrivalScene486(kind,target,finish){
  if(!pirateOverlay470||pirateArrival486||deck474||treasure481||pirateActivity483||pirateGlide476)return false;
  pirateUndock470();piratePreview470=true;
  const box=document.createElement('div');box.id='piratePreview470';box.className='pirateArrival486';box.innerHTML='<canvas aria-label="Scenka wyprawy"></canvas><div class="pirateScene478"><div class="sceneCopy478"><h2></h2><p></p></div><button data-scene-skip>Pomiń scenkę</button></div>';
- box.querySelector('h2').textContent=kind==='land'?'Zejście na ląd':'Nurkowanie';box.querySelector('p').textContent=kind==='land'?target.name:'Borsuk przygotowuje się do zanurzenia.';
- box.querySelector('[data-scene-skip]').onclick=pirateFinishArrival486;
- pirateOverlay470.append(box);const cv=box.querySelector('canvas'),q=cv.getContext('2d'),a=pirateArrival486={kind,target,finish,box,t:0,last:0};
- function frame(now){if(pirateArrival486!==a||!box.isConnected)return;const dt=a.last?Math.min(.075,(now-a.last)/1000):0;a.last=now;a.t+=dt;
+ const title={land:'Zejście na ląd',dive:'Nurkowanie','land-return':'Powrót na okręt','dive-return':'Powrót na powierzchnię'};
+ const copy={land:target.name,dive:'Borsuk przygotowuje się do zanurzenia.','land-return':target.name+' • Powrót na pokład.','dive-return':target.complete?'Wyprawa zakończona. Czas wrócić na pokład.':'Borsuk wynurza się i wraca na pokład.'};
+ box.querySelector('h2').textContent=title[kind]||'Wyprawa';box.querySelector('p').textContent=copy[kind]||'';
+ pirateOverlay470.append(box);const cv=box.querySelector('canvas'),q=cv.getContext('2d'),a=pirateArrival486={kind,target,finish,box,t:0,last:0,duration:kind.endsWith('-return')?5:4.5,drawn:false,crew487:kind.endsWith('-return')?pirateParty478().slice():[]};
+ box.querySelector('[data-scene-skip]').onclick=()=>pirateFinishArrival486(a);
+ function frame(now){
+  if(pirateArrival486!==a||!box.isConnected)return;
+  const dt=a.last?Math.max(0,Math.min(.075,(now-a.last)/1000)):0;a.last=now;
   const dpi=Math.min(2,window.devicePixelRatio||1),w=Math.round(cv.clientWidth*dpi),h=Math.round(cv.clientHeight*dpi);
-  if(w>0&&h>0){if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;}pirateArrivalArt486(q,a);}
-  if(a.t>=4.5)pirateFinishArrival486();else requestAnimationFrame(frame);
+  if(w>0&&h>0){if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h;}if(a.drawn)a.t+=dt;pirateArrivalArt486(q,a);a.drawn=true;}
+  if(a.drawn&&a.t>=a.duration)pirateFinishArrival486(a);else requestAnimationFrame(frame);
  }requestAnimationFrame(frame);return true;
 }
+
 function pirateExpedition483(kind,opts={},arrivalDone=false){
- if(pirateActivity483||deck474||treasure481||!pirateOverlay470||opts.ruins483&&pirateMeta483().ruinsClaimed)return false;
+ if(pirateArrival486||pirateActivity483||deck474||treasure481||!pirateOverlay470||opts.ruins483&&pirateMeta483().ruinsClaimed)return false;
  if(!arrivalDone&&kind!=='rescue')return pirateArrivalScene486('dive',{name:kind==='wreck'?'Zatopiony wrak':'Maślane głębiny'},()=>pirateExpedition483(kind,opts,true));
  const a=expeditionRun483(kind,opts);
  const title=kind==='wreck'?'Eksploracja zatopionego wraku':kind==='dive'?'Nurkowanie • '+pirateDivePalettes484[a.theme484].label:opts.cargo?'Odzyskaj dryfujący ładunek':'Akcja ratunkowa na morzu';
@@ -1958,7 +1971,12 @@ function treasureDraw481(q,a){
  q.save();q.translate(a.x,a.y);q.scale(1.25,1.25);oldPlayerSprite(-17,-35,a.dir,a.ground&&a.vx?Math.round(2+2*Math.sin(a.step)):2,0,true,q);if(a.mode==='dig'){q.save();q.translate(a.dir*18,-13);q.rotate(a.dir*(.7+Math.sin(a.digTime*12)*.95));treasureShovel481(q,0,0,.8);q.restore();}q.restore();q.restore();
  q.setTransform(1,0,0,1,0,0);
 }
-function treasureLeave481(){if(!treasure481)return;treasure481=null;pirateUndock470();}
+function treasureLeave481(){
+ const a=treasure481;if(!a)return;
+ a.keys={};a.pad={};treasure481=null;pirateSave473();
+ if(!pirateArrivalScene486('land-return',a.i,()=>{}))pirateUndock470();
+}
+
 function treasureToggleMap481(a){
  if(!a||a.mode!=='walk')return;a.chart=!a.chart;a.keys={};a.pad={};const box=a.chartBox;box.hidden=!a.chart;if(!a.chart)return;const v=treasureData481(),i=a.i;
  a.chartContent.replaceChildren();let title=document.createElement('h3');title.textContent='Mapa: '+i.name;a.chartContent.append(title);
@@ -2326,17 +2344,25 @@ function deckSceneUI478(a){
  const scenes=a.box.querySelector('.pirateScene478'),buttons=a.box.querySelector('.deckButtons478');
  const active=a.phase==='intro'||a.phase==='outro';
  scenes.hidden=!active;buttons.hidden=active;a.hud.hidden=active;
+ if(document.activeElement&&a.box.contains?.(document.activeElement))document.activeElement.blur?.();
  if(!active)return;
  const name=a.enemyName||'Piracki okręt';
  scenes.querySelector('h2').textContent=a.phase==='intro'?'Wróg na horyzoncie!':'Abordaż zwycięski!';
  scenes.querySelector('p').textContent=a.phase==='intro'?name+' otwiera ogień!':'Zwycięstwo! '+(a.reward483?('+'+a.reward483.coins+' monet • '+a.reward483.wood+' drewna • '+a.reward483.rep+' reputacji'+(a.reward483.boarded?' • Okręt przejęty':'')+(a.reward483.artifact?' • '+a.reward483.artifact:'')+(a.reward483.map?' • Mapa: '+a.reward483.map:'')):'Załoga odparła atak.');
  scenes.querySelector('button').textContent='Pomiń scenkę';
 }
-function deckSkip478(){
- const a=deck474;if(!a)return;
- if(a.phase==='intro'){a.phase='play';a.phaseT=0;a.t=0;a.keys={};deckSceneUI478(a);return;}
- if(a.phase==='outro'){deck474=null;pirateUndock470();if(a.endless483&&pirateState473.endless&&pirateMeta483().waveReady)pirateEndlessMenu483();return;}
+function deckSkip478(){if(deck474)deckAdvanceScene487(deck474,true);}
+function deckAdvanceScene487(a,explicit=false){
+ if(deck474!==a||!a)return false;
+ const intro=a.phase==='intro',outro=a.phase==='outro';
+ if(!intro&&!outro)return false;
+ if(!explicit&&(!a.sceneFrame487||a.phaseT<(intro?4.2:4.5)))return false;
+ if(intro){a.phase='play';a.phaseT=0;a.t=0;a.keys={};a.sceneFrame487=false;deckSceneUI478(a);return true;}
+ deck474=null;pirateUndock470();
+ if(a.endless483&&pirateState473.endless&&pirateMeta483().waveReady)pirateEndlessMenu483();
+ return true;
 }
+
 function deckStart474(kind='fight',port=false,repairPart='hp',repairQuote=null){
  if(deck474||!pirateOverlay470)return;const d=pirateState473,e=d.enemy;
  if(kind==='fight'&&!e)return;
@@ -2344,11 +2370,11 @@ function deckStart474(kind='fight',port=false,repairPart='hp',repairQuote=null){
  const box=document.createElement('div');box.id='piratePreview470';box.className='pirateDeck477';box.style.cssText='position:absolute;inset:0;background:#142b40;overflow:hidden;touch-action:none';
  box.innerHTML='<canvas aria-label="Pole gry na pokładzie"></canvas><div class="pirateHUD478"></div><div class="deckButtons478"><div><button data-k="left" aria-label="Lewo">◀</button><button data-k="right" aria-label="Prawo">▶</button></div><button data-k="exit" class="deckExit479">Menu</button><div><button data-k="dash" aria-label="Unik">»</button><button data-k="jump" aria-label="Skok">↑</button><button data-k="attack" aria-label="Atak">⚔</button><button data-k="fire" aria-label="Armata">🧈</button></div></div><div class="pirateScene478" hidden><div class="sceneCopy478"><h2></h2><p></p></div><button data-scene-skip>Pomiń</button></div>';
  pirateOverlay470.append(box);const cv=box.querySelector('canvas'),q=cv.getContext('2d');
- const a=deck474={kind,port,box,keys:{},x:235,y:310,vy:0,hp:100,stamina:100,dir:1,crew:pirateParty478().map((role,i)=>deckMakeCrew480(role,125+i*50,i)),foes:[],t:0,last:0,cd:0,shots:[],sparks:[],effects:[],projectiles:[],phase:kind==='fight'?'intro':'play',phaseT:0,enemyName:e?.name,enemyType:pirateStoryProfile483(e?.name)?.type??Math.min(4,Math.max(0,pirateFleetIndex479(e?.name))),repairPart486:repairPart,repairQuote486:repairQuote||pirateRepairQuote486(repairPart,port),repairStart:d[repairPart],repairTarget:Math.min(100,d[repairPart]+(repairQuote?.amount??(port?100:25))),pending:null};
+ const a=deck474={kind,port,box,sceneFrame487:false,enemyVisual487:e?{...e}:null,keys:{},x:235,y:310,vy:0,hp:100,stamina:100,dir:1,crew:pirateParty478().map((role,i)=>deckMakeCrew480(role,125+i*50,i)),foes:[],t:0,last:0,cd:0,shots:[],sparks:[],effects:[],projectiles:[],phase:kind==='fight'?'intro':'play',phaseT:0,enemyName:e?.name,enemyType:pirateStoryProfile483(e?.name)?.type??Math.min(4,Math.max(0,pirateFleetIndex479(e?.name))),repairPart486:repairPart,repairQuote486:repairQuote||pirateRepairQuote486(repairPart,port),repairStart:d[repairPart],repairTarget:Math.min(100,d[repairPart]+(repairQuote?.amount??(port?100:25))),pending:null};
  if(kind==='fight'){const n=e.shipClass484?Math.min(5,2+piratePatrols484.findIndex(c=>c.id===e.shipClass484)):e.phases>1?1:3;for(let i=0;i<n;i++)a.foes.push(deckMakeFoe478(n===1?a.enemyType:i%5,n===1,Math.min(1350,910+i*105),Math.max(12,(e.hp||e.max)/n),i))}
  else {a.x=720;a.crew=pirateRoster478().map((role,i)=>deckMakeCrew480(role,650+i*45,i));}
  deckMakeHUD478(a);deckSceneUI478(a);
- box.querySelector('[data-scene-skip]').onclick=deckSkip478;
+ box.querySelector('[data-scene-skip]').onclick=()=>deckAdvanceScene487(a,true);
  for(const b of box.querySelectorAll('[data-k]')){
   const k=b.dataset.k;b.onpointerdown=ev=>{ev.preventDefault();if(a.phase!=='play')return;if(k==='exit'){pirateOpenPanel482();return}try{b.setPointerCapture(ev.pointerId)}catch{}a.keys[k]=true};
   b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>a.keys[k]=false;
@@ -2363,12 +2389,16 @@ function deckStart474(kind='fight',port=false,repairPart='hp',repairQuote=null){
   // Actual CSS resolution times device DPR, not an upscaled 450 px canvas.
   const dpi=Math.max(1,Math.min(2,window.devicePixelRatio||1)),ww=Math.max(1,Math.round(bw*dpi)),hh=Math.max(1,Math.round(bh*dpi));
   if(cv.width!==ww||cv.height!==hh){cv.width=ww;cv.height=hh}
-  if(a.phase==='intro'||a.phase==='outro'){
-   a.phaseT+=dt;deckCinematic478(q,a);
-   if(a.phaseT>=(a.phase==='intro'?4.2:4.5))deckSkip478();
-  }else{
-   a.t+=dt;deckTick474(a,dt);
-   if(deck474===a&&a.phase==='play'){if(a.kind==='repair')deckRepairArt478(q,a);else deckDraw474(q,a);deckUpdateHUD478(a);}
+  if(a.phase==='play'){a.t+=dt;deckTick474(a,dt);}
+  if(deck474===a){
+   // A winning tick renders frame zero of the outro immediately, rather than one last combat frame.
+   if(a.phase==='intro'||a.phase==='outro'){
+    if(a.sceneFrame487)a.phaseT+=dt;
+    deckCinematic478(q,a);a.sceneFrame487=true;
+    if(a.phaseT>=(a.phase==='intro'?4.2:4.5))deckAdvanceScene487(a,false);
+   }else if(a.phase==='play'){
+    if(a.kind==='repair')deckRepairArt478(q,a);else deckDraw474(q,a);deckUpdateHUD478(a);
+   }
   }
   if(deck474===a)requestAnimationFrame(frame);
  }
@@ -2377,11 +2407,14 @@ function deckStart474(kind='fight',port=false,repairPart='hp',repairQuote=null){
 function deckEnd474(win){
  const a=deck474;if(!a)return;
  const d=pirateState473,e=d.enemy;
- if(a.phase==='outro'){deckSkip478();return}
+ if(a.phase!=='play')return;
  if(a.kind==='fight'&&win){
-   // Reward and clearing the encounter happen exactly once, before the victory scene.
-   if(a.rewarded)return;a.rewarded=true;
-   a.endless483=!!e?.endless483;a.reward483=pirateVictory483(e,!!e?.playerBoard483,false);a.phase='outro';a.phaseT=0;a.keys={};deckSceneUI478(a);return;
+   // Freeze and enter the cinematic before clearing the live encounter. Duplicate victory calls do nothing.
+   if(a.rewarded)return;
+   a.rewarded=true;a.phase='outro';a.phaseT=0;a.sceneFrame487=false;a.keys={};a.pending=null;a.projectiles=[];a.effects=[];a.sparks=[];a.shots=[];
+   a.enemyVisual487={...(e||a.enemyVisual487||{}),name:e?.name||a.enemyName};a.endless483=!!e?.endless483;
+   a.reward483=pirateVictory483(e,!!e?.playerBoard483,false);
+   deckSceneUI478(a);return;
  }
  if(a.kind==='fight'){pirateDamageHull484(15);if(e?.endless483){d.endless=false;pirateMeta483().waveReady=false;}d.event='Odwrót z pokładu';d.enemy=null}
  else if(win){pirateCommitRepair486(a);}
@@ -3264,18 +3297,26 @@ function pirateSceneSpace478(q){
  const scale=Math.min(q.canvas.height/480,q.canvas.width/440),w=q.canvas.width/scale,h=q.canvas.height/scale;q.setTransform(scale,0,0,scale,0,0);q.imageSmoothingEnabled=false;return {w,h,scale};
 }
 function pirateArrivalArt486(q,a){
- const full=pirateSceneSpace478(q),w=full.w,cap=a.box?.querySelector?.('.pirateScene478'),ch=cap?.getBoundingClientRect?.().height||0,h=Math.max(full.h*.49,full.h-(ch?ch*(q.canvas.height/(q.canvas.clientHeight||q.canvas.height))/full.scale:full.h*.21)),t=a.t,land=a.kind==='land',theme=a.target?.theme||0;
+ const full=pirateSceneSpace478(q),w=full.w,cap=a.box?.querySelector?.('.pirateScene478'),ch=cap?.getBoundingClientRect?.().height||0,h=Math.max(full.h*.49,full.h-(ch?ch*(q.canvas.height/(q.canvas.clientHeight||q.canvas.height))/full.scale:full.h*.21)),t=a.t,returning=a.kind.endsWith('-return'),land=a.kind==='land'||a.kind==='land-return',theme=Math.max(0,Math.min(3,a.target?.theme||0));
  const R=(x,y,w,h,c)=>{q.fillStyle=c;q.fillRect(x,y,w,h)},P=(pts,c)=>treasurePoly481(q,pts,c),E=(x,y,rx,ry,c)=>treasureOval481(q,x,y,rx,ry,c),S=(pts,c,z=1)=>{q.strokeStyle=c;q.lineWidth=z;q.beginPath();pts.forEach(([x,y],i)=>i?q.lineTo(x,y):q.moveTo(x,y));q.stroke()};
  q.fillStyle='#0b1019';q.fillRect(0,0,w,full.h);q.save();q.beginPath();q.rect(0,0,w,h);q.clip();
- const sea=h*.62,sky=q.createLinearGradient(0,0,0,sea);
+ const sea=h*(returning&&!land ? .49 : .62),sky=q.createLinearGradient(0,0,0,sea);
  sky.addColorStop(0,['#548bab','#987f87','#6f9fb9','#6e6b91'][theme]);sky.addColorStop(1,['#e7d6a4','#edc89b','#dae9dd','#c5b6b4'][theme]);q.fillStyle=sky;q.fillRect(0,0,w,sea+8);
  E(w*.77,h*.15,Math.min(w,h)*.07,Math.min(w,h)*.07,'#fff1c8');
  for(let i=0;i<8;i++){const x=((i*137+t*3)%(w+120))-60,y=h*.07+(i%3)*h*.055;for(let j=0;j<4;j++)E(x+j*19,y-(j%2)*5,25,7,'#f3e7d969');}
  for(let i=0;i<3;i++){const y=sea-11-i*4;P([[w*.01,y],[w*.12,y-h*.09],[w*.20,y-h*.03],[w*.29,y-h*.07],[w*.39,y],[w*.61,y+3],[w*.73,y-h*.04],[w*.91,y-h*.025],[w,y]],['#839eaa','#7696a2','#7393a0'][i]+'6a');}
  const water=q.createLinearGradient(0,sea,0,h);water.addColorStop(0,'#5a9ca9');water.addColorStop(.38,'#316e86');water.addColorStop(1,'#163e58');q.fillStyle=water;q.fillRect(0,sea,w,h-sea);
  for(let l=0;l<4;l++){const yy=sea+l*(h-sea)/4;q.fillStyle=['#7fbac17f','#3677918f','#2b6079a8','#204c64b8'][l];q.beginPath();q.moveTo(0,h);for(let x=0;x<=w+7;x+=7)q.lineTo(x,yy+Math.sin(x*.035+t*(1+l*.4))*3);q.lineTo(w,h);q.fill();for(let j=0;j<24;j++)R((j*91+t*(13+l*3))%w,yy+8+j%4*5,9+j%4*6,1.5,'#c4e7df65');}
- const sc=Math.min(1.02,w/550,h*.48/170),shipX=w*.26,shipY=sea+Math.sin(t*2.4)*2;
+ const sc=Math.min(1.02,w/550,h*(returning&&!land ? .46 : .48)/170),shipX=w*(returning&&!land ? .38 : .26),shipY=sea+Math.sin(t*2.4)*2,up=seaData(),railX=shipX+(76+up.hull*11+4)*sc,railY=shipY-20*sc;
  const shoreX=w*.65,shoreY=sea-8;
+ if(returning&&!land){
+  // Faint sunlight underwater, a distant shoal and kelp at the bottom of the frame.
+  q.save();q.beginPath();q.rect(0,sea+1,w,h-sea);q.clip();
+  for(let n=0;n<6;n++){const x=w*(.12+n*.16)+Math.sin(t*.6+n)*11;P([[x,sea],[x+10,sea],[x+h*.18,h],[x+h*.09,h]],'#d6f1db12');}
+  for(let n=0;n<13;n++){const x=w*(.04+n*.078),y=h+5,hh=12+n%4*10;S([[x,y],[x-3,y-hh*.48],[x+Math.sin(t*1.3+n)*5,y-hh]],'#1b5261',3);S([[x,y],[x+6,y-hh*.33],[x+11+Math.sin(t+n)*4,y-hh*.75]],'#295c64',2);}
+  for(let n=0;n<9;n++){const x=((w*.79+n*23-t*(9+n%3))%(w+50)+w+50)%(w+50)-25,y=sea+(h-sea)*(.59+(n%3)*.06)+Math.sin(t*1.3+n*2)*4;E(x,y,5+n%3,2.4,'#a8c8c878');P([[x+4,y],[x+10,y-4],[x+10,y+3]],'#a8c8c878');}
+  q.restore();
+ }
  if(land){
   const tone=[['#504d43','#b69860','#d7c58a','#6a9c5e'],['#4d4140','#aa7549','#e4b66e','#a6a55f'],['#486272','#82aebb','#e2f0e2','#b4d2cc'],['#4c435b','#776079','#b39b9b','#667b72']][theme];
   P([[shoreX-25,sea+16],[shoreX-5,shoreY],[shoreX+36,shoreY-23],[w*.83,shoreY-12],[w,shoreY-34],[w,h],[shoreX+54,h]],tone[0]);
@@ -3286,12 +3327,17 @@ function pirateArrivalArt486(q,a){
   else if(theme===2){for(let j=0;j<6;j++){let x=shoreX+37+j*(w-shoreX)/6,y=shoreY-13,z=24+j%3*15;P([[x-z*.4,y],[x-5,y-z],[x+6,y-z-8],[x+z*.5,y]],'#b1dce3');P([[x+6,y-z-8],[x+z*.5,y],[x,y]],'#6d9fc0');R(x-3,y-z+10,3,z*.55,'#e7f5eb');}}
   else{const bx=w*.82,by=shoreY-18;P([[bx-53,by-11],[bx+57,by-10],[bx+35,by+16],[bx-35,by+14]],'#493845');S([[bx-8,by-8],[bx-31,by-h*.30]],'#71564e',7);S([[bx-60,by-h*.19],[bx+12,by-h*.25]],'#8b7778',5);P([[bx-56,by-h*.19],[bx+8,by-h*.25],[bx-4,by-h*.11],[bx-32,by-h*.13]],'#74677c');}
   // Gangplank extends above the surf to the coast.
-  const prog=Math.min(1,Math.max(0,(t-.15)/.7)),x1=shipX+sc*95,y1=shipY-sc*22,x2=shoreX+5,y2=shoreY-8;
+  const prog=returning?1-Math.max(0,Math.min(1,(t-4.1)/.7)):Math.min(1,Math.max(0,(t-.15)/.7)),x1=railX,y1=railY,x2=shoreX+5,y2=shoreY-8;
   const xx=x1+(x2-x1)*prog,yy=y1+(y2-y1)*prog;S([[x1,y1],[xx,yy]],'#433333',12*sc);S([[x1,y1-2],[xx,yy-2]],'#ca9b61',8*sc);for(let j=1;j<10;j++){let f=j/10;if(f>prog)continue;R(x1+(x2-x1)*f,y1+(y2-y1)*f-4*sc,2*sc,8*sc,'#72503b');}
  }
  // Preserve the exact upgraded player ship. Character follows a continuous trajectory.
  q.save();q.translate(shipX,shipY);q.scale(sc,sc);ship421(0,0,t*12,q);q.restore();
  const startX=shipX+sc*20,startY=shipY-sc*20,endX=land?shoreX+22:w*.56,endY=land?shoreY-11:sea+Math.min(h*.29,95);
+ if(returning){
+  pirateReturnActor487(q,a,{w,h,sea,sc,shipX,shipY,railX,railY,shoreX,shoreY,land,t,startX,startY,R,P,E,S});
+  if(pirateState473.weather==='Deszcz'||pirateState473.weather==='Sztorm')pirateStormRain485(q,w,h,t*1000,pirateState473.weather==='Deszcz'?1:0,pirateState473.weather==='Sztorm'?1:0);
+  q.restore();q.setTransform(1,0,0,1,0,0);return;
+ }
  let px,py;
  if(t<1.10){let f=Math.max(0,t/1.10);px=startX+(sc*65)*f;py=startY;}
  else if(t<2.55){const f=(t-1.10)/1.45;px=startX+sc*65+(endX-startX-sc*65)*f;py=startY+(endY-startY)*f-Math.sin(f*Math.PI)*Math.min(h*.19,55);}
@@ -3301,6 +3347,44 @@ function pirateArrivalArt486(q,a){
  if(land&&t>2.55){for(let n=0;n<7;n++){const f=(t-2.55)*.9+n*.06;if(f<1){q.globalAlpha=1-f;E(px-8-f*23,py+2-f*7,2+f*4,1.5,'#e8d1a888');}}q.globalAlpha=1;}
  if(pirateState473.weather==='Deszcz'||pirateState473.weather==='Sztorm')pirateStormRain485(q,w,h,t*1000,pirateState473.weather==='Deszcz'?1:0,pirateState473.weather==='Sztorm'?1:0);
  q.restore();q.setTransform(1,0,0,1,0,0);
+}
+
+function pirateReturnActor487(q,a,v){
+ const {w,h,sea,sc,shipX,shipY,railX,railY,shoreX,shoreY,land,t,startX,startY,R,P,E,S}=v;
+ const clamp=x=>Math.max(0,Math.min(1,x)),lerp=(x,y,f)=>x+(y-x)*f,smooth=f=>{f=clamp(f);return f*f*(3-2*f);};
+ let px,py,angle=0,under=false,dir=-1;
+ const scale=Math.max(.68,sc*1.1),crewX=startX-35*sc;
+ // All returning characters use the original player sprite. A crew member waits on the deck if recruited.
+ const party=a.crew487||pirateParty478();
+ if(party.length){q.save();q.translate(crewX,startY);q.scale(scale*.72,scale*.72);pirateCrewSprite479(q,{role:party[0],x:0,dir:1,action:t>3.7?.35:0,moving:false},t,0,1.05);q.restore();}
+ if(land){
+  const bankX=shoreX+5,bankY=shoreY-8,beachX=Math.min(w-25,shoreX+Math.min(105,w*.2)),beachY=shoreY-11;
+  // Walk across the sand, step onto the plank and board the ship; the plank is hoisted after arrival.
+  if(t<1.15){const f=smooth(t/1.15);px=lerp(beachX,bankX,f);py=lerp(beachY,bankY,f)-Math.abs(Math.sin(t*10))*2;}
+  else if(t<3.05){const f=smooth((t-1.15)/1.9);px=lerp(bankX,railX,f);py=lerp(bankY,railY,f)-Math.abs(Math.sin(t*11))*2.2;}
+  else{const f=smooth((t-3.05)/1.05);px=lerp(railX,startX,f);py=lerp(railY,startY,f)-Math.sin(f*Math.PI)*8;}
+  if(t<1.25)for(let k=0;k<8;k++){const f=(t*1.8+k*.12)%1;q.globalAlpha=(1-f)*.5;E(px+4+f*26,py+1-f*8,1+f*3,1+f,'#e7d2a4');}q.globalAlpha=1;
+ }else{
+  const ladderX=railX-17*sc,ladderTop=railY,ladderEnd=sea+Math.min(h*.23,65);
+  const deployed=t<3.55?1:1-smooth((t-3.55)/1.15),low=lerp(ladderTop,ladderEnd,deployed);
+  // A real rope ladder hangs from the side of the hull and retracts once Borsuk has boarded.
+  const pitch=9*sc,span=15*sc;
+  for(let n=0;n<2;n++){const x=ladderX+(n?span/2:-span/2);S([[x,ladderTop],[x+Math.sin(t*2.6+n)*1.5*sc,low]],'#382c30',3.3*sc);S([[x,ladderTop],[x+Math.sin(t*2.6+n)*1.5*sc,low]],'#ccaa78',1.8*sc);}
+  for(let y=ladderTop+pitch;y<=low;y+=pitch){S([[ladderX-span*.5,y],[ladderX+span*.5,y]],'#53392e',4*sc);S([[ladderX-span*.5,y-1],[ladderX+span*.5,y-1]],'#d6b47a',1.4*sc);}
+  // Swim upward from visibly submerged water, then climb out and walk across the deck.
+  const depth=clamp(((a.target?.depth??280)-78)/311),swimX=Math.min(w*.82,ladderX+w*.22),swimY=sea+Math.min(h*.48,44+depth*h*.32),surfaceY=sea+3;
+  if(t<1.95){const f=smooth(t/1.95);px=lerp(swimX,ladderX,f)+Math.sin(f*Math.PI)*9;py=lerp(swimY,surfaceY,f);under=py>sea+2;angle=under?-.38:0;}
+  else if(t<3.52){const f=smooth((t-1.95)/1.57);px=ladderX+Math.sin(t*11)*1.8;py=lerp(surfaceY,ladderTop-2,f);dir=1;}
+  else{const f=smooth((t-3.52)/.75);px=lerp(ladderX,startX,f);py=lerp(ladderTop-2,startY,f)-Math.sin(f*Math.PI)*8;}
+  // Rising bubbles at depth, animated foam and droplets when breaking the surface.
+  if(t<2.1){for(let n=0;n<11;n++){const f=(t*.82+n*.127)%1,bx=px+Math.sin(t*3+n*5)*10+f*15,by=py-12-f*64;if(by>sea){q.globalAlpha=(1-f)*.72;E(bx,by,1+f*3,1+f*3,'#c7eff0');}}q.globalAlpha=1;}
+  if(t>1.55&&t<2.8){const f=clamp((t-1.55)/1.25);for(let n=0;n<20;n++){let angle=n*2.4,rad=f*(18+n%6*5);q.globalAlpha=(1-f)*.85;E(ladderX+Math.cos(angle)*rad,sea-Math.abs(Math.sin(angle))*rad*.7,1.8+sc,1.4,'#e3f7ef');}q.globalAlpha=1;for(let i=0;i<2;i++){let u=clamp(f-i*.18);q.strokeStyle='#c9eee59e';q.lineWidth=1.6; q.globalAlpha=1-u;q.beginPath();q.ellipse(ladderX,sea+5,4+u*50,2+u*9,0,0,Math.PI*2);q.stroke();}q.globalAlpha=1;}
+ }
+ // Submerged tint follows the swimmer, not the whole scene; feet clear the gunwale while boarding.
+ q.save();q.translate(px,py);q.scale(scale,scale);q.rotate(angle);oldPlayerSprite(-17,-36,dir,Math.floor(t*9)%6,0,true,q);
+ if(under){q.globalAlpha=.22;R(-16,-32,32,31,'#70c8d1');q.globalAlpha=1;}
+ q.restore();
+ if(!land&&t>2&&t<4.2){for(let n=0;n<7;n++){const f=(t*1.15+n*.16)%1;q.globalAlpha=(1-f)*.65;E(px+(n%3-1)*7,py-16+f*24,1.5,2.4,'#b7e5df');}q.globalAlpha=1;}
 }
 
 function deckCinematic478(q,a){
@@ -3320,7 +3404,7 @@ function deckCinematic478(q,a){
  ellipse(ownX,sea+11,80*sx,8,'#0e293d88');ellipse(enemyX,sea+12,91*sx,9,'#10273e88');
  for(let i=0;i<17;i++){const f=(i*.081+t*.6)%1;r(ownX-60*sx-f*50,sea+8+i%4*2,4+10*f,2,'#c6e8df60');r(enemyX+55*sx+f*35,sea+9+i%3*3,5+f*7,1.5,'#c0dedd55')}
  q.save();q.translate(ownX,ownY);q.scale(sx,sx);ship421(0,0,t*20,q);q.restore();
- if(win){pirateSinkDraw484(q,{name:a.enemyName},enemyX,sea+2,Math.max(0,t-.65),sx*.94*(piratePatrols484.find(p=>p.name===a.enemyName)?.scale||1));}else{q.save();q.translate(enemyX,enemyY);q.scale(-sx*.94,sx*.94);enemyShip479(q,0,0,t,pirateFleetIndex479(a.enemyName||pirateState473.enemy?.name),0);q.restore();}
+ if(win){pirateSinkDraw484(q,a.enemyVisual487||{name:a.enemyName},enemyX,sea+2,Math.max(0,t-.65),sx*.94*(piratePatrols484.find(p=>p.name===a.enemyName)?.scale||1));}else{q.save();q.translate(enemyX,enemyY);q.scale(-sx*.94,sx*.94);enemyShip479(q,0,0,t,pirateShipVisual484(a.enemyVisual487||{name:a.enemyName||pirateState473.enemy?.name}),0);q.restore();}
  // Flashes and artillery travel between ships, with splashes and smoke dissipating.
  const shots=win?[.3,.80]:[.95,1.55,2.25,2.9];
  for(const [j,start] of shots.entries()){
@@ -3546,7 +3630,7 @@ function padDiagnostics462(pads){let el=document.getElementById('padDiag462');if
 
 window.addEventListener('blur',padRelease460);window.addEventListener('gamepaddisconnected',e=>{if(e.gamepad.index===padIndex460){padRelease460();padIndex460=null;padOld460=[];padStatus460.hidden=true}});
 
-// 4.7.0 Beta 16: persistent shield, non-pausing gamepad selection overlay.
+// 4.7.0 Beta 17: persistent shield, non-pausing gamepad selection overlay.
 const shieldPrices473=[250,500,1000,2000,4000],shieldDuration473=[0,2,4,6,8,10],shieldCooldown473=[0,45,42,39,36,30];
 function shieldLevel473(){return Math.max(0,Math.min(5,Math.floor(Number(s.butterShieldLevel473)||0)))}
 function shieldPlaying473(){return panel.hidden&&((mode==='play'&&!secretRoom)||(mode==='voyage'&&voyage&&!travel421));}
