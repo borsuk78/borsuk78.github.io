@@ -1,4 +1,4 @@
-const CACHE='borsuk-game-pwa-470-beta22';
+const CACHE='borsuk-game-pwa-470-beta24';
 const CORE=['./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png'];
 const OPTIONAL=['./LICENSE.txt','/analytics.js'];
 self.addEventListener('install',e=>e.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(CORE);await Promise.allSettled(OPTIONAL.map(p=>c.add(p)));await self.skipWaiting();})()));
