@@ -11,6 +11,8 @@
 #pirateRoot473 .artifactIcon554{flex:none;display:block;position:static;object-fit:contain;aspect-ratio:1!important;image-rendering:pixelated;background:radial-gradient(ellipse,#d8bb7e29,transparent 70%);border:0;box-shadow:none;pointer-events:none}
 #pirateRoot473 .artifactResult554{display:flex;align-items:center;justify-content:center;gap:12px;color:#ffe1a3;font-size:14px}
 </style>
+
+
 <style>
 #pirateRoot473 .pirateFullscreen516{display:none!important}
 #panel,#piratePreview470,.portShop509{overflow-anchor:none}
@@ -428,8 +430,18 @@ body.game-playing482 [data-game-privacy482]{visibility:hidden!important;pointer-
  body.game-full #pirateRoot473 .navalActivity510 .navalStack551 .pirateEnemyParts485 button{font-size:clamp(10px,2.6vw,12px);padding:3px;min-width:0;min-height:30px}
  body.game-full #pirateRoot473 .navalActivity510 .navalStack551 .pirateEnemyParts485 span{display:flex;flex-wrap:wrap;justify-content:space-between;gap:2px;white-space:normal}
 }
+</style><style id="beta555Style">
+body.game-full:not(.pirate-open481) main {padding-top:46px!important;box-sizing:border-box}
+body.game-full:not(.pirate-open481) #stage{width:min(100%,calc((100dvh - 48px) * 800 / 420))!important;max-width:100%}
+body.game-full:not(.pirate-open481) #fullscreenGame{top:5px!important;left:5px!important;font-size:11px!important;max-width:38vw;z-index:31}
+body.game-full:not(.pirate-open481) main>div:has(>#pause){top:5px!important;right:5px!important;max-width:60vw;flex-wrap:wrap;justify-content:flex-end;z-index:31}
+body.game-full:not(.pirate-open481) main>div:has(>#pause) #shop{display:inline-block!important;visibility:visible!important;pointer-events:auto!important;color:#ffe9a8}
+body.game-full:not(.pirate-open481) main>div:has(>#pause) button{padding:4px 6px}
+@media (max-width:420px){body.game-full:not(.pirate-open481) main{padding-top:76px!important}body.game-full:not(.pirate-open481) #stage{width:min(100%,calc((100dvh - 78px)*800/420))!important}body.game-full:not(.pirate-open481) main>div:has(>#pause){max-width:calc(100vw - 120px)}}
+@media (pointer:fine){#controls,#combatTouchBar,#pirateRoot473 .deckButtons478>div,#pirateRoot473 .deckSkill496,#pirateRoot473 [data-hold555],#pirateRoot473 .treasureControls481 [data-dir498],#pirateRoot473 .treasureControls481 [data-jump506]{display:none!important}}
+.storyMessage555{border-left:3px solid #d6ad66;padding:8px 12px;color:#ffe6ad;background:#1a2532}
 </style>
-<main><a href="https://borsuk78.github.io/">← Strona główna</a><h1>Borsuk78: The Game</h1><div id="installArea" style="margin:8px"><button id="installApp">Zainstaluj grę</button><small id="installHint" style="display:block" aria-live="polite"></small></div><small>Legenda zaginionych 6 zł • Powstanie Czosnkowego Imperium • 4.7.0 Beta 54</small><div id="hud"></div><small id="buildVersion" style="position:fixed;top:2px;right:5px;z-index:1000;pointer-events:none;color:#f5d477;font-size:10px">v4.7.0 Beta 54</small><button id="fullscreenGame" aria-pressed="false">⛶ Pełny ekran</button><div id="stage"><canvas id="c" width="1920" height="1008" aria-label="Platformówka Borsuk78"></canvas><div id="panel"></div></div><div id="controls"><div><button data-k="left">◀</button> <button data-k="right">▶</button></div><div><button data-k="dash" aria-label="Unik">»</button> <button data-k="jump" aria-label="Skok">↑</button> <button data-k="attack">⚔</button> <button data-k="fire" aria-label="Armata">🧈</button><button data-k="silk" aria-label="Rzuć pajęczą nić">🕸</button></div></div><div><button id="pause">Menu / pauza</button> <button id="shop">Sklep</button> <button id="inventory">🎒 Ekwipunek</button> <button id="badges">Odznaki</button> <button id="sound">Dźwięk: wł.</button></div><p id="notice" aria-live="polite"></p><section id="aboutGame" aria-labelledby="aboutGameTitle" style="max-width:760px;margin:28px auto 12px;text-align:left;line-height:1.6"><h2 id="aboutGameTitle">O grze Borsuk78: The Game</h2><p>Maślana to darmowa polska gra platformowa pixel art, w której walczysz z Czosnkowym Imperium. Kampania obejmuje 31 poziomów, walki z bossami, rozwój wyposażenia, wyprawy po Maślanych Morzach i sekretne krainy.</p><p>Graj w przeglądarce na komputerze lub telefonie, korzystając z klawiatury, sterowania dotykowego albo kontrolera. Grę można również zainstalować jako aplikację PWA.</p><p><a href="https://borsuk78.github.io/">Poznaj twórcę i społeczność Borsuk78</a>.</p></section></main><script src="/analytics.js"></script>
+<main><a href="https://borsuk78.github.io/">← Strona główna</a><h1>Borsuk78: The Game</h1><div id="installArea" style="margin:8px"><button id="installApp">Zainstaluj grę</button><small id="installHint" style="display:block" aria-live="polite"></small></div><small>Legenda zaginionych 6 zł • Powstanie Czosnkowego Imperium • 4.7.0 Beta 55</small><div id="hud"></div><small id="buildVersion" style="position:fixed;top:2px;right:5px;z-index:1000;pointer-events:none;color:#f5d477;font-size:10px">v4.7.0 Beta 55</small><button id="fullscreenGame" aria-pressed="false">⛶ Pełny ekran</button><div id="stage"><canvas id="c" width="1920" height="1008" aria-label="Platformówka Borsuk78"></canvas><div id="panel"></div></div><div id="controls"><div><button data-k="left">◀</button> <button data-k="right">▶</button></div><div><button data-k="dash" aria-label="Unik">»</button> <button data-k="jump" aria-label="Skok">↑</button> <button data-k="attack">⚔</button> <button data-k="fire" aria-label="Armata">🧈</button><button data-k="silk" aria-label="Rzuć pajęczą nić">🕸</button></div></div><div><button id="pause">Menu / pauza</button> <button id="shop">Sklep</button> <button id="inventory">🎒 Ekwipunek</button> <button id="badges">Odznaki</button> <button id="sound">Dźwięk: wł.</button></div><p id="notice" aria-live="polite"></p><section id="aboutGame" aria-labelledby="aboutGameTitle" style="max-width:760px;margin:28px auto 12px;text-align:left;line-height:1.6"><h2 id="aboutGameTitle">O grze Borsuk78: The Game</h2><p>Maślana to darmowa polska gra platformowa pixel art, w której walczysz z Czosnkowym Imperium. Kampania obejmuje 31 poziomów, walki z bossami, rozwój wyposażenia, wyprawy po Maślanych Morzach i sekretne krainy.</p><p>Graj w przeglądarce na komputerze lub telefonie, korzystając z klawiatury, sterowania dotykowego albo kontrolera. Grę można również zainstalować jako aplikację PWA.</p><p><a href="https://borsuk78.github.io/">Poznaj twórcę i społeczność Borsuk78</a>.</p></section></main><script src="/analytics.js"></script>
 <script>
 'use strict';const $=s=>document.querySelector(s),c=$('#c'),g=c.getContext('2d'),panel=$('#panel'),keys={},W=800,H=420;const stages=[['Maślana Polana','#375b58','#86a963','Witaj, Borsuku! Ktoś ukradł legendarne 6 zł. Ruszaj za śladami masła!'],['Jaskinia Bez Masła','#29263e','#8b79ae','Uważaj na kolce i latające czosnki. Ukryte masło czeka wysoko.'],['Lodowe Wzgórza','#33556e','#b6e0e7','Lód skrywa skarb. Nie daj się zamrozić!'],['Bagna Czosnku','#384b37','#9da54c','Czosnkowy strażnik pluje pociskami. Użyj uniku!'],['Maślana Kuźnia','#603b35','#e5a060','Kuźnia czosnkowej armii. Kup ulepszenia w sklepie.'],['Twierdza Zaginionej Monety','#382b48','#c5a16d','Czosnkowy generał strzeże drogi do skarbca.'],['Pustynia Grzanek','#785333','#f1c27a','Przeskakuj kolce i unikaj czosnkowych magów.'],['Las Ząbków','#294638','#87a96c','Latające ząbki patrolują las.'],['Kopalnia Masła','#514536','#f5d477','Zbierz zapasy przed oblężeniem.'],['Czosnkowa Cytadela','#49354e','#c5a5d6','Generał broni wejścia do pałacu.'],['Pałac Białego Ząbka','#39445b','#e6e1d4','Ostatnie zapasy przed królem.'],['Skarbiec 6 zł','#4b3038','#f5d477','Król Czosnku strzeże przejścia do katakumb!'],["Zapomniane Katakumby", "#343044", "#a99bb8", "Serca ukryte wysoko pomagają przetrwać."],["Wulkan Roztopionego Masła", "#843b2d", "#ffad54", "Przejdź po skalnych stopniach."],["Czosnkowe Laboratorium", "#254e50", "#75e0bd", "Uważaj na eksperymenty czosnków."],["Świątynia Masła", "#6d5835", "#ffe49a", "Strażnik świątyni nie odda klucza bez walki."],["Kraina Wiecznej Zimy", "#426b88", "#d8f6ff", "Szukaj serc na lodowych półkach."],["Podniebna Forteca", "#647ba4", "#e4d7ff", "Wspinaj się po bocznych stopniach."],["Otchłań Czosnku", "#39213e", "#e183b0", "Ostatnie zapasy przed finałem."],["Tron Maślanego Imperium", "#523b25", "#ffdf72", "Pokonaj cesarza i odzyskaj 6 zł!"],["Ruiny Maślanego Tronu","#443b36","#aa8d68","Unikaj spadających odłamków."],["Przeklęty Las","#203c32","#69ad79","Pnącza unieruchamiają bez obrażeń."],["Morze Roztopionego Masła","#773b22","#ffb54d","Wskakuj na platformy przed falami gorącego masła."],["Nekropolia Czosnków","#343044","#b7a4da","Duchy przywołuje wyłącznie Nekromanta."],["Kryształowe Jaskinie","#264b60","#73d9ef","Spadają sople; bezruch powoduje mróz."],["Mechaniczna Twierdza","#414954","#aab8c7","Ostrza przemierzają ziemię."],["Kraina Cieni","#28213e","#9978c5","Ciemność ogranicza widoczność."],["Piekielna Kuźnia","#633027","#f47b45","Ogień i boss Czosnkowy Kowal."],["Pęknięcie Rzeczywistości","#493354","#e890dc","Okresowo zanika grawitacja."],["Pałac Czosnkowego Cesarza","#51402c","#f5d477","Deszcz odłamków i Cesarz w sześciu fazach."]];const fresh=()=>({level:0,butter:0,hpUp:0,staminaUp:0,power:0,butterShieldLevel473:0,butterShieldActive473:0,butterShieldWait473:0,saveSchema:3,xp:0,rank:1,points:0,skills:{},loot:{},armor:"none",weapon:"classic",reputation:0,damageDone:0,broken:0,dashUp:0,ach:[],secrets:[],deaths:0,difficulty:'normal',won:false,ticks:0,kills:0,collected:0,picked:[],cannon:false,rate:0,damage:0,range:0,pierce:0,economy:0,blast:0,gear:[],skins:["classic"],skin:"classic",plus:0,chests:[],heartPicked:[],health:null,endurance:null});function profile465Copy(v){return JSON.parse(JSON.stringify(v))}
 const profile465Keys=['prestige514','butter','butterShieldLevel473','butterShieldActive473','butterShieldWait473','hpUp','staminaUp','power','xp','rank','points','skills','loot','armor','weapon','reputation','damageDone','broken','dashUp','cannon','rate','damage','range','pierce','economy','blast','gear','blade','blades','curse','curses','alchemyEffects','health','endurance','kittyParcel','kittyTalked','popQuestDone','spiderContract','spiderMaps','xartiQuest','xartiRep','village'];
@@ -505,7 +517,7 @@ function exitReady(){return overlap(p,{x:world-48,y:305,w:40,h:75});}
 function startDoorWalk(){if(challenge&&(!challenge.kind.startsWith('realm')||challenge.wave<3)){next();return}doorWalk={tick:0,x:p.x,y:p.y};mode='door-walk';Object.keys(keys).forEach(k=>keys[k]=false);attack=0;inv=0;p.dir=1;tone(520,.15);}
 function floatEnemy(e){if(s.level!==28)return;if(ruleClock%960>=720){if(e.floatBase===undefined)e.floatBase=e.y;e.y=Math.max(40,e.y-1.1+Math.sin(frame/25+e.x/90)*.35);}else if(e.floatBase!==undefined){e.y=Math.min(e.floatBase,e.y+3);if(e.y>=e.floatBase)delete e.floatBase;}}
 function bombTick(e){let x=e.x+e.w/2,y=e.y+e.h/2,dist=Math.hypot(p.x+p.w/2-x,p.y+p.h/2-y);if(e.fuse==null){if(dist>75)return false;e.fuse=90;tone(420,.12);return true;}if(--e.fuse>0){if(e.fuse%15===0)tone(450+(90-e.fuse)*5,.06);return true;}e.hp=0;deathEffect(e);let fx=deathFX[deathFX.length-1];if(fx){fx.bomb=true;fx.life=36;burst(fx,30);}s.kills++;let reward=butterBonus(3);s.butter+=reward;s.collected+=reward;rpgReward(e,reward);save();tone(55,.35,'sawtooth');tone(90,.25,'triangle');for(let other of enemies){if(other!==e&&other.hp>0&&Math.hypot(other.x+other.w/2-x,other.y+other.h/2-y)<=95)strike(other,6+Math.floor(s.level/5),'bombExplosion')}if(dist<=95)hurt();return true;}
-function campaignUpdate(){if(mode==='play'&&secretRoom){roomUpdate();return}if(mode==='door-walk'){frame++;let t=Math.min(1,++doorWalk.tick/90),a=Math.min(1,doorWalk.tick/24);p.x=doorWalk.x+(world-45-doorWalk.x)*a;p.y=doorWalk.y+(344-doorWalk.y)*a;cam=Math.max(0,Math.min(world-W,p.x-300));if(t===1){doorWalk=null;next()}return}if(mode!=='play')return;frame++;s.ticks++;alchemyTick();exploreTick();if(secretRoom)return;if(training){if(training.mana)rpgMana=30+(s.skills.magic||0)*10;if(training.respawn&&enemies.length<training.count){while(enemies.length<training.count)enemies.push(trainingEnemy(enemies.length));}}tickDeaths();extraTick();rpgTick();if(mode!=="play")return;if(buff.guard)buff.guard--;if(buff.power)buff.power--;for(let a of moving){let old=a.x;a.x=a.base+Math.sin(frame/65)*65;if(Math.abs(p.y+p.h-a.y)<2&&p.x+p.w>old&&p.x<old+a.w)p.x+=a.x-old}rocks=rocks.filter(a=>{a.y+=a.vy;a.vy+=.12;if(overlap(p,a))hurt();return a.y<380});if(mode!=='play')return;if(!chest.open&&overlap(p,chest)){chest.open=true;s.chests.push(s.level);let reward=8+s.level;reward=butterBonus(reward);s.butter+=reward;s.collected+=reward;let kind=s.level%3;if(kind===0)buff.guard=600;else if(kind===1)buff.power=900;else p.hp=Math.min(maxHP(),p.hp+3);floating('Skrzynia! +'+reward+' masła • '+['tarcza 10 s','podwójne obrażenia 15 s','regeneracja'][kind],chest.x+14,chest.y-12);tone(990,.25);save()}if(frame%300===0)save();if(noticeTime&&!--noticeTime)$('#notice').textContent='';if(frame%15===0&&!enemies.some(e=>e.type==="boss"&&e.alert)){let beat=Math.floor(frame/15),step=beat%32,minor=[1,4,9,12,18,19].includes(s.level),root=[0,5,7,3][Math.floor(step/8)],scale=minor?[0,2,3,5,7,8,10,12]:[0,2,4,5,7,9,11,12],mel=[0,2,4,2,5,4,2,1,0,4,5,7,6,4,2,1,2,4,6,4,7,6,4,2,3,2,1,4,2,1,0,0],f=n=>220*Math.pow(2,n/12);tone(f(root+scale[mel[step]]),.20,'triangle',.014,'music');if(step%4===0){tone(f(root-12),.43,'sine',.018,'music');tone(f(root+7),.38,'triangle',.006,'music')}if(step%4===2)tone(f(root+scale[2]),.12,'square',.003,'music');if(step%8===0)tone(65,.10,'sine',.012,'music')};if(cool)cool--;if(attack)attack--;if(inv)inv--;if(dashCool)dashCool--;if(dash)dash--;let move=Number(!!keys.right)-Number(!!keys.left);let factor=worldRule(move)*(effect("speed")?1.25:1)*(effect("elixir")?1.5:1);if(mode!=="play")return;if(move)p.dir=move;if(p.root>0){p.root--;move=0;dash=0;}if(keys.dash&&!dashCool&&!p.root){dash=12;dashCool=65-s.dashUp*12;tone(220,.1)}const jumpEdge552=combatJump450(p,ground,!!p.root);if((keys.jump||jumpEdge552)&&ground&&!p.root){p.vy=-12.5;ground=false;tone(440,.08)}let old=p.y;let ladder=ladders.find(a=>p.x+17>a.x-8&&p.x+17<a.x+a.w+8&&p.y+36>=a.y-4&&p.y<380);let climbing=ladder&&!p.root&&(keys.jump||keys.down||p.climbing);p.climbing=!!climbing;if(climbing){p.vy=keys.down?2.8:keys.jump?-2.8:0;p.y=Math.max(ladder.y-36,Math.min(344,p.y+p.vy));if(p.y<=ladder.y-36||p.y>=344)p.climbing=false;p.vy=0;}else if(s.level===28&&ruleClock%960>=720){p.vy=Math.max(-2,Math.min(2,p.vy-.08));if(p.y<45)p.vy=0;}else p.vy+=.48;p.x=Math.max(0,Math.min(world-34,p.x+(dash?p.dir*10*(s.level===6?factor:1):move*(s.gear.includes("boots")?4.8:4.2)*factor + ([0,17].includes(s.level)?Math.sin(frame/90)*difficultyScale()*(s.level===17?1.2:.45):0))));p.y=Math.max(0,p.y+p.vy);ground=false;if(!through458()&&!climbing&&p.vy<0){for(let a of plats.slice(1)){let bottom=a.y+Math.min(a.h,16);if(old>=bottom&&p.y<=bottom&&p.x+p.w>a.x&&p.x<a.x+a.w){p.y=bottom;p.vy=0;break}}}for(let a of plats)if(!climbing&&p.vy>=0&&old+36<=a.y+1&&p.y+36>=a.y&&p.x+34>a.x&&p.x<a.x+a.w){p.y=a.y-36;p.vy=0;ground=true}combatTick450(p,false);if((keys.attack||keys.mouseAttack||keys.mouseTap)&&!cool){keys.mouseTap=false;combatCombo450(p);attack=10;cool=prestigeActive514('sword')?32:({axe:65,dagger:22,staff:40}[s.weapon]||{heavy:45,fast:24}[s.blade]||32);rpgAttack();tone(180,.09,'sawtooth');for(let e of enemies)if(Math.abs(e.x+e.w/2-(p.x+17+p.dir*26))<e.w/2+40&&Math.abs(e.y+e.h/2-p.y-18)<48){if(e.hp>0){let blade=prestigeActive514("sword")?"classic":s.weapon!=="classic"&&s.weapon?s.weapon:s.blade||"classic";let landed=strike(e,Math.max(1,swordDamage(blade)+(s.skills?.strength||0)-(e.type==="armor"?1:0))*(p.cbMultiplier||1),blade);if(landed!==false&&blade==="dagger")e.poison=180;if(landed!==false&&blade==="staff")e.burn=180;if(blade==="fire"&&landed!==false)e.burn=180;if(blade==="ice"&&landed!==false)e.frost=150;}}}if(fireCool)fireCool--;if(keys.fire&&!fireCool&&s.cannon&&s.butter>0){if(!s.economy||Math.random()>=.3)s.butter--;fireCool=[120,90,60,30][s.rate];bolts.push({x:p.x+17+p.dir*20,y:p.y+16,w:12,h:10,vx:p.dir*8,life:s.range?100:60,hit:new Set()});tone(110,.15,'sawtooth');save()}bolts=bolts.filter(b=>{b.x+=b.vx;let e=enemies.find(e=>e.hp>0&&!b.hit.has(e)&&overlap(b,e));if(e){b.hit.add(e);let damage=(2+s.damage)*(buff.power?2:1);strike(e,damage,"cannon");if(s.blast)for(let other of enemies)if(other!==e&&other.hp>0&&Math.hypot(other.x-e.x,other.y-e.y)<85)strike(other,Math.ceil(damage/2),"cannon");tone(300,.08);if(!s.pierce)return false}return --b.life>0});enemies=enemies.filter(e=>e.hp>0);for(let e of enemies){if(e.hp<=0)continue;if(e.poison>0){e.poison--;if(e.poison%60===0)strike(e,1,"poison")}if(e.hp<=0)continue;if(e.burn>0){e.burn--;if(e.burn%45===0)strike(e,1,"fire")}if(e.hp<=0)continue;if(e.type==='bomb'&&bombTick(e)){if(mode!=='play')return;continue;}if(e.web>0){e.web--;continue;}if(e.frost>0){e.frost--;if(frame%2===0)continue}if(e.type==="boss"){bossUpdate(e);if(overlap(p,e))hurt();if(mode!=="play")return;continue}let phase=e.type==='boss'&&e.hp<=e.max/2;let rage=phase&&e.hp<=e.max/4;let dxPlayer=p.x+17-e.x-e.w/2,distPlayer=Math.abs(dxPlayer);let speed=e.type==='bat'?2:1.2;if(training&&e.dummy)continue;
+function campaignUpdate(){if(mode==='play'&&secretRoom){roomUpdate();return}if(mode==='door-walk'){frame++;let t=Math.min(1,++doorWalk.tick/90),a=Math.min(1,doorWalk.tick/24);p.x=doorWalk.x+(world-45-doorWalk.x)*a;p.y=doorWalk.y+(344-doorWalk.y)*a;cam=Math.max(0,Math.min(world-W,p.x-300));if(t===1){doorWalk=null;next()}return}if(mode!=='play')return;frame++;s.ticks++;alchemyTick();exploreTick();if(secretRoom)return;if(training){if(training.mana)rpgMana=30+(s.skills.magic||0)*10;if(training.respawn&&enemies.length<training.count){while(enemies.length<training.count)enemies.push(trainingEnemy(enemies.length));}}tickDeaths();extraTick();rpgTick();if(mode!=="play")return;if(buff.guard)buff.guard--;if(buff.power)buff.power--;for(let a of moving){let old=a.x;a.x=a.base+Math.sin(frame/65)*65;if(Math.abs(p.y+p.h-a.y)<2&&p.x+p.w>old&&p.x<old+a.w)p.x+=a.x-old}rocks=rocks.filter(a=>{a.y+=a.vy;a.vy+=.12;if(overlap(p,a))hurt();return a.y<380});if(mode!=='play')return;if(!chest.open&&overlap(p,chest)){chest.open=true;s.chests.push(s.level);let reward=8+s.level;reward=butterBonus(reward);s.butter+=reward;s.collected+=reward;let kind=s.level%3;if(kind===0)buff.guard=600;else if(kind===1)buff.power=900;else p.hp=Math.min(maxHP(),p.hp+3);floating('Skrzynia! +'+reward+' masła • '+['tarcza 10 s','podwójne obrażenia 15 s','regeneracja'][kind],chest.x+14,chest.y-12);tone(990,.25);save()}if(frame%300===0)save();if(noticeTime&&!--noticeTime)$('#notice').textContent='';if(frame%15===0&&!enemies.some(e=>e.type==="boss"&&e.alert)){let beat=Math.floor(frame/15),step=beat%32,minor=[1,4,9,12,18,19].includes(s.level),root=[0,5,7,3][Math.floor(step/8)],scale=minor?[0,2,3,5,7,8,10,12]:[0,2,4,5,7,9,11,12],mel=[0,2,4,2,5,4,2,1,0,4,5,7,6,4,2,1,2,4,6,4,7,6,4,2,3,2,1,4,2,1,0,0],f=n=>220*Math.pow(2,n/12);tone(f(root+scale[mel[step]]),.20,'triangle',.014,'music');if(step%4===0){tone(f(root-12),.43,'sine',.018,'music');tone(f(root+7),.38,'triangle',.006,'music')}if(step%4===2)tone(f(root+scale[2]),.12,'square',.003,'music');if(step%8===0)tone(65,.10,'sine',.012,'music')};if(cool)cool--;if(attack)attack--;if(inv)inv--;if(dashCool)dashCool--;if(dash)dash--;let move=Number(!!keys.right)-Number(!!keys.left);let factor=worldRule(move)*(effect("speed")?1.25:1)*(effect("elixir")?1.5:1);if(mode!=="play")return;if(move)p.dir=move;if(p.root>0){p.root--;move=0;dash=0;}if(keys.dash&&!dashCool&&!p.root){dash=12;dashCool=65-s.dashUp*12;tone(220,.1)}const jumpEdge552=combatJump450(p,ground,!!p.root);if((keys.jump||jumpEdge552)&&ground&&!p.root){p.vy=-12.5;ground=false;tone(440,.08)}let old=p.y;let ladder=ladders.find(a=>p.x+17>a.x-8&&p.x+17<a.x+a.w+8&&p.y+36>=a.y-4&&p.y<380);let climbing=ladder&&!p.root&&(keys.jump||keys.down||p.climbing);p.climbing=!!climbing;if(climbing){p.vy=keys.down?2.8:keys.jump?-2.8:0;p.y=Math.max(ladder.y-36,Math.min(344,p.y+p.vy));if(p.y<=ladder.y-36||p.y>=344)p.climbing=false;p.vy=0;}else if(s.level===28&&ruleClock%960>=720){p.vy=Math.max(-2,Math.min(2,p.vy-.08));if(p.y<45)p.vy=0;}else p.vy+=.48;p.x=Math.max(0,Math.min(world-34,p.x+(dash?p.dir*10*(s.level===6?factor:1):move*(s.gear.includes("boots")?4.8:4.2)*factor + ([0,17].includes(s.level)?Math.sin(frame/90)*difficultyScale()*(s.level===17?1.2:.45):0))));if(p.knockFrames555>0){p.x=Math.max(0,Math.min(world-34,p.x+p.knockVX555*(.4+.6*p.knockFrames555/22)));p.knockFrames555--;}p.y=Math.max(0,p.y+p.vy);ground=false;if(!through458()&&!climbing&&p.vy<0){for(let a of plats.slice(1)){let bottom=a.y+Math.min(a.h,16);if(old>=bottom&&p.y<=bottom&&p.x+p.w>a.x&&p.x<a.x+a.w){p.y=bottom;p.vy=0;break}}}for(let a of plats)if(!climbing&&p.vy>=0&&old+36<=a.y+1&&p.y+36>=a.y&&p.x+34>a.x&&p.x<a.x+a.w){p.y=a.y-36;p.vy=0;ground=true}combatTick450(p,false);if((keys.attack||keys.mouseAttack||keys.mouseTap)&&!cool){keys.mouseTap=false;combatCombo450(p);attack=10;cool=prestigeActive514('sword')?32:({axe:65,dagger:22,staff:40}[s.weapon]||{heavy:45,fast:24}[s.blade]||32);rpgAttack();tone(180,.09,'sawtooth');for(let e of enemies)if(Math.abs(e.x+e.w/2-(p.x+17+p.dir*26))<e.w/2+40&&Math.abs(e.y+e.h/2-p.y-18)<48){if(e.hp>0){let blade=prestigeActive514("sword")?"classic":s.weapon!=="classic"&&s.weapon?s.weapon:s.blade||"classic";let landed=strike(e,Math.max(1,swordDamage(blade)+(s.skills?.strength||0)-(e.type==="armor"?1:0))*(p.cbMultiplier||1),blade);if(landed!==false&&blade==="dagger")e.poison=180;if(landed!==false&&blade==="staff")e.burn=180;if(blade==="fire"&&landed!==false)e.burn=180;if(blade==="ice"&&landed!==false)e.frost=150;}}}if(fireCool)fireCool--;if(keys.fire&&!fireCool&&s.cannon&&s.butter>0){if(!s.economy||Math.random()>=.3)s.butter--;fireCool=[120,90,60,30][s.rate];bolts.push({x:p.x+17+p.dir*20,y:p.y+16,w:12,h:10,vx:p.dir*8,life:s.range?100:60,hit:new Set()});tone(110,.15,'sawtooth');save()}bolts=bolts.filter(b=>{b.x+=b.vx;let e=enemies.find(e=>e.hp>0&&!b.hit.has(e)&&overlap(b,e));if(e){b.hit.add(e);let damage=(2+s.damage)*(buff.power?2:1);strike(e,damage,"cannon");if(s.blast)for(let other of enemies)if(other!==e&&other.hp>0&&Math.hypot(other.x-e.x,other.y-e.y)<85)strike(other,Math.ceil(damage/2),"cannon");tone(300,.08);if(!s.pierce)return false}return --b.life>0});enemies=enemies.filter(e=>e.hp>0);for(let e of enemies){if(e.hp<=0)continue;if(e.poison>0){e.poison--;if(e.poison%60===0)strike(e,1,"poison")}if(e.hp<=0)continue;if(e.burn>0){e.burn--;if(e.burn%45===0)strike(e,1,"fire")}if(e.hp<=0)continue;if(e.type==='bomb'&&bombTick(e)){if(mode!=='play')return;continue;}if(e.web>0){e.web--;continue;}if(e.frost>0){e.frost--;if(frame%2===0)continue}if(e.type==="boss"){bossUpdate(e);campaignBossContact555(e);if(mode!=="play")return;continue}let phase=e.type==='boss'&&e.hp<=e.max/2;let rage=phase&&e.hp<=e.max/4;let dxPlayer=p.x+17-e.x-e.w/2,distPlayer=Math.abs(dxPlayer);let speed=e.type==='bat'?2:1.2;if(training&&e.dummy)continue;
 if(e.type==='shaman'){
  e.dir=distPlayer<145?-(Math.sign(dxPlayer)||1):distPlayer>210?(Math.sign(dxPlayer)||1):0;speed=2.1;
  if(--e.timer<=0){e.timer=110;e.hp=Math.min(e.max,e.hp+1);for(let ally of enemies)if(ally!==e&&ally.hp>0&&ally.hp<ally.max&&Math.hypot(ally.x-e.x,ally.y-e.y)<220){ally.hp=Math.min(ally.max,ally.hp+3);hitSpark(ally.x+16,ally.y);ally.healGlow=frame+25}e.healGlow=frame+25;}
@@ -519,7 +531,24 @@ if(e.type==='bat'&&!(s.level===28&&(ruleClock%960>=720||e.floatBase!==undefined)
 
 function hazard(x,y,w,h,color,wait=65,life=40,kind='pool'){hazards.push({x,y,w,h,color,wait,life,kind,total:life})}
 function worldRule(move){if(training)return 1;let l=s.level,d=difficultyScale();ruleClock++;if(l>=20&&ruleClock%Math.round(420/d)===0){let x=Math.max(0,Math.min(world-100,p.x+35));if(l===20||l===24)hazards.push({kind:l===24?'icicle':'meteor',x,y:-45,w:28,h:32,vy:2*d,wait:65,life:180});if(l===21)hazard(x-35,338,80,42,'#69ad79',65,100,'vine');if(l===25)hazards.push({kind:'saw',x:Math.max(-60,p.x-300),y:335,w:45,h:45,vx:1.6*d,wait:65,life:500});if(l===26)hazard(x,344,34,36,'#b9a5df',0,240,'illusion');}if(l===22){let t=ruleClock%900;if(t===780)floating('Masło zaraz się podniesie!',p.x,p.y-40);if(t===0)hazard(0,310,world,70,'#ffc34a',0,300,'buttersea');}if(l===28&&ruleClock%960===660)floating('Grawitacja zanika!',p.x,p.y-40);hazards=hazards.filter(h=>{if(h.kind.startsWith('realm471'))return realmHazardTick471(h);if(h.wait>0){h.wait--;return true}if(h.kind==='vine'){if(overlap(p,h)&&!h.caught){h.caught=true;p.root=Math.min(h.life,Math.round(120+40*d));floating('Pnącza!',p.x,p.y-25)}return --h.life>0}if(h.kind==='illusion'||h.kind==='clone')return --h.life>0;if(h.kind==='buttersea'){let ht=Math.min(70,(300-h.life)*.9,h.life*.9);if(p.y+p.h>380-ht)hurt();return --h.life>0}if(h.kind==='ring'){let radius=(h.total-h.life)*3;if(Math.abs(Math.hypot(p.x+17-h.x,p.y+18-h.y)-radius)<15)hurt();return --h.life>0}if(h.kind==='wave'){h.x+=h.vx;if(overlap(p,h))hurt();return --h.life>0}if(h.kind==='coin'||h.kind==='meteor'||h.kind==='icicle'){h.y+=h.vy;h.vy+=.24;if(overlap(p,h))hurt();return h.y<380}if(h.kind==='saw'){if(h.x>world-50)h.life=Math.min(h.life,45);if(h.life<=45){h.y=335+(45-h.life);if(p.y+p.h<=380&&overlap(p,h))hurt();return --h.life>0;}h.x+=h.vx;if(overlap(p,h))hurt();return --h.life>0;}if(h.kind==='cart'){h.x+=h.vx;if(overlap(p,h))hurt();return h.x>-90&&h.x<world+90&&--h.life>0}if(h.kind==='ghost'){h.x+=Math.sign(p.x-h.x)*.8*d;h.y+=Math.sign(p.y-h.y)*.45*d}if(h.kind==='warning')return false;let hit=h;if(h.kind==='spike'){let ht=Math.min(30,(55-h.life)*4+4,h.life*4);hit={x:h.x,y:376-ht,w:h.w,h:ht}}if(h.kind==='lava'){let ht=Math.min(h.h,(h.total-h.life)*.7,h.life*.7);hit={x:h.x,y:380-ht,w:h.w,h:ht}}if(h.kind==='hammer'&&h.life>h.total-12)return --h.life>0;if(h.kind==='blast'){let r=Math.min(h.w/2,(h.total-h.life)*5);if(Math.hypot(p.x+17-h.x-h.w/2,p.y+18-365)<r)hurt()}else if(overlap(p,hit))hurt();return --h.life>0});if(ruleClock%Math.round(480/d)===0){if(l===5)hazards.push({kind:'coin',x:p.x,y:-40,w:30,h:30,vy:2*d,wait:Math.round(80/d),life:180});if(l===8){let dir=ruleClock%2?1:-1;hazards.push({kind:'cart',x:Math.max(-70,Math.min(world+20,p.x-dir*420)),y:345,w:64,h:35,vx:dir*5*d,wait:65,life:220});tone(330,.25)}if(l===12)hazards.push({kind:'ghost',x:Math.min(world-35,p.x+125),y:Math.max(20,p.y-55),w:34,h:38,wait:70,life:220});if(l===9||l===11)hazards.push({kind:'spike',x:Math.max(0,p.x-25),y:350,w:65,h:30,wait:Math.round(85/d),life:55});}if([2,16,24].includes(l)){freeze=move||!ground?Math.max(0,freeze-5):freeze+1;if(freeze>(l===16?150:230)/d){hurt();freeze=0;floating('Mróz! Ruszaj się!',p.x,p.y-25)}}if(ruleClock%Math.round(520/d)===0){let x=Math.max(0,p.x-25),wait=Math.round(85/d);if(l===4)hazard(x,Math.min(350,p.y+18),65,32,'#ff853b',wait,45,'fire');if(l===13)hazard(x-35,320,145,60,'#ff522b',wait,180,'lava');if(l===14)hazard(x,Math.min(320,p.y),85,60,'#66cc8b',wait,100,'gas');if(l===15)hazard(x,0,45,380,'#ffe6a0',wait,45,'beam');if(l===18)hazard(x,300,65,80,'#76538e',wait,65,'tentacle');if(l===19)for(let j=0;j<3;j++)hazards.push({kind:'meteor',x:x-75+j*75,y:-45,w:28,h:32,vy:2*d,wait:wait+j*12,life:180})}return l===3&&ground?.78:l===6&&Math.sin(frame/100)>.15?({easy:.55,normal:.35,hard:.23,hell:.15}[s.difficulty]||.35):1}
-function bossDodge4510(e){let rank=e.realmRank??Math.max(0,bossLevels.indexOf(s.level));if(e.dodgeFrames4510>0){e.x=Math.max(0,Math.min(world-e.w,e.x+e.dodgeVX4510));e.dodgeFrames4510--;return true}if(frame<(e.dodgeReady458||0)||e.wind||e.closeWind)return false;let gap=p.x+p.w/2-e.x-e.w/2;if(Math.abs(gap)>e.w/2+105||Math.abs(p.y+18-e.y-e.h/2)>e.h/2+65||!(keys.attack||keys.fire||attack>0))return false;if(Math.random()>(.18+rank*.055))return false;let dir=gap>0?-1:1,dist=45+rank*8;if(dir<0&&e.x<dist||dir>0&&world-e.w-e.x<dist)dir=-dir;if(dir<0&&e.x<dist||dir>0&&world-e.w-e.x<dist)return false;e.dodgeFrames4510=12+Math.floor(rank/3);e.dodgeVX4510=dir*dist/e.dodgeFrames4510;e.dodgeReady458=frame+Math.max(65,200-rank*14);floating('UNIK!',e.x,e.y-25);return true}function bossUpdate(e){if(e.realmRank!=null){realmBossTick471(e);return}if(challenge?.kind==='hidden'){guardianTick470(e);return;}let d=difficultyScale(),ph=phaseOf(e),idx=bossLevels.indexOf(s.level);if(!e.alert&&Math.abs(p.x-e.x)<440){e.alert=true;e.timer=100;floating('Strażnik zauważył Borsuka!',e.x,e.y-45)}if(!e.alert)return;if(bossDodge4510(e))return;let gap=p.x+17-(e.x+e.w/2);if(e.closeCD>0)e.closeCD--;if(e.closeWind>0){if(--e.closeWind===0){hazard(e.x-52,e.y-12,e.w+104,e.h+12,'#e5a56a',0,30,idx===1?'hammer':'closeShock453');e.closeCD=Math.round(115/d);}}else if(!e.closeCD&&Math.abs(gap)<e.w/2+65&&Math.abs(p.y+18-e.y-e.h/2)<e.h/2+45){e.closeWind=Math.max(24,Math.round(48/d));hazard(e.x-52,e.y-12,e.w+104,e.h+12,'#ffcf65',e.closeWind,1,'warning');floating('Odsuń się! Uderzenie!',e.x+e.w/2,e.y-30);}if(e.closeWind>0)return;if(!e.introduced){e.introduced=true;floating(challenge?.kind==="hidden"?"STRAŻNIK 6,69 ZŁ":"STRAŻNIK: "+stages[s.level][0],e.x,e.y-70);e.wind=65;tone(65,.6,"triangle");}if(e.phase!==ph){e.phase=ph;if(idx===9){hazards=[];shots=[];}floating('Faza '+ph+' / '+phases(),e.x,e.y-45);e.timer=100;e.wind=0}if(e.wind>0){if(--e.wind===0){let x=e.target;switch(idx){case 0:hazard(x-35,350,85,30,'#8ba94c',0,100);break;case 1:hazard(e.x-75,340,e.w+150,40,'#d7a47a',0,48,'hammer');break;case 2:for(let j=0;j<3;j++)hazard(x-70+j*70,310,25,70,'#72934c',0,45,'tentacle');break;case 3:for(let j=0;j<3;j++)hazards.push({kind:'spike',x:x-100+j*100,y:350,w:30,h:30,wait:25,life:55});break;case 4:for(let j=0;j<3;j++)hazards.push({kind:'coin',x:x-80+j*80,y:-40,w:30,h:30,vy:2*d,wait:25,life:180});break;case 5:hazard(x-25,0,50,380,'#fff0a0',0,40,'beam');break;case 6:hazard(x-100,180,200,200,'#e56b91',0,55,'blast');break;case 7:for(let j=0;j<ph;j++)hazards.push({kind:"ghost",x:Math.max(0,x-90+j*45),y:270,w:34,h:38,wait:j*12,life:220});break;case 8:hazard(x-70,320,140,60,"#ff783d",0,100,"fire");break;case 9:emperorAttack(e,ph,x);break}e.timer=Math.round((idx===7?250-ph*38:240-ph*12)/d)}return}e.dir=p.x+17<e.x+e.w/2?-1:1;if(Math.abs(p.x+17-e.x-e.w/2)>e.w/2+12)e.x=Math.max(0,Math.min(world-e.w,e.x+e.dir*(idx===9&&ph===6?3.4:1.15+ph*.23)*d));if(--e.timer<=0){e.target=p.x;e.wind=Math.round(85/d);floating(['Trująca kałuża!','Uderzenie młota!','Korzenie!','Deszcz ostrzy!','Deszcz monet!','Promień!','Cesarska fala!','Przywołanie ducha!','Ogień kowala!','Cesarska burza!'][idx],e.x,e.y-45);hazard(e.target-25,365,50,15,'#ffcf65',e.wind,1,'warning');let angle=['easy','normal'].includes(s.difficulty)?Math.random()*Math.PI*2:Math.atan2(p.y-e.y,p.x-e.x);for(let j=0;j<(idx===7||idx===9?0:Math.min(3,ph));j++){let a=angle+(j-1)*.45;shots.push({x:e.x+e.w/2,y:e.y+20,w:12,h:12,vx:Math.cos(a)*3*d,vy:Math.sin(a)*3*d,life:160})}}}
+function campaignBossNormal555(e){
+ e.basicCount555=(e.basicCount555||0)+1;
+ if(e.basicCount555%3===0&&Math.abs(p.x+17-e.x-e.w/2)<e.w/2+85&&Math.abs(p.y+18-e.y-e.h/2)<e.h/2+55){p.knockFrames555=22;p.knockVX555=(Math.sign(p.x+17-e.x-e.w/2)||-e.dir||1)*8;hitSpark(p.x+17,p.y+18);}
+}
+function campaignBossContact555(e){
+ if(!overlap(p,e)){e.contactFrames555=0;return;}
+ e.contactFrames555=(e.contactFrames555||0)+1;
+ if(e.contactFrames555<240){hurt();return;}
+ if((e.contactFrames555-240)%25!==0)return;
+ if(training&&training.god||dev&&god||dash||buff.guard>0||s.butterShieldActive473>0)return;
+ inv=0;hurt();
+}
+function campaignSpecialBossClose555(e){
+ e.extraCloseCD555=Math.max(0,(e.extraCloseCD555||0)-1);
+ if(e.extraCloseWind555>0){if(--e.extraCloseWind555===0){if(Math.abs(p.x+17-e.x-e.w/2)<e.w/2+65&&Math.abs(p.y+18-e.y-e.h/2)<e.h/2+45)hurt();campaignBossNormal555(e);e.extraCloseCD555=115;}return;}
+ if(!e.extraCloseCD555&&!(e.realmWind>0||e.guardianWind>0)&&Math.abs(p.x+17-e.x-e.w/2)<e.w/2+65&&Math.abs(p.y+18-e.y-e.h/2)<e.h/2+45){e.extraCloseWind555=38;floating('Uderzenie! Odsuń się!',e.x+e.w/2,e.y-25);}
+}
+function bossDodge4510(e){let rank=e.realmRank??Math.max(0,bossLevels.indexOf(s.level));if(e.dodgeFrames4510>0){e.x=Math.max(0,Math.min(world-e.w,e.x+e.dodgeVX4510));e.dodgeFrames4510--;return true}if(frame<(e.dodgeReady458||0)||e.wind||e.closeWind)return false;let gap=p.x+p.w/2-e.x-e.w/2;if(Math.abs(gap)>e.w/2+105||Math.abs(p.y+18-e.y-e.h/2)>e.h/2+65||!(keys.attack||keys.fire||attack>0))return false;if(Math.random()>(.18+rank*.055))return false;let dir=gap>0?-1:1,dist=45+rank*8;if(dir<0&&e.x<dist||dir>0&&world-e.w-e.x<dist)dir=-dir;if(dir<0&&e.x<dist||dir>0&&world-e.w-e.x<dist)return false;e.dodgeFrames4510=12+Math.floor(rank/3);e.dodgeVX4510=dir*dist/e.dodgeFrames4510;e.dodgeReady458=frame+Math.max(65,200-rank*14);floating('UNIK!',e.x,e.y-25);return true}function bossUpdate(e){if(e.realmRank!=null){campaignSpecialBossClose555(e);realmBossTick471(e);return}if(challenge?.kind==='hidden'){campaignSpecialBossClose555(e);guardianTick470(e);return;}let d=difficultyScale(),ph=phaseOf(e),idx=bossLevels.indexOf(s.level);if(!e.alert&&Math.abs(p.x-e.x)<440){e.alert=true;e.timer=100;floating('Strażnik zauważył Borsuka!',e.x,e.y-45)}if(!e.alert)return;if(bossDodge4510(e))return;let gap=p.x+17-(e.x+e.w/2);if(e.closeCD>0)e.closeCD--;if(e.closeWind>0){if(--e.closeWind===0){hazard(e.x-52,e.y-12,e.w+104,e.h+12,'#e5a56a',0,30,idx===1?'hammer':'closeShock453');e.closeCD=Math.round(115/d);campaignBossNormal555(e);}}else if(!e.closeCD&&Math.abs(gap)<e.w/2+65&&Math.abs(p.y+18-e.y-e.h/2)<e.h/2+45){e.closeWind=Math.max(24,Math.round(48/d));hazard(e.x-52,e.y-12,e.w+104,e.h+12,'#ffcf65',e.closeWind,1,'warning');floating('Odsuń się! Uderzenie!',e.x+e.w/2,e.y-30);}if(e.closeWind>0)return;if(!e.introduced){e.introduced=true;floating(challenge?.kind==="hidden"?"STRAŻNIK 6,69 ZŁ":"STRAŻNIK: "+stages[s.level][0],e.x,e.y-70);e.wind=65;tone(65,.6,"triangle");}if(e.phase!==ph){e.phase=ph;if(idx===9){hazards=[];shots=[];}floating('Faza '+ph+' / '+phases(),e.x,e.y-45);e.timer=100;e.wind=0}if(e.wind>0){if(--e.wind===0){let x=e.target;switch(idx){case 0:hazard(x-35,350,85,30,'#8ba94c',0,100);break;case 1:hazard(e.x-75,340,e.w+150,40,'#d7a47a',0,48,'hammer');break;case 2:for(let j=0;j<3;j++)hazard(x-70+j*70,310,25,70,'#72934c',0,45,'tentacle');break;case 3:for(let j=0;j<3;j++)hazards.push({kind:'spike',x:x-100+j*100,y:350,w:30,h:30,wait:25,life:55});break;case 4:for(let j=0;j<3;j++)hazards.push({kind:'coin',x:x-80+j*80,y:-40,w:30,h:30,vy:2*d,wait:25,life:180});break;case 5:hazard(x-25,0,50,380,'#fff0a0',0,40,'beam');break;case 6:hazard(x-100,180,200,200,'#e56b91',0,55,'blast');break;case 7:for(let j=0;j<ph;j++)hazards.push({kind:"ghost",x:Math.max(0,x-90+j*45),y:270,w:34,h:38,wait:j*12,life:220});break;case 8:hazard(x-70,320,140,60,"#ff783d",0,100,"fire");break;case 9:emperorAttack(e,ph,x);break}e.timer=Math.round((idx===7?250-ph*38:240-ph*12)/d)}return}e.dir=p.x+17<e.x+e.w/2?-1:1;if(Math.abs(p.x+17-e.x-e.w/2)>e.w/2+12)e.x=Math.max(0,Math.min(world-e.w,e.x+e.dir*(idx===9&&ph===6?3.4:1.15+ph*.23)*d));if(--e.timer<=0){e.target=p.x;e.wind=Math.round(85/d);floating(['Trująca kałuża!','Uderzenie młota!','Korzenie!','Deszcz ostrzy!','Deszcz monet!','Promień!','Cesarska fala!','Przywołanie ducha!','Ogień kowala!','Cesarska burza!'][idx],e.x,e.y-45);hazard(e.target-25,365,50,15,'#ffcf65',e.wind,1,'warning');let angle=['easy','normal'].includes(s.difficulty)?Math.random()*Math.PI*2:Math.atan2(p.y-e.y,p.x-e.x);for(let j=0;j<(idx===7||idx===9?0:Math.min(3,ph));j++){let a=angle+(j-1)*.45;shots.push({x:e.x+e.w/2,y:e.y+20,w:12,h:12,vx:Math.cos(a)*3*d,vy:Math.sin(a)*3*d,life:160})}}}
 function landmark(l){g.globalAlpha=1;text(descriptions[l],12,405,11,'#fff0a0');if([1,18,26].includes(l)){g.globalAlpha=l===18?.15+.1*Math.sin(frame/70):.12;rect(0,0,W,H,'#080817');g.globalAlpha=1}}
 
 function deathEffect(e,layer=null,rankOverride=null){if(e.deathShown)return;e.deathShown=true;let boss=e.type==='boss',rank=boss?(rankOverride??Math.max(0,bossLevels.indexOf(s.level))):0;let a={x:e.x+e.w/2,y:e.y+e.h/2,w:e.w,h:e.h,boss,rank,age:0,life:boss?90+rank*12:30};(layer?layer.fx:deathFX).push(a);burst(a,boss?36+rank*8:15,layer?layer.bits:deathBits);if(boss){tone(65,.45,'triangle');tone(110,.3,'sawtooth');}}
@@ -771,7 +800,7 @@ function difficultyName440(d){return ({easy:'Łatwy',normal:'Normalny',hard:'Tru
 function difficultyMenu440(){mode='difficulty';screen('Poziom trudności',hardcore?'HARDCORE • jedno serce, osobny zapis.':'Osobne wyposażenie i masło dla każdej trudności. Poziomy i statek są wspólne.',[...['easy','normal','hard','hell'].map(d=>[difficultyName440(d)+(s.difficulty===d?' ✓':''),()=>changeDifficulty465(d)]),[hardcore?'Wróć do zwykłej kampanii':'Włącz / kontynuuj Hardcore',()=>switchHardcore440(!hardcore)],['Wróć',menu]])}
 function switchHardcore440(on){if(dev||replay||challenge||training||voyage||village)return;if(!save())return;try{let key=on?'borsukHardcore440':'borsukGame05';let v=JSON.parse(localStorage.getItem(key)||'null');let ns={...fresh(),...(v||{})};let nc=Number(localStorage.getItem(on?'borsukHardcoreCompleted440':'borsukCompleted09'))||0;localStorage.setItem('borsukHardcoreActive440',on?'1':'0');hardcore=on;s=ns;if(!on){if(v)profile465Migrate(s);else s.profiles465={easy:profile465Extract(fresh())}}completed=Math.max(nc,s.level,s.won||s.plus>0?30:0);if(on)s.health=1;init();introPending=true;save();difficultyMenu440()}catch(e){notify('Nie udało się przełączyć zapisu.')}}
 function hardcoreDeath440(){let d=s.difficulty;voyage=null;village=null;travel421=null;completed=0;s=fresh();s.difficulty=d;s.health=1;Object.keys(keys).forEach(k=>keys[k]=false);try{localStorage.setItem('borsukHardcoreCompleted440','0')}catch{}init();introPending=true;save();mode='dead';screen('HARDCORE • koniec próby','Utracono jedyne życie. Zapis Hardcore został zresetowany. Zwykła kampania jest bez zmian.',[['Rozpocznij od poziomu 1',()=>{init();levelIntro()}],['Menu główne',menu]])}
-function menu(){if(typeof piratePanel482!=='undefined'&&piratePanel482){pirateOpenPanel482('menu');return;}if(voyage){seaPause();return}if(village){villagePause();return}legacyMenu();if(mode!=='menu')return;let buttons=[...panel.querySelectorAll('.group button')];let find=t=>buttons.find(b=>b.textContent.startsWith(t));let group=(title,names)=>()=>{if(hardcore&&title==='Tryby gry'){mode='submenu';screen(title,'Hardcore: kampania bez powtórek i trybów treningowych.',[['Wróć',menu]]);return}mode='submenu';screen(title,'Wybierz opcję',[...names.map(n=>find(n)).filter(Boolean).map(b=>[b.textContent,()=>b.click(),b.disabled]),['← Menu główne',menu]])};screen('Borsuk78: The Game','Maślana Ewolucja • 4.7.0 Beta 54',[['▶ Kontynuuj przygodę',()=>find('Kontynuuj').click()],['⌂ Maślana Wioska',enterVillage],['🏴‍☠️ Maślane Morza',seaMenu],['▤ Wybór poziomu',levelMenu,hardcore],['⚔ Tryby gry',group('Tryby gry',['Boss Rush','Arena','Codzienne','Trening','Sekretne','Strażnik'])],['◆ Rozwój postaci',group('Rozwój postaci',['Rozwój RPG','Skórki'])],['▣ Kolekcje',group('Kolekcje',['Scenki','Maślane muzeum','Odznaki','Bestiariusz','📖'])],['Poziom trudności • '+difficultyName440(s.difficulty)+(hardcore?' • HARDCORE':''),difficultyMenu440],['⚔ Umiejętności bojowe',combatMenu450],['Rozbudowana walka: '+(combatEnabled450()?'WŁ.':'WYŁ.')+' (zalecana na komputerze)',()=>{localStorage.setItem('combat450',combatEnabled450()?'off':'on');menu()}],['🎮 Tryb kontrolera',padHub462],['⚙ Ustawienia',()=>find('Ustawienia').click()],['Kod specjalny',()=>find('Kod specjalny').click(),hardcore],['Informacje prawne',legalMenu444]]);panel.classList.add('village-title');let info=document.createElement('small');info.className='save-card';info.textContent='KRAINA '+(s.level+1)+'/31 • RPG '+s.rank+' • 🧈 '+s.butter;panel.append(info);let copyright=document.createElement('small');copyright.textContent='© 2026 Borsuk78 – Maślana Ewolucja. Wszelkie prawa zastrzeżone.';panel.append(copyright)}
+function menu(){if(typeof piratePanel482!=='undefined'&&piratePanel482){pirateOpenPanel482('menu');return;}if(voyage){seaPause();return}if(village){villagePause();return}legacyMenu();if(mode!=='menu')return;let buttons=[...panel.querySelectorAll('.group button')];let find=t=>buttons.find(b=>b.textContent.startsWith(t));let group=(title,names)=>()=>{if(hardcore&&title==='Tryby gry'){mode='submenu';screen(title,'Hardcore: kampania bez powtórek i trybów treningowych.',[['Wróć',menu]]);return}mode='submenu';screen(title,'Wybierz opcję',[...names.map(n=>find(n)).filter(Boolean).map(b=>[b.textContent,()=>b.click(),b.disabled]),['← Menu główne',menu]])};screen('Borsuk78: The Game','Maślana Ewolucja • 4.7.0 Beta 55',[['▶ Kontynuuj przygodę',()=>find('Kontynuuj').click()],['⌂ Maślana Wioska',enterVillage],['🏴‍☠️ Maślane Morza',seaMenu],['▤ Wybór poziomu',levelMenu,hardcore],['⚔ Tryby gry',group('Tryby gry',['Boss Rush','Arena','Codzienne','Trening','Sekretne','Strażnik'])],['◆ Rozwój postaci',group('Rozwój postaci',['Rozwój RPG','Skórki'])],['▣ Kolekcje',group('Kolekcje',['Scenki','Maślane muzeum','Odznaki','Bestiariusz','📖'])],['Poziom trudności • '+difficultyName440(s.difficulty)+(hardcore?' • HARDCORE':''),difficultyMenu440],['⚔ Umiejętności bojowe',combatMenu450],['Rozbudowana walka: '+(combatEnabled450()?'WŁ.':'WYŁ.')+' (zalecana na komputerze)',()=>{localStorage.setItem('combat450',combatEnabled450()?'off':'on');menu()}],['🎮 Tryb kontrolera',padHub462],['⚙ Ustawienia',()=>find('Ustawienia').click()],['Kod specjalny',()=>find('Kod specjalny').click(),hardcore],['Informacje prawne',legalMenu444]]);panel.classList.add('village-title');let info=document.createElement('small');info.className='save-card';info.textContent='KRAINA '+(s.level+1)+'/31 • RPG '+s.rank+' • 🧈 '+s.butter;panel.append(info);let copyright=document.createElement('small');copyright.textContent='© 2026 Borsuk78 – Maślana Ewolucja. Wszelkie prawa zastrzeżone.';panel.append(copyright)}
 function legalMenu444(){mode='submenu';screen('Informacje prawne','© 2026 Borsuk78 – Maślana Ewolucja. Wszelkie prawa zastrzeżone.',[['← Menu główne',menu]]);let text=document.createElement('p');text.style.cssText='max-width:680px;text-align:left;font-size:12px;line-height:1.45';text.textContent='Gra jest udostępniana bezpłatnie do osobistej rozgrywki. Kopiowanie techniczne niezbędne do uruchomienia gry, w tym zapis offline, jest dozwolone. Bez zgody uprawnionego nie wolno rozpowszechniać, publikować kopii, sprzedawać ani modyfikować i rozpowszechniać chronionych elementów gry. Dozwolone jest publikowanie nagrań rozgrywki, transmisji i zrzutów ekranu. Postanowienia nie ograniczają uprawnień wynikających z prawa, w tym dozwolonego użytku i ustawowych wyjątków dotyczących programów komputerowych. Ochrona dotyczy elementów, do których Borsuk78 posiada prawa; elementy osób trzecich podlegają ich własnym zasadom. Gra powstała z pomocą AI. Kontakt: kontakt.borsuk78@gmail.com.';panel.insertBefore(text,panel.querySelector('.group'));panel.style.removeProperty('justify-content');panel.scrollTop=0;}
 function enterVillage(){if(dev||replay||challenge||village)return;save();villageData();village={x:100,dir:1,inside:null,t:0,from:mode};villageResume()}
 function villageResume(){mode='village';panel.hidden=true;Object.keys(keys).forEach(k=>keys[k]=false)}
@@ -1104,7 +1133,7 @@ function pirateLabCombat515(){
   btn('Atak zwykłych piratów na pokład',()=>{pirateUndock470();pirateEncounter473('Czosnkowy okręt piracki',100,1);});
   btn('Bossowie atakujący nasz pokład',()=>pirateLabPanel515('Ataki bossów na pokład','Wybierz przeciwnika lub przetestuj losowanie z pełnej rotacji. Scenka i walka rozpoczną się normalnie.',(body,btn)=>{
    btn('Losowy boss z rotacji • atak na nasz pokład',()=>{if(pirateState473.enemy||pirateState473.hp<1)return;const b=pirateNextAmbushBoss553(false);pirateUndock470();pirateEncounter473(...b,true,false);});
-   pirateBoss473.forEach(b=>btn(b[0],()=>{pirateUndock470();pirateEncounter473(...b,true,false);}));
+   [...pirateBoss473,...pirateDeckOnlyBosses555].forEach(b=>btn(b[0],()=>{pirateUndock470();pirateEncounter473(...b,true,false);}));
   },pirateLabCombat515));
   btn('Legendarne okręty • wszystkie trzy',()=>pirateLabExtras515('legend',pirateLabCombat515));
   btn('Nocna zasadzka',()=>{pirateExtra495().clock=.9;pirateLabNaval515(pirateNightEncounter495());});
@@ -1700,7 +1729,25 @@ const pirateExtraDefs495=[
  {"id":"anomaly5","kind":"anomaly","name":"Lustrzana Mgła","x":141,"y":14,"theme":2},
  {"id":"cave3","kind":"cave","name":"Grota Turkusowych Muszli","x":139,"y":5,"theme":0},
  {"id":"cave4","kind":"cave","name":"Grota Bursztynowych Geod","x":76,"y":39,"theme":1},
- {"id":"cave5","kind":"cave","name":"Grota Nocnych Latarni","x":88,"y":87,"theme":2}
+ {"id":"cave5","kind":"cave","name":"Grota Nocnych Latarni","x":88,"y":87,"theme":2},
+ {"id": "fish6", "kind": "fish", "name": "Łowisko Mglistych Zatok", "x": 8, "y": 19, "theme": 0},
+ {"id": "fish7", "kind": "fish", "name": "Łowisko Białych Muszli", "x": 28, "y": 43, "theme": 1},
+ {"id": "fish8", "kind": "fish", "name": "Łowisko Słonecznych Płetw", "x": 55, "y": 7, "theme": 2},
+ {"id": "fish9", "kind": "fish", "name": "Łowisko Szafirowych Ryb", "x": 73, "y": 24, "theme": 0},
+ {"id": "fish10", "kind": "fish", "name": "Łowisko Głębokiego Prądu", "x": 101, "y": 13, "theme": 1},
+ {"id": "fish11", "kind": "fish", "name": "Łowisko Miedzianych Płetw", "x": 142, "y": 34, "theme": 2},
+ {"id": "fish12", "kind": "fish", "name": "Łowisko Cichych Fal", "x": 168, "y": 9, "theme": 0},
+ {"id": "fish13", "kind": "fish", "name": "Łowisko Zielonej Rafy", "x": 187, "y": 30, "theme": 1},
+ {"id": "fish14", "kind": "fish", "name": "Łowisko Czarnego Brzegu", "x": 8, "y": 73, "theme": 2},
+ {"id": "fish15", "kind": "fish", "name": "Łowisko Wędrownych Ławic", "x": 22, "y": 95, "theme": 0},
+ {"id": "fish16", "kind": "fish", "name": "Łowisko Księżycowej Wody", "x": 53, "y": 53, "theme": 1},
+ {"id": "fish17", "kind": "fish", "name": "Łowisko Perłowego Wiatru", "x": 63, "y": 100, "theme": 2},
+ {"id": "fish18", "kind": "fish", "name": "Łowisko Słonego Koralowca", "x": 95, "y": 105, "theme": 0},
+ {"id": "fish19", "kind": "fish", "name": "Łowisko Srebrnego Szkwału", "x": 123, "y": 89, "theme": 1},
+ {"id": "fish20", "kind": "fish", "name": "Łowisko Wschodzącego Słońca", "x": 156, "y": 62, "theme": 2},
+ {"id": "fish21", "kind": "fish", "name": "Łowisko Bursztynowej Zatoki", "x": 182, "y": 80, "theme": 0},
+ {"id": "fish22", "kind": "fish", "name": "Łowisko Niebieskich Muszli", "x": 165, "y": 100, "theme": 1},
+ {"id": "fish23", "kind": "fish", "name": "Łowisko Starych Kotwic", "x": 112, "y": 37, "theme": 2}
 ];
 const pirateFish495=[{name:'Srebrnik',color:'#b8e4ed',value:30},{name:'Koralowy okonek',color:'#f5aa82',value:55},{name:'Złotomaślana ryba',color:'#ffdd78',value:105},{name:'Widmowy błękitnik',color:'#a8a0f4',value:175}];
 const pirateMilestones495=[[5,300],[10,750],[15,1200],[25,2100],[35,3200],[50,4500],[65,6200],[75,7800],[90,11000],[100,15000]];
@@ -1969,6 +2016,7 @@ function captainShip499(q,x,y,t,i,damage=0){
 }
 
 function pirateSpecialShip495(q,x,y,t,e,damage=0){
+ const ri=pirateDeckOnlyBosses555.findIndex(b=>b[0]===e?.name);if(ri>=0)return raidShipArt555(q,x,y,t,ri,damage);
  if(pirateWaveClasses516.some(v=>v.id===e?.shipClass484))return pirateWaveShipArt516(q,x,y,t,e,damage);const captain=captainShipIndex499(e);if(captain>=0)return captainShip499(q,x,y,t,captain,damage);
  if(!e?.legend495&&!e?.night495)return enemyShip479(q,x,y,t,pirateShipVisual484(e),damage);
  const index=e.legend495?Math.max(0,pirateExtraDefs495.filter(v=>v.kind==='legend').findIndex(v=>v.id===e.legend495)):3;
@@ -2511,6 +2559,7 @@ function piratePause482(){
  const data=treasureData481();
  let rows=[['▶ Wróć do rozgrywki',pirateResume482],
  ['Ekwipunek',()=>pirateOpenPanel482('inventory')],
+ ['Sklep',()=>{pirateResume482();pirateShopShortcut555();},!!deck474||!!treasure481||!!pirateActivity483&&pirateActivity483.kind!=='port509'],
  ['Dziennik kapitana',()=>{pirateResume482();if(!deck474&&!treasure481)pirateTools473();},!!deck474||!!treasure481||!!pirateActivity483],
  ['Ustawienia',settings],['Menu główne',pirateReturnToCampaign482]];
  if(treasure481)rows.splice(4,0,['Wróć na statek',()=>{pirateResume482();treasureLeave481();}]);
@@ -2522,8 +2571,28 @@ function piratePause482(){
  rows.splice(rows.length-1,0,['Pełny ekran / wyjdź • R3 na mapie',pirateFullscreen516],['Samouczek',()=>{pirateResume482();pirateTutorial509();},!!deck474||!!pirateActivity483||!!treasure481],['Mapa morza',()=>{pirateResume482();pirateChartMenu495();},!pirateChartOwned495()||!!deck474||!!pirateActivity483||!!treasure481],['Trudność morza: '+pirateDifficulty494().name,pirateDifficultyMenu494,!pirateCanChangeDifficulty494()]);
  screen('Maślane Morza • Pauza','Pozycja statku i przebieg aktualnej rozgrywki pozostają zachowane.',rows);
 }
+function pirateShopShortcut555(){
+ if(!pirateOverlay470||pirateGlide476||pirateArrival486||deck474||treasure481)return false;
+ const a=pirateActivity483;if(a){if(a.kind!=='port509')return false;if(piratePanel482)pirateResume482();return piratePortShop509(a,a.shop509||'armory');}
+ if(piratePanel482)pirateResume482();
+ const port=piratePortAt509(),merchant=pirateExtraAt495();
+ if(merchant?.kind==='merchant'){pirateMerchantMenu495(merchant);return true;}
+ if(port){piratePanelList483('Sklep • '+port.name,'Wybierz stoisko, aby zacumować bezpośrednio przy nim, lub odwiedź port pieszo.',(body,btn)=>{
+  for(const booth of piratePortBooths509)btn(booth.name+' • '+booth.caption,()=>{pirateUndock470();pirateArrivalScene486('land',{name:port.name,port509:port},()=>pirateStartPort509(port,booth.id));});
+  btn('Wejdź do portu i przejdź się',()=>{pirateUndock470();pirateEnterPort509();});
+ },pirateUndock470);return true;}
+ piratePanelList483('Sklep • Maślane Morza','Handel odbywa się w portach oraz u wędrownych kupców. Dopłyń do jednego z nich, aby kupić wyposażenie.',(body,btn)=>{
+  const candidates=[{name:'Maślana Przystań',x:3,y:9},...pirateOutports483].filter(p=>pirateSeen470.has(p.x+','+p.y)).sort((a,b)=>Math.abs(a.x-piratePos470.x)+Math.abs(a.y-piratePos470.y)-Math.abs(b.x-piratePos470.x)-Math.abs(b.y-piratePos470.y)).slice(0,3);
+  for(const p of candidates){const row=document.createElement('p');row.textContent=p.name+' • pole '+(p.x+1)+', '+(p.y+1)+' • '+(Math.abs(p.x-piratePos470.x)+Math.abs(p.y-piratePos470.y))+' pól';body.append(row);}
+  if(!candidates.length){const p=document.createElement('p');p.textContent='Odkrywaj morze, aby znaleźć pobliski port.';body.append(p);}
+ },pirateUndock470);return true;
+}
+function pirateAutoStory555(){
+ const st=pirateMeta483().story;if(!st.autoNext555||!pirateOverlay470||pirateGlide476||pirateArrival486||piratePreview470||piratePanel482||pirateActivity483||deck474||treasure481||pirateState473.enemy)return false;
+ st.autoNext555=false;pirateSave473();pirateStoryMenu483();return true;
+}
 function pirateOpenPanel482(kind='menu'){
- if(kind==='shop'&&!(pirateActivity483?.kind==='port509'&&pirateActivity483.shop509==='armory')){if(!pirateActivity483&&!piratePanel482&&!piratePreview470&&pirateIsPort483())pirateEnterPort509();return false;}
+ if(kind==='shop'&&!(pirateActivity483?.kind==='port509'&&pirateActivity483.shop509==='armory'))return pirateShopShortcut555();
  if(!pirateOverlay470||pirateGlide476||pirateArrival486||deck474&&deck474.phase!=='play'||pirateActivity483?.kind==='island501'&&pirateActivity483.phase!=='play')return false;
  if(!piratePanel482){
   piratePanel482={parent:panel.parentNode,mode,kind};pirateClearInput482();
@@ -2699,15 +2768,20 @@ const pirateBossArtifacts554=[
  ['wave:waveIron516','Żelazny Rdzeń Pancernika','armor','iron','hull',.23,.55],
  ['wave:waveGhost516','Widmowy Żagiel Armady','flag','ghost','sail',.23,.55],
  ['wave:waveStorm516','Gromowy Kondensator','bolt','sky','reload',.26,.55],
- ['wave:waveDread516','Kieł Niszczyciela Otchłani','fang','obsidian','damage',.28,.55]
+ ['wave:waveDread516','Kieł Niszczyciela Otchłani','fang','obsidian','damage',.28,.55],
+ ["raiddeck:0", "Gwiezdny Wiatromierz", "compass", "leaf", "sail", 0.19, 0.24],
+ ["raiddeck:1", "Pęknięty Chronometr", "seal", "gold", "reload", 0.21, 0.24],
+ ["raiddeck:2", "Bosmański Węzeł", "chain", "ocean", "hull", 0.18, 0.24],
+ ["raiddeck:3", "Zapalnik Pirotechnika", "lantern", "fire", "damage", 0.2, 0.24],
+ ["raiddeck:4", "Wahadło Mistrza", "staff", "silver", "damage", 0.24, 0.24]
 ];
 const pirateLooseArtifacts554=[
  ['Złote Masło Oceanów','butter','gold'],['Perła Burzy','pearl','storm'],['Lodowy Kompas','compass','ice'],['Rubin Lawy','gem','fire'],['Klejnot Głębin','gem','ocean'],['Moneta Umarłych','seal','ghost'],['Mapa Króla','book','sand'],['Złota Kotwica','anchor','gold'],['Puchar Kapitana','cup','copper'],['Szmaragd Pnączy','gem','leaf']
 ];
 const pirateRelicColors554={gold:['#352328','#9e5e30','#eab642','#fff0a0','#fffbdc'],scarlet:['#352331','#823242','#ce4f58','#ffac8c','#ffe1b3'],rust:['#382b2c','#785044','#b9815c','#e4bc83','#f1e2bb'],ghost:['#192e37','#2a827b','#57c5a5','#bdf5db','#e4ffef'],copper:['#3a2632','#955440','#da9060','#ffd2a0','#fff1d2'],violet:['#241d37','#6a426d','#a172be','#e0b6ed','#ffe0ff'],storm:['#203045','#335e8b','#66aad2','#aee8f5','#f5fbff'],ocean:['#17363e','#267b85','#47b7c1','#a2eed7','#e8ffec'],silver:['#33323e','#73798f','#b2c0d0','#f0f3f6','#fff9ec'],salt:['#4b3944','#a28998','#e4c4bf','#fff0df','#fffdf7'],obsidian:['#221d31','#51465f','#817e9f','#c4e6ed','#f5f8ee'],leaf:['#24382d','#4b7747','#8ac662','#d5ed99','#f1ffd5'],fire:['#3a242d','#a23d32','#f47737','#ffd55e','#fff4ba'],ice:['#25364a','#6991b8','#a7dcf1','#e6fbff','#fff'],sand:['#403137','#a57952','#dcb075','#ffe1a0','#fff1cd'],amethyst:['#30213d','#724c98','#aa83d6','#e3c9f8','#fff0ff'],sky:['#263048','#426fa4','#80bbf4','#c7f5ff','#fff9c9'],coral:['#432d40','#a85a68','#e58e97','#ffd0b4','#fff0df'],iron:['#222c35','#505d68','#8596a0','#c9d5d9','#f2e9cc']};
 function pirateArtifactBonus554(name){const old=pirateArtifactsBonus483.find(v=>v[0]===name);if(old)return old;const r=pirateBossArtifacts554.find(v=>v[1]===name);if(!r)return null;const p=Math.round(r[5]*100),labels={sail:'Prędkość żeglugi +',hull:'Odporność kadłuba +',oxygen:'Czas nurkowania +',reload:'Szybkość przeładowania +',coins:'Nagrody w monetach +',damage:'Obrażenia +'};return [name,r[4],r[5],labels[r[4]]+p+'%.'];}
-function pirateBossRelic554(e){if(!e)return null;let key='';if(Number.isInteger(e.islandIndex554))key='island:'+e.islandIndex554;else if(e.legend495)key='legend:'+e.legend495;else{const name=pirateName500(e.name),story=pirateStoryProfile483(name);if(story)key='story:'+story.id;else{const i=pirateBoss473.findIndex(b=>b[0]===name);if(i>=0)key='raid:'+i;else if(pirateWaveClasses516.some(v=>v.id===e.shipClass484))key='wave:'+e.shipClass484;}}return pirateBossArtifacts554.find(r=>r[0]===key)||null;}
-function pirateArtifactSource554(name){const r=pirateBossArtifacts554.find(x=>x[1]===name);if(!r)return 'Morskie skarby i znaleziska';const [type,id]=r[0].split(':');return (type==='island'?mainIslands501[Number(id)]?.boss:type==='raid'?pirateBoss473[Number(id)]?.[0]:type==='story'?pirateStoryBosses483.find(v=>v.id===id)?.name:type==='legend'?pirateExtraDefs495.find(v=>v.id===id)?.name:pirateWaveClasses516.find(v=>v.id===id)?.name)||'Boss morski';}
+function pirateBossRelic554(e){if(!e)return null;let key='';if(Number.isInteger(e.islandIndex554))key='island:'+e.islandIndex554;else if(e.legend495)key='legend:'+e.legend495;else{const name=pirateName500(e.name),story=pirateStoryProfile483(name);if(story)key='story:'+story.id;else{const i=pirateBoss473.findIndex(b=>b[0]===name);if(i>=0)key='raid:'+i;else if(pirateDeckOnlyBosses555.some(b=>b[0]===name))key='raiddeck:'+pirateDeckOnlyBosses555.findIndex(b=>b[0]===name);else if(pirateWaveClasses516.some(v=>v.id===e.shipClass484))key='wave:'+e.shipClass484;}}return pirateBossArtifacts554.find(r=>r[0]===key)||null;}
+function pirateArtifactSource554(name){const r=pirateBossArtifacts554.find(x=>x[1]===name);if(!r)return 'Morskie skarby i znaleziska';const [type,id]=r[0].split(':');return (type==='island'?mainIslands501[Number(id)]?.boss:type==='raid'?pirateBoss473[Number(id)]?.[0]:type==='raiddeck'?pirateDeckOnlyBosses555[Number(id)]?.[0]:type==='story'?pirateStoryBosses483.find(v=>v.id===id)?.name:type==='legend'?pirateExtraDefs495.find(v=>v.id===id)?.name:pirateWaveClasses516.find(v=>v.id===id)?.name)||'Boss morski';}
 function pirateSelectBossDrop554(e,random=Math.random){const r=pirateBossRelic554(e);if(!r)return '';if(!Object.hasOwn(e,'artifactDrop554'))e.artifactDrop554=!pirateState473.artifacts.includes(r[1])&&random()<r[6]?r[1]:'';return e.artifactDrop554===r[1]&&!pirateState473.artifacts.includes(r[1])?r[1]:'';}
 function pirateGrantArtifact554(name){if(!name||pirateState473.artifacts.includes(name)||!pirateAllArtifacts486().includes(name))return '';pirateState473.artifacts.push(name);return name;}
 function pirateRestoreOneTimeArtifacts554(d,m){if(m.artifactMigration554)return;for(const r of pirateBossArtifacts554){const [type,id]=r[0].split(':');if((type==='story'&&m.stats.storyBosses.includes(id))||(type==='legend'&&d.extra495?.legends?.includes(id))){if(!d.artifacts.includes(r[1]))d.artifacts.push(r[1]);}}m.artifactMigration554=true;}
@@ -3026,15 +3100,25 @@ function pirateMeta483(){
  d.artifacts=Array.isArray(d.artifacts)?[...new Set(d.artifacts)]:[];pirateRestoreOneTimeArtifacts554(d,m);for(const k of ['hp','sails','cannons'])d[k]=Number.isFinite(Number(d[k]))?Math.max(0,Math.min(100,Number(d[k]))):100;
  m.ammo??={};if(!Object.prototype.hasOwnProperty.call(m.ammo,'Zwykła'))m.ammo['Zwykła']=120;for(const k of Object.keys(pirateAmmoInfo483))m.ammo[k]=Math.max(0,Math.floor(Number(m.ammo[k])||0));
  m.sites=Array.isArray(m.sites)?m.sites.filter(v=>v&&pirateValidTile479(v.x,v.y)&&['patrol','wreck','rescue','mine','cargo'].includes(v.kind)):[];m.serial=Math.max(1,Number(m.serial)||1);m.sites.forEach(pirateAssignSite484);let patrolCount=0;m.sites=m.sites.filter(v=>v.kind!=='patrol'||v.id===d.enemy?.site483||++patrolCount<=80);
- m.ach=Array.isArray(m.ach)?m.ach.filter(k=>pirateAch483.some(a=>a[0]===k)):[];m.title=String(m.title||'');m.equipped=typeof m.equipped==='string'?m.equipped:'';
+ m.ach=Array.isArray(m.ach)?m.ach.filter(k=>pirateAch483.some(a=>a[0]===k)):[];m.title=String(m.title||'');m.equipped=typeof m.equipped==='string'?m.equipped:'';pirateActiveArtifacts555(m);
  m.cannon=['Standardowa','Dalekonośna','Ciężka'].includes(m.cannon)?m.cannon:'Standardowa';
  m.cannons=Array.isArray(m.cannons)?m.cannons.filter(x=>['Standardowa','Dalekonośna','Ciężka'].includes(x)):['Standardowa'];if(!m.cannons.includes('Standardowa'))m.cannons.unshift('Standardowa');
  m.fortHitStep=Number.isFinite(m.fortHitStep)?m.fortHitStep:-20;m.waveReady=!!m.waveReady;m.ruinsClaimed=!!m.ruinsClaimed;
  return m;
 }
 function pirateStoryProfile483(name){return pirateStoryBosses483.find(b=>b.name===(pirateOldBossNames486[name]||name));}
-function pirateBossAny483(name){name=pirateName500(name);return !!pirateStoryProfile483(name)||pirateBoss473.some(b=>b[0]===name);}
-function pirateBonus483(kind){const m=pirateMeta483(),a=pirateArtifactBonus554(m.equipped);return a&&a[1]===kind&&pirateState473.artifacts.includes(a[0])?a[2]:0;}
+function pirateBossAny483(name){name=pirateName500(name);return !!pirateStoryProfile483(name)||[...pirateBoss473,...pirateDeckOnlyBosses555].some(b=>b[0]===name);}
+function pirateActiveArtifacts555(m=pirateMeta483()){
+ const owned=pirateState473.artifacts||[],list=Array.isArray(m.equipped555)?m.equipped555:(m.equipped?[m.equipped]:[]);
+ const allowed=pirateAllArtifacts486();m.equipped555=[...new Set(list)].filter(n=>owned.includes(n)&&allowed.includes(n)).slice(0,10);
+ m.equipped=m.equipped555[0]||'';return m.equipped555;
+}
+function pirateToggleArtifact555(n,m=pirateMeta483()){
+ const list=pirateActiveArtifacts555(m);if(list.includes(n))m.equipped555=list.filter(x=>x!==n);
+ else if(list.length<10&&pirateState473.artifacts.includes(n)&&pirateAllArtifacts486().includes(n))m.equipped555=[...list,n];
+ else return false;pirateActiveArtifacts555(m);return true;
+}
+function pirateBonus483(kind){const m=pirateMeta483(),items=pirateActiveArtifacts555(m).map(pirateArtifactBonus554).filter(a=>a&&a[1]===kind),sum=items.reduce((n,a)=>n+a[2],0);return Math.min(({hull:.70,reload:.65,sail:.65,oxygen:1.5,coins:1.5,damage:1.35})[kind]??1.5,sum);}
 function pirateArtifactGain483(preferred='',chance=.22){
  const d=pirateState473;if(preferred)return pirateGrantArtifact554(preferred);
  if(Math.random()>=chance)return '';
@@ -3061,7 +3145,7 @@ function pirateCannon483(){
 function pirateStoryTarget483(){const m=pirateMeta483();return m.story.active?pirateStory483[m.story.chapter]:null;}
 function pirateStoryAdvance483(expected){
  const m=pirateMeta483();const n=m.story.chapter;if(!m.story.active||n!==expected||n>=pirateStory483.length)return false;
- m.story.notice=pirateStory483[n].after;m.story.chapter++;m.story.ruins=false;m.story.fishCaught516=0;pirateState473.rep+=120;pirateState473.coins+=100;
+ m.story.notice=pirateStory483[n].after;m.story.chapter++;m.story.autoNext555=true;m.story.ruins=false;m.story.fishCaught516=0;pirateState473.rep+=120;pirateState473.coins+=100;
  if(m.story.chapter===pirateStory483.length){s.butter+=800;pirateState473.rep+=500;save();}
  pirateCheckAch483();pirateSave473();return true;
 }
@@ -3251,9 +3335,10 @@ function piratePanelList483(title,desc,build,back=pirateTools473){
 }
 function pirateStoryMenu483(){
  const m=pirateMeta483(),st=m.story,c=pirateStory483[st.chapter];
- const desc=st.notice||(!c?'Kampania ukończona. Nieskończone Morza są dostępne.':st.active?'Rozdział '+(st.chapter+1)+'/'+pirateStory483.length+' • '+c.name:'Dziennik wyprawy • 22 rozdziały');
+ if(st.autoNext555&&!pirateActivity483&&!deck474&&!treasure481){st.autoNext555=false;pirateSave473();}
+ const desc=(!c?'Kampania ukończona. Nieskończone Morza są dostępne.':st.active?'Rozdział '+(st.chapter+1)+'/'+pirateStory483.length+' • '+c.name:'Dziennik wyprawy • 22 rozdziały');
  piratePanelList483('Kampania piracka',desc,(body,btn)=>{
-  if(st.notice){btn('Przeczytano wiadomość z załogi',()=>{st.notice='';pirateSave473();pirateStoryMenu483();});return;}
+  if(st.notice){const msg=document.createElement('p');msg.className='storyMessage555';msg.textContent=st.notice;body.append(msg);btn('Przeczytano wiadomość',()=>{st.notice='';pirateSave473();pirateStoryMenu483();});}
   if(!c){btn('⚓ Rozpocznij tryb nieskończony',pirateEndlessMenu483);return;}
   if(!st.active){btn('Rozpocznij wyprawę',()=>{st.active=true;pirateSave473();pirateStoryMenu483();});return;}
   const at=piratePos470.x===c.x&&piratePos470.y===c.y,info=document.createElement('p');info.textContent=c.intro+' • pole '+(c.x+1)+', '+(c.y+1)+(at?'':' • Dopłyń do oznaczonego celu.')+(c.kind==='fish'?' • Ryby: '+st.fishCaught516+'/3':'');body.append(info);
@@ -3273,12 +3358,12 @@ const pirateIslandArtifacts486=['Kompas Czosnkobrodego','Serce Krakena','Łuska 
 function pirateAllArtifacts486(){return [...new Set([...pirateArtifacts473,...pirateIslandArtifacts486,...pirateBossArtifacts554.map(r=>r[1])])];}
 function pirateArtifactCount486(){return pirateAllArtifacts486().filter(n=>pirateState473.artifacts.includes(n)).length;}
 function pirateArtifactsMenu483(){
- const m=pirateMeta483(),d=pirateState473,available=pirateAllArtifacts486();
- piratePanelList483('Morskie artefakty','Zebrano '+pirateArtifactCount486()+'/'+available.length+' • Aktywny: '+(m.equipped||'brak'),(body,btn)=>{
+ const m=pirateMeta483(),d=pirateState473,available=pirateAllArtifacts486(),active=pirateActiveArtifacts555(m);
+ piratePanelList483('Morskie artefakty','Zebrano '+pirateArtifactCount486()+'/'+available.length+' • Aktywne '+active.length+'/10 • Efekty sumują się do limitów balansu.',(body,btn)=>{
   body.classList.add('artifactGallery554');
-  btn('Zdejmij aktywny artefakt',()=>{m.equipped='';pirateSave473();pirateArtifactsMenu483();},!m.equipped);
-  for(const name of available){const a=pirateArtifactBonus554(name),owned=d.artifacts.includes(name),equipped=m.equipped===name;
-   const b=btn(name,()=>{m.equipped=name;pirateSave473();pirateArtifactsMenu483();},!owned||equipped);
+  btn('Zdejmij wszystkie artefakty',()=>{m.equipped555=[];m.equipped='';pirateSave473();pirateArtifactsMenu483();},!active.length);
+  for(const name of available){const a=pirateArtifactBonus554(name),owned=d.artifacts.includes(name),equipped=active.includes(name);
+   const b=btn(name,()=>{if(pirateToggleArtifact555(name,m)){pirateSave473();pirateArtifactsMenu483();}},!owned||(!equipped&&active.length>=10));
    b.classList.add('artifactCard554');b.classList.toggle('artifactLocked554',!owned);b.classList.toggle('artifactActive554',equipped);b.textContent='';
    const info=document.createElement('span'),head=document.createElement('strong'),source=document.createElement('small'),bonus=document.createElement('small');head.textContent=(owned?(equipped?'✓ ':''):'🔒 ')+name;source.textContent=pirateArtifactSource554(name);bonus.textContent=a?.[3]||'';info.append(head,source,bonus);b.append(pirateArtifactElement554(name),info);
   }
@@ -3305,7 +3390,7 @@ function pirateQuality498(){return typeof graphicsMode==='number'?[.46,.72,1,1.3
 function pirateDpr498(){const mobile=typeof matchMedia==='function'&&matchMedia('(pointer:coarse)').matches;return Math.max(.65,Math.min(mobile?2:2.5,(typeof window==='object'?window.devicePixelRatio||1:1)*pirateQuality498()));}
 function pirateDetail498(n){return Math.max(1,Math.round(n*Math.min(1.3,pirateQuality498())));}
 function pirateActButton483(label,aria,hold,fn,a){
- const b=document.createElement('button');b.textContent=label;b.setAttribute('aria-label',aria||label);if(['left','right','up','down'].includes(hold))b.dataset.dir498=hold;
+ const b=document.createElement('button');b.textContent=label;b.setAttribute('aria-label',aria||label);if(hold)b.dataset.hold555=hold;if(['left','right','up','down'].includes(hold))b.dataset.dir498=hold;
  if(hold==='jump'&&a.kind==='island501'){
   pirateBindJump552(b,a,()=>a.phase==='play'&&!piratePanel482);
  }else if(hold){b.onpointerdown=e=>{e.preventDefault();b.setPointerCapture?.(e.pointerId);pirateSetAction504(a,hold,true);};b.onpointerup=b.onpointercancel=b.onlostpointercapture=()=>pirateSetAction504(a,hold,false);}
@@ -3319,7 +3404,7 @@ function pirateActivityOpen483(a,title,left,right,info,draw,tick){
  const top=document.createElement('div');top.className='pirateActHeader483';let name=document.createElement('strong');name.textContent=title;
  const menu=document.createElement('button');menu.textContent='Menu';menu.onclick=()=>a.detail508?pirateCabinDetail508(a,null):pirateOpenPanel482();
  const full=document.createElement('button');full.textContent='⛶';full.onclick=()=>document.getElementById('fullscreenGame')?.click();
- top.append(name,menu,full);if(a.kind!=='cabin495'){const retreat=document.createElement('button');retreat.textContent=a.kind==='port509'?'Wypłyń (L / L3)':'Odwrót';retreat.onclick=()=>pirateActivityRetreat483();top.append(retreat);}
+ top.append(name,menu,full);if(a.kind==='port509'){const shopBtn=document.createElement('button');shopBtn.textContent='Sklep';shopBtn.onclick=pirateShopShortcut555;top.append(shopBtn);}if(a.kind!=='cabin495'){const retreat=document.createElement('button');retreat.textContent=a.kind==='port509'?'Wypłyń (L / L3)':'Odwrót';retreat.onclick=()=>pirateActivityRetreat483();top.append(retreat);}
  let hudHost=box;
  if(a.kind==='naval'){hudHost=document.createElement('div');hudHost.className='navalStack551';box.append(hudHost);}
  hudHost.append(top);
@@ -3362,7 +3447,7 @@ function pirateActivityRetreat483(){
 }
 function pirateActivityResult483(a,title,description){
  if(a.done)return;a.done=true;a.keys={};
- if(!a.box)return;const box=document.createElement('div');box.className='pirateActResult483';const h=document.createElement('h2');h.textContent=title;const p=document.createElement('p');p.textContent=description;const b=document.createElement('button');b.textContent=a.e?.endless483&&pirateMeta483().waveReady?'Przerwa między falami':a.kind==='dive'||a.kind==='wreck'?'Wróć na statek':'Wróć na mapę';b.onclick=pirateActivityClose483;box.append(h,p,b);
+ if(!a.box)return;const box=document.createElement('div');box.className='pirateActResult483';const h=document.createElement('h2');h.textContent=title;const p=document.createElement('p');p.textContent=description;const b=document.createElement('button');b.textContent=pirateMeta483().story.autoNext555?'Kontynuuj kampanię':a.e?.endless483&&pirateMeta483().waveReady?'Przerwa między falami':a.kind==='dive'||a.kind==='wreck'?'Wróć na statek':'Wróć na mapę';b.onclick=pirateActivityClose483;box.append(h,p,b);
  if(a.resultArtifact554){const card=document.createElement('div');card.className='artifactResult554';const label=document.createElement('strong');label.textContent='Zdobyto: '+a.resultArtifact554;card.append(pirateArtifactElement554(a.resultArtifact554,64),label);box.insertBefore(card,b);}
  if(a.storyNotice483){let note=document.createElement('p');note.textContent='Nowa wiadomość w dzienniku kampanii.';box.insertBefore(note,b);}
  a.box.append(box);a.controls.hidden=true;b.focus();
@@ -4400,11 +4485,11 @@ function pirateMapTap511(x,y){
  const site=pirateSite483(x,y);if(site&&site.kind!=='mine')return pirateSiteAction483(site);
  const extra=pirateExtraAt495(x,y);return extra?pirateExtraAction495(extra):false;
 }
-function pirateMap470(fromVillage511=false){if(!pirateUnlocked509){pirateGate470();return}if(pirateOverlay470)return;mode='pirate-map';pirateGlide476=null;pirateWeatherClock477=0;pirateDiscover479.clear();pirateCloudLayerCache511=null;pirateLoad473();pirateSeedSites483();pirateSeedExtra495();piratePortMigrate509();pirateReveal470();pirateDiscoverRewards495();pirateSave473();let root=document.createElement('section');pirateOverlay470=root;root.style.cssText='position:absolute;inset:0;z-index:99999;background:#0b2233;color:#ffe4a0;display:flex;flex-direction:column;padding:8px;box-sizing:border-box;overflow:hidden;touch-action:auto';root.id='pirateRoot473';for(const type of ['contextmenu','selectstart','dragstart'])root.addEventListener?.(type,e=>{if(!e.target?.closest?.('input,textarea,[contenteditable=true]'))e.preventDefault();});root.innerHTML='<header style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap"><strong>⚓ Maślane Morza</strong><small id="pirateMode509"></small><span id="pirateCount470"></span><div class="pirateHull484" role="progressbar" aria-label="Kadłub statku" aria-valuemin="0" aria-valuemax="100"><span id="pirateHullText484">Kadłub</span><div><i id="pirateHullFill484"></i></div></div><div class="pirateMapTop479"><button id="piratePause482">Menu</button><button id="pirateShop482">Sklep</button><button id="pirateInventory482">Ekwipunek</button><button id="pirateFull479" aria-label="Pełny ekran">⛶</button><button id="pirateExit470" aria-label="Wróć do portu wioski (L / L3)" title="Wróć do portu wioski • L / L3">Wróć do wioski</button></div></header><canvas id="pirateCanvas470" style="width:100%;height:auto;flex:1 1 0;min-height:0;object-fit:fill;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;image-rendering:pixelated;touch-action:none"></canvas><footer style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap"><span id="piratePlace470"></span><div class="pirateMapActions479"><button id="pirateDock470">Zacumuj</button><button id="pirateEnd470">Zamknij morza</button></div></footer>';(document.getElementById('stage')||document.body).append(root);document.body.classList?.add('pirate-open481');let tools=document.createElement('button');tools.id='pirateTools473';tools.textContent='⚓ Statek';tools.onclick=pirateTools473;const labBtn515=document.createElement('button');labBtn515.textContent='🧪 Testy';labBtn515.id='pirateLab515';labBtn515.onclick=pirateLabMenu515;labBtn515.hidden=!pirateAccess470;let chartBtn=document.createElement('button');chartBtn.id='pirateChart506';chartBtn.textContent=pirateChartOwned495()?'🗺 Mapa':'🗺 Mapa • 4000 🧈';chartBtn.title='Mapa morza • M / poprzedni superatak na padzie';chartBtn.onclick=()=>pirateChartMenu495(pirateUndock470);root.querySelector('.pirateMapActions479').prepend(chartBtn);root.querySelector('.pirateMapActions479').prepend(tools);if(pirateAccess470)root.querySelector('.pirateMapActions479').prepend(labBtn515);let resetBtn=null;if(pirateAccess470){resetBtn=document.createElement('button');resetBtn.id='pirateResetMap480';resetBtn.textContent='Reset mapy';resetBtn.onclick=pirateResetPrompt480;root.querySelector('.pirateMapActions479').prepend(resetBtn);}let repairNow=document.createElement('button');repairNow.textContent='Napraw statek';repairNow.hidden=true;repairNow.onclick=()=>pirateRepairMenu486(pirateIsPort483());repairNow.id='pirateRepairNow479';root.querySelector('.pirateMapActions479').prepend(repairNow);root.querySelector('#piratePause482').onclick=()=>pirateOpenPanel482();root.querySelector('#pirateShop482').textContent='Port';root.querySelector('#pirateShop482').onclick=()=>{if(pirateIsPort483())pirateEnterPort509();};root.querySelector('#pirateMode509').textContent=pirateAccess470?'TRYB TESTOWY':'Tryb przygody';root.querySelector('#pirateInventory482').onclick=()=>pirateOpenPanel482('inventory');root.querySelector('#pirateFull479').onclick=pirateFullscreen516;let cv=root.querySelector('canvas'),q=cv.getContext('2d'),layout={},visual479={},paintLast479=0,clockSave495=0;let dock=root.querySelector('#pirateDock470');root.querySelector('#pirateExit470').onclick=pirateMapExit550;root.querySelector('#pirateEnd470').onclick=()=>pirateClose470(true);dock.onclick=()=>pirateDock470();
+function pirateMap470(fromVillage511=false){if(!pirateUnlocked509){pirateGate470();return}if(pirateOverlay470)return;mode='pirate-map';pirateGlide476=null;pirateWeatherClock477=0;pirateDiscover479.clear();pirateCloudLayerCache511=null;pirateLoad473();pirateSeedSites483();pirateSeedExtra495();piratePortMigrate509();pirateReveal470();pirateDiscoverRewards495();pirateSave473();let root=document.createElement('section');pirateOverlay470=root;root.style.cssText='position:absolute;inset:0;z-index:99999;background:#0b2233;color:#ffe4a0;display:flex;flex-direction:column;padding:8px;box-sizing:border-box;overflow:hidden;touch-action:auto';root.id='pirateRoot473';for(const type of ['contextmenu','selectstart','dragstart'])root.addEventListener?.(type,e=>{if(!e.target?.closest?.('input,textarea,[contenteditable=true]'))e.preventDefault();});root.innerHTML='<header style="display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap"><strong>⚓ Maślane Morza</strong><small id="pirateMode509"></small><span id="pirateCount470"></span><div class="pirateHull484" role="progressbar" aria-label="Kadłub statku" aria-valuemin="0" aria-valuemax="100"><span id="pirateHullText484">Kadłub</span><div><i id="pirateHullFill484"></i></div></div><div class="pirateMapTop479"><button id="piratePause482">Menu</button><button id="pirateShop482">Sklep</button><button id="pirateInventory482">Ekwipunek</button><button id="pirateFull479" aria-label="Pełny ekran">⛶</button><button id="pirateExit470" aria-label="Wróć do portu wioski (L / L3)" title="Wróć do portu wioski • L / L3">Wróć do wioski</button></div></header><canvas id="pirateCanvas470" style="width:100%;height:auto;flex:1 1 0;min-height:0;object-fit:fill;aspect-ratio:auto;border:0;border-radius:0;box-shadow:none;image-rendering:pixelated;touch-action:none"></canvas><footer style="display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap"><span id="piratePlace470"></span><div class="pirateMapActions479"><button id="pirateDock470">Zacumuj</button><button id="pirateEnd470">Zamknij morza</button></div></footer>';(document.getElementById('stage')||document.body).append(root);document.body.classList?.add('pirate-open481');let tools=document.createElement('button');tools.id='pirateTools473';tools.textContent='⚓ Statek';tools.onclick=pirateTools473;const labBtn515=document.createElement('button');labBtn515.textContent='🧪 Testy';labBtn515.id='pirateLab515';labBtn515.onclick=pirateLabMenu515;labBtn515.hidden=!pirateAccess470;let chartBtn=document.createElement('button');chartBtn.id='pirateChart506';chartBtn.textContent=pirateChartOwned495()?'🗺 Mapa':'🗺 Mapa • 4000 🧈';chartBtn.title='Mapa morza • M / poprzedni superatak na padzie';chartBtn.onclick=()=>pirateChartMenu495(pirateUndock470);root.querySelector('.pirateMapActions479').prepend(chartBtn);root.querySelector('.pirateMapActions479').prepend(tools);if(pirateAccess470)root.querySelector('.pirateMapActions479').prepend(labBtn515);let resetBtn=null;if(pirateAccess470){resetBtn=document.createElement('button');resetBtn.id='pirateResetMap480';resetBtn.textContent='Reset mapy';resetBtn.onclick=pirateResetPrompt480;root.querySelector('.pirateMapActions479').prepend(resetBtn);}let repairNow=document.createElement('button');repairNow.textContent='Napraw statek';repairNow.hidden=true;repairNow.onclick=()=>pirateRepairMenu486(pirateIsPort483());repairNow.id='pirateRepairNow479';root.querySelector('.pirateMapActions479').prepend(repairNow);root.querySelector('#piratePause482').onclick=()=>pirateOpenPanel482();root.querySelector('#pirateShop482').onclick=pirateShopShortcut555;root.querySelector('#pirateMode509').textContent=pirateAccess470?'TRYB TESTOWY':'Tryb przygody';root.querySelector('#pirateInventory482').onclick=()=>pirateOpenPanel482('inventory');root.querySelector('#pirateFull479').onclick=pirateFullscreen516;let cv=root.querySelector('canvas'),q=cv.getContext('2d'),layout={},visual479={},paintLast479=0,clockSave495=0;let dock=root.querySelector('#pirateDock470');root.querySelector('#pirateExit470').onclick=pirateMapExit550;root.querySelector('#pirateEnd470').onclick=()=>pirateClose470(true);dock.onclick=()=>pirateDock470();
 function paint(t){
  if(!root.isConnected)return;
  const chartLabel=pirateChartOwned495()?'🗺 Mapa':'🗺 Mapa • 4000 🧈';if(chartBtn.textContent!==chartLabel)chartBtn.textContent=chartLabel;chartBtn.disabled=!!pirateGlide476;
- if(piratePreview470||piratePanel482){paintLast479=t;pirateWeatherClock477=t;pirateRAF470=requestAnimationFrame(paint);return;}
+ if(pirateAutoStory555()||piratePreview470||piratePanel482){paintLast479=t;pirateWeatherClock477=t;pirateRAF470=requestAnimationFrame(paint);return;}
  const dpr498=pirateDpr498(),w=Math.round(cv.clientWidth*dpr498),h=Math.round(cv.clientHeight*dpr498),dt=paintLast479?Math.min(.1,Math.max(0,(t-paintLast479)/1000)):0;paintLast479=t;if(!w||!h){pirateRAF470=requestAnimationFrame(paint);return}
  if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}
  pirateWeather477(t);pirateClockAdvance495(dt/240);clockSave495+=dt;if(clockSave495>=20){clockSave495=0;pirateSave473();}
@@ -4452,7 +4537,7 @@ function paint(t){
  const hp=Math.max(0,Math.min(100,d.hp)),hf=root.querySelector('#pirateHullFill484'),ht=root.querySelector('#pirateHullText484');if(hf.style.width!==hp+'%')hf.style.width=hp+'%';const color=hp<30?'linear-gradient(90deg,#a84b50,#e48a72)':'linear-gradient(90deg,#4a997d,#9ada9d)';if(hf.style.background!==color)hf.style.background=color;const hullText='Kadłub '+Math.ceil(hp)+'%';if(ht.textContent!==hullText){ht.textContent=hullText;hf.parentElement?.parentElement?.setAttribute('aria-valuenow',String(Math.ceil(hp)));}
  const count=root.querySelector('#pirateCount470'),ct=(prestigeTitle514()?'♛ '+prestigeTitle514()+' • ':'')+pirateClockLabel495()+' • '+pirateDifficulty494().name+' • Odkryto '+pirateSeen470.size+'/'+(pirateMapW479*pirateMapH479)+' • '+(p.x+1)+','+(p.y+1);if(count.textContent!==ct)count.textContent=ct;
  const place=root.querySelector('#piratePlace470'),pt=(tiny?tiny.name:island?island[0]:port?port.name:storyAt?story.name:site?pirateSiteLabel483(site):extra?extra.name:near?pirateSiteLabel483(near)+' w pobliżu':'Otwarte morze')+(current?' · Prąd '+(current.dx>0?'→':current.dx<0?'←':current.dy>0?'↓':'↑'):'')+' · '+d.weather+(d.vortex?' ('+Math.ceil(d.vortex.remaining)+' s)':'')+' · Kadłub '+d.hp+'%'+' · Żagle '+Math.ceil(d.sails)+'%'+(d.hp<1?' · UNIERUCHOMIONY – napraw kadłub':d.sails<=0?' · UNIERUCHOMIONY – napraw żagle':'');
- if(place.textContent!==pt)place.textContent=pt;const action=storyAt?'Cel fabuły':island||tiny||port?'Zacumuj':site&&site.kind!=='mine'?site.kind==='patrol'?'Atakuj okręt':'Zbadaj':near?(near.kind==='patrol'?'Atakuj okręt':'Zbadaj'):extra?(extra.kind==='merchant'?'Handluj':extra.kind==='legend'?'Atakuj legendę':extra.kind==='fish'?'Łów ryby':'Zbadaj'):'Zacumuj';if(dock.textContent!==action)dock.textContent=action;dock.disabled=(!island&&!tiny&&!port&&!storyAt&&(!site||site.kind==='mine')&&!near&&!extra)||!!m;tools.disabled=!!m;labBtn515.disabled=!!m||!!d.enemy;root.querySelector('#pirateShop482').hidden=!pirateIsPort483();for(const id of ['#piratePause482','#pirateShop482','#pirateInventory482'])root.querySelector(id).disabled=!!m;if(resetBtn)resetBtn.disabled=!!m||!!d.enemy;repairNow.hidden=(d.hp>=1&&d.sails>0)||!!d.enemy||!!m;repairNow.textContent=(d.hp<1?'Napraw kadłub':'Napraw żagle')+(pirateLabFree515()?' (test: 0 masła)':'');
+ if(place.textContent!==pt)place.textContent=pt;const action=storyAt?'Cel fabuły':island||tiny||port?'Zacumuj':site&&site.kind!=='mine'?site.kind==='patrol'?'Atakuj okręt':'Zbadaj':near?(near.kind==='patrol'?'Atakuj okręt':'Zbadaj'):extra?(extra.kind==='merchant'?'Handluj':extra.kind==='legend'?'Atakuj legendę':extra.kind==='fish'?'Łów ryby':'Zbadaj'):'Zacumuj';if(dock.textContent!==action)dock.textContent=action;dock.disabled=(!island&&!tiny&&!port&&!storyAt&&(!site||site.kind==='mine')&&!near&&!extra)||!!m;tools.disabled=!!m;labBtn515.disabled=!!m||!!d.enemy;root.querySelector('#pirateShop482').hidden=false;for(const id of ['#piratePause482','#pirateShop482','#pirateInventory482'])root.querySelector(id).disabled=!!m;if(resetBtn)resetBtn.disabled=!!m||!!d.enemy;repairNow.hidden=(d.hp>=1&&d.sails>0)||!!d.enemy||!!m;repairNow.textContent=(d.hp<1?'Napraw kadłub':'Napraw żagle')+(pirateLabFree515()?' (test: 0 masła)':'');
  pirateRAF470=requestAnimationFrame(paint);
 }
 function mapClick478(ev){
@@ -4635,7 +4720,7 @@ function islandFoeAttack507(a,f,dif){
  switch(f.type){
  case 5:f.charge507=.48;f.chargeDir507=d;f.cd=3.1*dif.cool;break;
  case 6:add('beam',f.x,f.y-30,{r:155,delay:.65,life:2.75,angle:d>0?-.3:Math.PI+.3});f.cd=4.1*dif.cool;break;
- case 7:f.charge507=.31;f.chargeDir507=d;f.cd=3.2*dif.cool;break;
+ case 7:f.charge507=.31;f.chargeDir507=d;f.cd=2.45*dif.cool;break;
  case 8:add('spore',f.x,f.y,{r:145,delay:.85,life:3.4});f.cd=4.4*dif.cool;break;
  case 9:add('magnet',a.x,a.y-25,{r:95,delay:1,life:4.25});f.cd=5.1*dif.cool;break;
  case 10:add('echo',a.x,a.y,{r:23,path:(a.trail507||[]).slice(-12).map(p=>({...p})),delay:.85,life:3.5});f.cd=4.6*dif.cool;break;
@@ -5098,7 +5183,7 @@ function islandHazardTick501(a,dt){
 function islandFoeTick501(a,f,dt){
  const swim=a.area.swim,dif=pirateDifficulty494({difficulty494:a.difficulty494}),distance=a.x-f.x,range=Math.abs(distance),dy=a.y-f.y;
  f.cd-=dt;f.guardFlash508=Math.max(0,(f.guardFlash508||0)-dt);f.guardOpen508=Math.max(0,(f.guardOpen508||0)-dt);if(f.boss)f.specialCD-=dt;f.dodgeCD=Math.max(0,f.dodgeCD-dt);f.dodgeT=Math.max(0,f.dodgeT-dt);f.hitFlash=Math.max(0,(f.hitFlash||0)-dt);f.meleeFlash506=Math.max(0,(f.meleeFlash506||0)-dt);f.stamina=Math.min(100,f.stamina+12*dt);
- if(f.boss){const old=f.phase;f.phase=Math.min(a.area.def.phases,Math.max(1,1+Math.floor((1-f.hp/f.max)*a.area.def.phases)));f.guard502=Math.max(0,(f.guard502||0)-dt);f.phaseFlash502=Math.max(0,(f.phaseFlash502||0)-dt);
+ if(f.boss){bossContact555(a,f,[a],dt,true);const old=f.phase;f.phase=Math.min(a.area.def.phases,Math.max(1,1+Math.floor((1-f.hp/f.max)*a.area.def.phases)));f.guard502=Math.max(0,(f.guard502||0)-dt);f.phaseFlash502=Math.max(0,(f.phaseFlash502||0)-dt);
  if(f.phase>old){f.phaseFlash502=2.0;f.specialCD=Math.min(f.specialCD,4.7);islandSpark501(a,f.x,f.y-50,'#ffd688',18);}}
  const incoming=a.pending&&range<(f.boss?150:96)&&Math.abs(dy)<85&&(f.x-a.x)*a.pending.dir>-10?a.pending:a.projectiles.find(p=>p.team==='player'&&Math.abs(p.x-f.x)<125&&Math.abs(p.y-(f.y-28))<65&&(f.x-p.x)*p.dir>=0)||((a.skillWind496&&range<155)?a.skillWind496:null);
  if(!f.boss&&f.type===7&&incoming&&!(f.guardOpen508>0)&&!f.charge507){const source=incoming.team==='player'?incoming.x:a.x;f.dir=Math.sign(source-f.x)||f.dir;}
@@ -5107,11 +5192,11 @@ function islandFoeTick501(a,f,dt){
   f.dodgeT=f.boss?.33:.24;f.dodgeVX=retreat*(f.boss?320:230);f.dodgeCD=(f.boss?1.8:3.2)*dif.dodgeCool;f.stamina-=22;if(!swim&&f.ground)f.vy=f.boss?-465:-350;if(swim)f.y=islandClamp501(f.y+(a.y>f.y?-50:50),85,354);
  }}
  if(f.dodgeT>0){f.x+=f.dodgeVX*dt;}
- else if(f.charge507>0){f.charge507=Math.max(0,f.charge507-dt);if(f.type===7&&!f.charge507)f.guardOpen508=1.05;f.x+=f.chargeDir507*360*dt;if(range<58&&Math.abs(dy)<55)islandHurt501(a);}
+ else if(f.charge507>0){f.charge507=Math.max(0,f.charge507-dt);if(f.type===7&&!f.charge507)f.guardOpen508=.75;f.x+=f.chargeDir507*360*dt;if(range<58&&Math.abs(dy)<55)islandHurt501(a);}
  else if(f.wind>0){f.wind-=dt;if(f.wind<=0){
   if(f.special)islandBossSpecial501(a,f);
   else if(f.boss||f.attack504==='melee'||f.type===0){
-   if(f.boss)f.meleeFlash506=.35;if(range<(f.boss?144:57)&&Math.abs(dy)<(f.boss?118:48))islandHurt501(a);f.cd=(f.boss?1.95:1.55)*dif.cool;
+   if(f.boss)f.meleeFlash506=.35;if(range<(f.boss?144:57)&&Math.abs(dy)<(f.boss?118:48))islandHurt501(a);f.cd=(f.boss?1.95:1.55)*dif.cool;if(f.boss)bossNormalAttack555(a,f,[a],true);
   }else if(f.type===1){
    const dist=Math.max(1,Math.hypot(distance,dy));islandHazard501(a,'hook',f.x,f.y,{owner:f,delay:0,life:2.3,r:22,vx:distance/dist*395,vy:dy/dist*395,dir:Math.sign(distance)||f.dir});f.cd=3.6*dif.cool;
   }else if(f.type===2){
@@ -5133,9 +5218,9 @@ function islandFoeTick501(a,f,dt){
     else if(range<132&&Math.abs(dy)<115&&f.cd<=0){f.wind=.40;f.special=false;}
   }else{
     if(f.x<=f.lo+2)f.dir=1;if(f.x>=f.hi-2)f.dir=-1;
-    if(f.type===7&&range<170&&!f.guardOpen508){f.dir=Math.sign(distance)||f.dir;if(range>70)f.x+=f.dir*32*dt;}else f.x+=f.dir*(45+a.index*2+f.type*4)*dt;
+    if(f.type===7&&range<170&&!f.guardOpen508){f.dir=Math.sign(distance)||f.dir;if(range>70)f.x+=f.dir*48*dt;}else f.x+=f.dir*(45+a.index*2+f.type*4)*dt;
     if(swim)f.y+=Math.sin(a.clock*1.7+f.lo)*13*dt;
-    let reach=islandEnemyReach507(f.type);if(range<reach&&Math.abs(dy)<(swim?105:65)&&f.cd<=0){f.dir=Math.sign(distance)||f.dir;f.attack504=range<55&&Math.abs(dy)<48?'melee':'special';f.wind=f.attack504==='melee'?.34:.72;}
+    let reach=islandEnemyReach507(f.type);if(range<reach&&Math.abs(dy)<(swim?105:65)&&f.cd<=0){f.dir=Math.sign(distance)||f.dir;f.attack504=range<55&&Math.abs(dy)<48?'melee':'special';f.wind=f.type===7?(f.attack504==='melee'?.18:.40):f.attack504==='melee'?.34:.72;}
   }
  }
  f.x=islandClamp501(f.x,f.lo,f.hi);if(!swim)islandLand501(a,f,dt,false);else f.y=islandClamp501(f.y,85,354);
@@ -5156,7 +5241,7 @@ function islandTick501(a,dt){
  a.vx+=(desired-a.vx)*Math.min(1,accel*dt);if(a.dashT479>0)a.vx=a.dashDir*500;
  if(swim){const sy=(k.down?1:0)-(k.up||k.jump?1:0);a.vy+=(sy*190-a.vy)*Math.min(1,8*dt);a.y=islandClamp501(a.y+a.vy*dt,70,354);a.oxygen=Math.max(0,a.oxygen-dt*3.2);if(a.area.objects.some(o=>o.kind==='air'&&Math.hypot(a.x-o.x,a.y-o.y)<65))a.oxygen=Math.min(100,a.oxygen+dt*34);if(!a.oxygen)islandHurt501(a,true);}
  else if(flooded){const sy=(k.down?1:0)-(k.up||k.jump?1:0);a.ground=false;a.floor=null;a.vy+=(sy*175-(!sy&&a.y>tide+24?35:0)-a.vy)*Math.min(1,8*dt);const oldY=a.y;a.y=islandClamp501(a.y+a.vy*dt,tide-10,395);if(a.vy>0){const floor=a.area.platforms.filter(p=>islandPlatformActive501(a,p)&&a.x>=p.l&&a.x<=p.r&&oldY<=p.y+2&&a.y>=p.y).sort((j,k)=>j.y-k.y)[0];if(floor){a.y=floor.y;a.vy=0;}}if(a.y<=tide-9&&sy<0)a.vy=-310;}else if(dt>0){pirateIslandJump511(a,!!(k.jump||k.up));}if(swim||flooded){a.jumpQueue552=0;a.jumpHeld=!!k.jump;}
- a.x=islandMoveHorizontal502(a,a,islandClamp501(a.x+a.vx*dt,a.left502?0:17,a.cleared?a.area.width+25:a.area.width-16));
+ a.x=islandMoveHorizontal502(a,a,islandClamp501(a.x+a.vx*dt,a.left502?0:17,a.cleared?a.area.width+25:a.area.width-16));bossKnockMotion555(a,a,dt,true);
  if(!swim&&!flooded)islandLand501(a,a,dt,true);
  if(a.index>=10){a.trail507??=[];a.trailTimer507=(a.trailTimer507||0)+dt;if(a.trailTimer507>=.1){a.trailTimer507=0;a.trail507.push({x:a.x,y:a.y});if(a.trail507.length>25)a.trail507.shift();}a.tideWet507=false;}
  for(const p of a.area.platforms){if(p.fall>0){p.fall-=dt;if(p.fall<=0){p.fall=0;p.collapsed505=true;p.broken=0;for(let x=p.l+8;x<p.r;x+=16)islandSpark501(a,x,p.y+5,'#c7eef6',2);if(a.floor===p){a.ground=false;a.floor=null;}}}if(p.broken>0&&!p.collapsed505)p.broken=Math.max(0,p.broken-dt);}
@@ -6170,6 +6255,7 @@ function pirateCrewMenu478(){
 
 const pirateAmmo473=['Zwykła','Ognista','Łańcuchowa','Wybuchowa','Lodowa','Maślana'];
 const pirateBoss473=[['Czosnkowy Korsarz',450,3],['Czosnkowy Kapitan Zardzewiałej Floty',650,3],['Widmowy Czosnek',850,4],['Czosnkowy Krab Pancerny',950,4],['Czosnkowy Admirał Czarnego Żagla',1200,5]];
+const pirateDeckOnlyBosses555=[["Czosnkowy Władca Wiatrów", 850, 3], ["Czosnkowy Chronometrysta", 980, 4], ["Czosnkowy Sieciarz", 1050, 4], ["Czosnkowy Pirotechnik", 1130, 4], ["Czosnkowy Mistrz Wahadeł", 1250, 5]];
 const pirateArtifacts473=['Kompas Szkarłatnego Kapra','Pancerz sztormowy','Perła głębin','Widmowa Kotwica','Pieczęć Srebrnego Korsarza','Złote Masło Oceanów','Perła Burzy','Lodowy Kompas','Rubin Lawy','Klejnot Głębin','Moneta Umarłych','Mapa Króla','Złota Kotwica','Puchar Kapitana','Szmaragd Pnączy'];
 const pirateChapters473=['Zaginiony kompas','Wojna z piratami','Gniew oceanu','Tajemnica głębin','Klątwa umarłych','Ostatni król'];
 function pirateRank473(){return ['Szczur lądowy','Marynarz','Pirat','Kapitan','Postrach Mórz','Legenda Mórz','Władca Maślanych Mórz'][[0,100,300,750,1500,3000,5000].filter(n=>pirateState473.rep>=n).length-1]}
@@ -6187,7 +6273,7 @@ function pirateTimers480(){
 // Beta 53 — independent shuffle bags for the five dedicated raid bosses.
 // The story and legendary captains keep their own encounters; island bosses remain on land.
 function pirateNextAmbushBoss553(naval=false){
- const d=pirateState473,pool=pirateBoss473,key=naval?'ambushNavalBosses553':'ambushDeckBosses553';
+ const d=pirateState473,pool=naval?pirateBoss473:[...pirateBoss473,...pirateDeckOnlyBosses555],key=naval?'ambushNavalBosses553':'ambushDeckBosses553';
  let seen=Array.isArray(d[key])?[...new Set(d[key].filter(n=>typeof n==='string').map(pirateName500).filter(n=>pool.some(b=>b[0]===n)))]:[];
  let available=pool.filter(b=>!seen.includes(b[0]));
  if(!available.length){
@@ -6237,8 +6323,8 @@ function pirateStep473(){
   const kind=['wreck','cargo'][pirateRoll480(0,1)];const site=d.expansion483.sites.length<360?pirateSpawnSite483(kind):null;if(site)d.event=pirateSiteLabel483(site)+' • pole '+(site.x+1)+','+(site.y+1);
  }
 }
-function pirateResumeEncounter483(){pirateMeta483();const e=pirateState473.enemy;if(!e)return;if(pirateState473.hp<1){pirateState473.enemy=null;pirateSave473();return;} if(e.naval483)pirateStartNaval483(e);else deckStart474();}
-function pirateEncounter473(name,hp,phases,ambush481=false,naval483=false,shipClass484=null){let d=pirateState473;if(d.enemy||d.hp<=0)return;d.attackWait480=Math.max(Number(d.attackWait480)||0,pirateAttackWait494());d.enemy=pirateTuneEncounter494({name,hp,max:hp,phases,turn:0,ambush481,naval483,shipClass484});pirateSave473();pirateResumeEncounter483()}
+function pirateResumeEncounter483(){pirateMeta483();const e=pirateState473.enemy;if(!e)return;if(pirateState473.hp<1){pirateState473.enemy=null;pirateSave473();return;} if(pirateDeckOnlyBosses555.some(b=>b[0]===e.name)){e.naval483=false;e.shipClass484=null;}if(e.naval483)pirateStartNaval483(e);else deckStart474();}
+function pirateEncounter473(name,hp,phases,ambush481=false,naval483=false,shipClass484=null){if(pirateDeckOnlyBosses555.some(b=>b[0]===name)){naval483=false;shipClass484=null;}let d=pirateState473;if(d.enemy||d.hp<=0)return;d.attackWait480=Math.max(Number(d.attackWait480)||0,pirateAttackWait494());d.enemy=pirateTuneEncounter494({name,hp,max:hp,phases,turn:0,ambush481,naval483,shipClass484});pirateSave473();pirateResumeEncounter483()}
 function pirateTools473(){
  if(!pirateOverlay470||deck474||treasure481||pirateActivity483||pirateGlide476)return;
  const d=pirateState473,m=pirateMeta483(),port=pirateIsPort483();
@@ -6345,7 +6431,17 @@ const navalCaptains498={
  kotwica:{name:'Czosnkowy Kat Kotwicy',shape:8,col:'#654d3d',metal:'#e2a56d',dark:'#302d35',attack:'Łańcuch kotwicy',pattern:'chain'},
  sol:{name:'Czosnkowa Królowa Soli',shape:9,col:'#83979a',metal:'#f8e6d1',dark:'#364f61',attack:'Solny wir',pattern:'salt'},
  kartograf:{name:'Czosnkowy Kartograf Cieni',shape:10,col:'#67548d',metal:'#debdff',dark:'#30243f',attack:'Pieczęcie nawigacyjne',pattern:'runes'},
- komodor:{name:'Czosnkowy Komodor Karmazynowej Bandery',shape:11,col:'#81344c',metal:'#ffd68a',dark:'#321f36',attack:'Ostateczna kanonada',pattern:'barrage'}
+ komodor:{name:'Czosnkowy Komodor Karmazynowej Bandery',shape:11,col:'#81344c',metal:'#ffd68a',dark:'#321f36',attack:'Ostateczna kanonada',pattern:'barrage'},
+ raid555_0:{"name": "Czosnkowy Korsarz", "shape": 12, "col": "#a34a55", "metal": "#f2bf8c", "dark": "#452d3d", "attack": "Trzy cięcia korsarza", "pattern": "duel"},
+ raid555_1:{"name": "Czosnkowy Kapitan Zardzewiałej Floty", "shape": 13, "col": "#917259", "metal": "#ffca83", "dark": "#433633", "attack": "Wyrzut nitów", "pattern": "rivets"},
+ raid555_2:{"name": "Widmowy Czosnek", "shape": 14, "col": "#367e83", "metal": "#abf3d9", "dark": "#243445", "attack": "Widmowe powtórzenie", "pattern": "echo"},
+ raid555_3:{"name": "Czosnkowy Krab Pancerny", "shape": 15, "col": "#a76044", "metal": "#ffc78f", "dark": "#522e3a", "attack": "Szczęki pancerza", "pattern": "pincer"},
+ raid555_4:{"name": "Czosnkowy Admirał Czarnego Żagla", "shape": 16, "col": "#524864", "metal": "#e5bd83", "dark": "#292338", "attack": "Salwa rozkazów", "pattern": "orders"},
+ raid555_5:{"name": "Czosnkowy Władca Wiatrów", "shape": 17, "col": "#497c68", "metal": "#caffd8", "dark": "#293c3d", "attack": "Wściekły monsun", "pattern": "wind"},
+ raid555_6:{"name": "Czosnkowy Chronometrysta", "shape": 18, "col": "#826c47", "metal": "#ffe18e", "dark": "#3d3549", "attack": "Pęknięcie czasu", "pattern": "clock"},
+ raid555_7:{"name": "Czosnkowy Sieciarz", "shape": 19, "col": "#427687", "metal": "#b8e4d7", "dark": "#263d49", "attack": "Sieci z głębin", "pattern": "net"},
+ raid555_8:{"name": "Czosnkowy Pirotechnik", "shape": 20, "col": "#984b36", "metal": "#ffca75", "dark": "#412733", "attack": "Beczki prochowe", "pattern": "keg"},
+ raid555_9:{"name": "Czosnkowy Mistrz Wahadeł", "shape": 21, "col": "#747994", "metal": "#d9e3fa", "dark": "#31344a", "attack": "Wahadło wyroku", "pattern": "pendulum"}
 };
 function navalCaptain498(e){if(!e)return null;return navalCaptains498[e.legend495]||navalCaptains498[e.id]||Object.values(navalCaptains498).find(v=>v.name===e.name)||null;}
 const captainMechanics499=[
@@ -6360,7 +6456,17 @@ const captainMechanics499=[
  ['Harpun kotwicowy','Przeskocz harpun; unik zrywa łańcuch',20,false],
  ['Solne bagno','Wydostań się z wiru, użyj uniku',19,true],
  ['Bezpieczna pieczęć','Stań w zielonym kręgu przed końcem odliczania',22,true],
- ['Kanonada pokładowa','Wysoka salwa: zostań na dole. Niska: skacz!',21,true]
+ ['Kanonada pokładowa','Wysoka salwa: zostań na dole. Niska: skacz!',21,true],
+ ["Trzy cięcia korsarza", "Odsuń się od strony ostrza", 17, false],
+ ["Wyrzut nitów", "Unikaj rozgrzanych nitów na pokładzie", 19, true],
+ ["Widmowe powtórzenie", "Opuść własny ślad", 20, false],
+ ["Szczęki pancerza", "Przeskocz sunące szczęki", 18, false],
+ ["Salwa rozkazów", "Uciekaj ze znaczników bombardowań", 21, true],
+ ["Wściekły monsun", "Biegnij pod wiatr, unik oprze się wichurze", 19, true],
+ ["Pęknięcie czasu", "Opuść pole, zanim zegar wybije", 22, false],
+ ["Sieci z głębin", "Przeskocz sieć albo wyrwij się unikiem", 20, false],
+ ["Beczki prochowe", "Przeskocz toczące się beczki przed wybuchem", 20, true],
+ ["Wahadło wyroku", "Obserwuj tor wahadła, unikaj kuli", 22, false]
 ];
 function captainMechanic499(f){return captainMechanics499[navalCaptains498[f.captain498].shape];}
 function captainCooldown499(f,phase,dif){return Math.max(12,(captainMechanic499(f)[2]-(phase-1)*.65)*Math.max(.83,dif.cool));}
@@ -6369,8 +6475,127 @@ function captainSpecialDue499(a,f){return f.specialCD499<=0&&!captainActive499(a
 function captainBasic499(a,f,phase,living,dif){
  const ranged=captainMechanic499(f)[3];if(ranged)deckProjectile478(a,'enemy',f.x+f.dir*25,280,{x:f.aim},7+phase*2,345);
  else for(const z of living)if(Math.abs(z.x-f.x)<93&&(z.x-f.x)*f.dir>=-15)deckHurt478(a,z,8+phase*2);
- f.cd=Math.max(1.45,(ranged?2.9:2.55)-phase*.16)*dif.cool;f.wind=0;f.capMode499='';
+ bossNormalAttack555(a,f,living,false);f.cd=Math.max(1.45,(ranged?2.9:2.55)-phase*.16)*dif.cool;f.wind=0;f.capMode499='';
 }
+// Beta 55 — normal attacks, continuous contact and signature boarding hazards.
+function bossNormalAttack555(a,f,actors,island){
+ f.basicCount555=(f.basicCount555||0)+1;if(f.basicCount555%3)return false;
+ for(const z of actors){if(z.hp<=0||Math.abs(z.x-f.x)>165||Math.abs((island?z.y:310-captainHeight499(a,z))-(island?f.y:310-(f.hop||0)))>115)continue;
+  const dir=Math.sign(z.x-f.x)||-(f.dir||1);z.knockT555=.38;z.knockVX555=dir*465;z.root=0;
+  if(island)islandSpark501(a,z.x,z.y-30,'#f8deb4',9);else deckSpark478(a,z.x,280,'#f8deb4',9);
+ }return true;
+}
+function bossKnockMotion555(a,z,dt,island){
+ if(!(z.knockT555>0))return false;
+ const step=Math.min(dt,z.knockT555),amount=z.knockVX555*step*(.45+.55*z.knockT555/.38);
+ z.knockT555=Math.max(0,z.knockT555-dt);
+ if(island){z.x=islandMoveHorizontal502(a,z,islandClamp501(z.x+amount,17,a.area.width-16));z.vx=0;}
+ else z.x=deckClamp478(z.x+amount,65,1370);return true;
+}
+function bossContact555(a,f,actors,dt,island){
+ if(f.hp<=0)return;const map=f.contact555 instanceof Map?f.contact555:(f.contact555=new Map());
+ for(const z of actors){const zy=island?z.y:310-captainHeight499(a,z),fy=island?f.y:310-(f.hop||0);
+  if(z.hp<=0||Math.abs(z.x-f.x)>58||Math.abs(zy-fy)>75){map.delete(z);continue;}
+  const old=map.get(z)||0,newT=old+dt;map.set(z,newT);
+  if(old<3&&newT>=3&&z===a&&island)islandSay501(a,'Odsuń się od bossa!',1.2);
+  if(newT<4||old>=4&&Math.floor((old-4)/.42)===Math.floor((newT-4)/.42))continue;
+  if(z===a){if(a.dashT479>0||a.shieldTime>0||pirateLabProtect515())continue;
+   campaignVitalsHit489(a,a.maxStamina??maxStamina(),a.difficulty494);a.inv=Math.max(a.inv||0,.15);
+   pirateHitSound485('hurt');if(island)islandSpark501(a,a.x,a.y-25,'#f4a19b',5);else deckSpark478(a,a.x,a.y-25,'#f4a19b',5);
+  }else if(!z.dodgeT){z.hp=Math.max(0,z.hp-7*(z.stats480?.armor??1));z.hitFlash=.18;deckSpark478(a,z.x,280,'#f4a19b',5);}
+ }
+}
+function raidSpecialInit555(a,h){
+ const x=h.x,o=h.origin,cl=v=>deckClamp478(v,90,1350),mk=(x,start)=>({x:cl(x),start,hit:[]});
+ switch(h.kind){
+ case 'duel':h.life=3.15;h.actors=[{dir:h.dir,start:.9,hit:[]},{dir:-h.dir,start:1.75,hit:[]},{dir:h.dir,start:2.6,hit:[]}];break;
+ case 'rivets':h.life=4.2;h.actors=[mk(x-116,1),mk(x,1.65),mk(x+116,2.3),mk(x-58,3.0)];break;
+ case 'echo':h.life=4.3;h.path=[];h.recordAt=0;h.actors=[{x:x,y:281,hit:[]}];break;
+ case 'pincer':h.life=3.4;h.actors=[{x:cl(o-310),dir:1,start:.85,hit:[]},{x:cl(o+310),dir:-1,start:.85,hit:[]}];break;
+ case 'orders':h.life=4.7;h.actors=[mk(x-160,1.45),mk(x,1.45),mk(x+160,1.45),mk(x-80,3.35),mk(x+80,3.35),mk(x+240,3.35)];break;
+ case 'wind':h.life=4.6;h.r=140;h.dir=x>o?1:-1;break;
+ case 'clock':h.life=4.6;h.r=145;h.x=cl(x);break;
+ case 'net':h.life=5.0;h.actors=[mk(x-120,.9),mk(x,1.45),mk(x+120,2)];break;
+ case 'keg':h.life=4.8;h.actors=[{x:90,dir:1,start:.75,hit:[]},{x:1350,dir:-1,start:1.75,hit:[]},{x:90,dir:1,start:2.8,hit:[]}];break;
+ case 'pendulum':h.life=5;h.x=cl(x);h.r=38;h.actors=[{x:h.x,y:270,hit:[]}];break;
+ }
+}
+function raidSpecialTick555(a,h,old,dt,actors){
+ const t=h.t,f=h.owner,ht=z=>captainHeight499(a,z),near=(z,x,r)=>Math.abs(z.x-x)<r,hit=(z,b,full=true,extra=null)=>captainHit499(a,z,h,b,full,extra),cross=(at)=>old<at&&t>=at;
+ switch(h.kind){
+ case 'duel':for(const g of h.actors)if(cross(g.start))for(const z of actors)if(near(z,f.x,148)&&(z.x-f.x)*g.dir>=-22&&ht(z)<70)hit(z,g.hit,true);break;
+ case 'rivets':for(const g of h.actors)if(cross(g.start))for(const z of actors)if(near(z,g.x,34))hit(z,g.hit,true);break;
+ case 'echo':{
+   if(t<1.2&&t>=h.recordAt){h.path.push({x:h.target.x,y:281-ht(h.target)});h.recordAt=t+.09;}
+   if(t>=1.55&&h.path.length){const g=h.actors[0],n=Math.min(h.path.length-1,Math.floor((t-1.55)/.17));Object.assign(g,h.path[n]);for(const z of actors)if(near(z,g.x,38)&&Math.abs(281-ht(z)-g.y)<36)hit(z,g.hit,true);}
+   break;}
+ case 'pincer':for(const g of h.actors)if(t>=g.start){const prev=g.x;g.x+=g.dir*225*dt;for(const z of actors)if(captainCross499(z,prev,g.x,40)&&ht(z)<54)hit(z,g.hit,false);}break;
+ case 'orders':for(const g of h.actors)if(cross(g.start))for(const z of actors)if(near(z,g.x,50))hit(z,g.hit,true);break;
+ case 'wind':if(t>.8&&t<4.2){for(const z of actors){if(z.dashT479>0||z.dodgeT>0)continue;const dir=t<2.6?h.dir:-h.dir,prev=z.x;z.x=deckClamp478(z.x+dir*(ht(z)>28?170:105)*dt,65,1370);if(Math.abs(z.x-prev)<1&&(z.x<68||z.x>1367))hit(z,h.hit,true);}}break;
+ case 'clock':if(t>.8&&t<3.65){for(const z of actors)if(near(z,h.x,h.r)&&!z.dashT479&&!z.dodgeT){z.slow498=.12;z.x=deckClamp478(z.x+Math.sign(h.x-z.x)*30*dt,65,1370);}}
+   if(cross(3.65))for(const z of actors)if(near(z,h.x,h.r))hit(z,h.hit,true);break;
+ case 'net':for(const g of h.actors)if(t>g.start&&t<g.start+2.6)for(const z of actors){if(z.dashT479||z.dodgeT||ht(z)>40)continue;if(near(z,g.x,42)){z.slow498=.2;hit(z,g.hit,false,actor=>{actor.knockT555=.18;actor.knockVX555=Math.sign(g.x-actor.x)*130;});}}break;
+ case 'keg':for(const g of h.actors){if(t<g.start)continue;if(!g.boom){const prev=g.x;g.x+=g.dir*300*dt;if(g.x<65||g.x>1370||actors.some(z=>captainCross499(z,prev,g.x,26)&&ht(z)<33)){g.boom=t;g.x=deckClamp478(g.x);}}
+   if(g.boom&&t-g.boom>=.32&&t-g.boom<.65)for(const z of actors)if(near(z,g.x,70)&&ht(z)<76)hit(z,g.hit,true);}break;
+ case 'pendulum':{const g=h.actors[0],v=Math.sin((t-.75)*2.65)*1.13;g.x=h.x+Math.sin(v)*215;g.y=65+Math.cos(v)*215;
+   if(t>.75&&t<4.75)for(const z of actors)if(Math.hypot(g.x-z.x,g.y-(281-ht(z)))<44)hit(z,g.hit,true);break;}
+ }
+}
+function raidSpecialDraw555(q,a,h){
+ const t=h.t,f=h.owner,p=navalCaptains498[f.captain498],c=p?.metal||'#f9e3a8',d=p?.dark||'#353c45',R=(x,y,w,z,col)=>{q.fillStyle=col;q.fillRect(Math.round(x),Math.round(y),w,z)},P=(pts,col)=>treasurePoly481(q,pts,col),S=(pts,col,w=2)=>seaLine497(q,pts,col,w),E=(x,y,rx,ry,col)=>treasureOval481(q,x,y,rx,ry,col);
+ const mark=(x,r,start)=>{const u=Math.max(0,Math.min(1,1-(start-t)/.8));q.globalAlpha=.4+u*.45;R(x-r,306,2*r,3,c);for(let i=-r;i<r;i+=14)R(x+i,300,7,3,c);q.globalAlpha=1;};
+ const sparks=(x,y,n=7)=>{for(let j=0;j<n;j++){const v=j*2.399+t*3.2,rr=13+((j*37+t*66)%62);R(x+Math.sin(v)*rr,y+Math.cos(v)*rr,3,3,c);}};
+ q.globalAlpha=Math.min(1,(h.life-t)/.24);
+ switch(h.kind){
+ case 'duel':for(const g of h.actors){let u=t-g.start;if(u<-.7||u>.35)continue;const x=f.x,dir=g.dir;if(u<0){mark(x+dir*65,69,g.start);S([[x,264],[x+dir*115,233]],c,3);}else{const k=Math.max(0,1-u/.35);P([[x-5,298],[x+dir*55,248],[x+dir*145,221+70*(1-k)],[x+dir*120,276],[x+dir*22,305]],'#9a685f');S([[x,295],[x+dir*55,248],[x+dir*145,221+70*(1-k)]],c,6*k+1);sparks(x+dir*90,262,6);}}break;
+ case 'rivets':for(const g of h.actors){const u=t-g.start;if(u<0){mark(g.x,32,g.start);R(g.x-12,296,24,12,d);R(g.x-7,298,14,7,c);}else if(u<.55){const y=310-Math.min(1,u/.13)*100;P([[g.x-26,310],[g.x-9,y+20],[g.x,y],[g.x+12,y+30],[g.x+26,310]],'#9a5140');S([[g.x,310],[g.x,y]],c,6);sparks(g.x,y);}}break;
+ case 'echo':{for(const pt of h.path){q.globalAlpha=.26;R(pt.x-8,pt.y+18,16,3,c);}const g=h.actors[0];if(t>1.55){q.globalAlpha=.75;P([[g.x-23,g.y+29],[g.x-29,g.y-10],[g.x-11,g.y-30],[g.x,g.y-39],[g.x+12,g.y-30],[g.x+28,g.y-10],[g.x+22,g.y+29],[g.x+6,g.y+16],[g.x-5,g.y+30]],c);R(g.x-13,g.y-8,7,8,d);R(g.x+6,g.y-8,7,8,d);sparks(g.x,g.y);}}break;
+ case 'pincer':for(const g of h.actors){if(t<g.start){mark(g.x,42,g.start);continue;}const x=g.x,k=g.dir;P([[x-k*39,306],[x-k*44,268],[x-k*10,240],[x+k*45,258],[x+k*20,276],[x-k*2,276],[x+k*46,295],[x+k*17,309]],d);P([[x-k*32,300],[x-k*35,270],[x-k*8,249],[x+k*36,259],[x+k*13,270],[x-k*11,274],[x+k*36,296],[x+k*14,301]],c);R(x-5,278,10,9,'#432d36');}break;
+ case 'orders':for(const g of h.actors){const u=t-g.start;if(u<0&&u>-.95){mark(g.x,50,g.start);E(g.x,307,42,6,'#ad4d4860');S([[g.x,145],[g.x,285]],'#edbe8477',2);}else if(u>=0&&u<.55){const rad=13+u*100;E(g.x,288,rad,rad*.66,'#b7513b66');P([[g.x-rad,310],[g.x-rad*.45,282],[g.x,245],[g.x+rad*.35,278],[g.x+rad,310]],'#d8794a');P([[g.x-12,308],[g.x,268],[g.x+15,308]],c);sparks(g.x,280);}}break;
+ case 'wind':{const dir=t<2.6?h.dir:-h.dir;for(let i=0;i<20;i++){const x=((i*173+dir*t*300)%1410+1410)%1410,y=116+i%7*27;S([[x-dir*60,y+5],[x,y],[x+dir*16,y-4]],i%3===0?c:'#83cdb38c',i%3===0?3:2);}for(let j=0;j<5;j++){const x=670+j*25;P([[x,159],[x+dir*22,170],[x,181]],c);}}break;
+ case 'clock':{const x=h.x,r=h.r;E(x,230,r,76,'#bfa45128');q.strokeStyle=c;q.lineWidth=3;q.beginPath();q.ellipse(x,230,r,76,0,0,Math.PI*2);q.stroke();for(let i=0;i<12;i++){const v=i*Math.PI/6;S([[x+Math.cos(v)*(r-12),230+Math.sin(v)*65],[x+Math.cos(v)*r,230+Math.sin(v)*76]],c,3);}const v=t/3.65*Math.PI*2-Math.PI/2;S([[x,230],[x+Math.cos(v)*r*.77,230+Math.sin(v)*58]],c,5);E(x,230,8,7,d);mark(x,r,3.65);if(t>3.65){E(x,230,r*(1+(t-3.65)*.3),77,'#fff0a244');sparks(x,230,13);}}break;
+ case 'net':for(const g of h.actors){if(t<g.start){mark(g.x,45,g.start);continue;}if(t>g.start+2.6)continue;const u=Math.min(1,(t-g.start)*5),x=g.x,y=310-48*u;P([[x-43,309],[x-24,y],[x+24,y],[x+43,309]],'#244d5866');for(let i=-30;i<=30;i+=15){S([[x+i,309],[x+i+17,y],[x+i-6,309]],c,2);}S([[x-43,309],[x-24,y],[x+24,y],[x+43,309]],'#d1be92',3);R(x-45,305,9,5,d);R(x+36,305,9,5,d);}break;
+ case 'keg':for(const g of h.actors){if(t<g.start){mark(g.x,40,g.start);continue;}if(g.boom){const u=t-g.boom;if(u>.7)continue;const r=12+Math.max(0,u-.28)*180;E(g.x,290,r,r*.75,'#bd543b99');if(u>.32){E(g.x,290,r*.6,r*.5,c);sparks(g.x,287,11);}else R(g.x-3,265,6,6,c);continue;}const x=g.x,y=287;E(x,y+17,25,5,'#161b2899');P([[x-20,y-16],[x+17,y-16],[x+23,y-8],[x+23,y+12],[x+15,y+20],[x-19,y+20],[x-24,y+9],[x-24,y-8]],'#9f623a');R(x-20,y-11,40,5,d);R(x-21,y+9,42,5,d);S([[x-4,y-14],[x+4,y-4],[x-2,y+7]],'#d69459',3);S([[x+5,y-17],[x+13,y-25]],c,3);sparks(x+14,y-25,3);}break;
+ case 'pendulum':{const g=h.actors[0];S([[h.x,45],[g.x,g.y]],'#292a39',9);S([[h.x,45],[g.x,g.y]],c,3);for(let i=1;i<10;i++){const k=i/10;E(h.x+(g.x-h.x)*k,45+(g.y-45)*k,5,8,d);}E(g.x,g.y,32,31,d);E(g.x-4,g.y-5,24,24,p.col);for(let i=0;i<8;i++){const v=i*Math.PI/4+t;P([[g.x+Math.cos(v-.13)*28,g.y+Math.sin(v-.13)*28],[g.x+Math.cos(v)*42,g.y+Math.sin(v)*42],[g.x+Math.cos(v+.13)*28,g.y+Math.sin(v+.13)*28]],c);}R(g.x-9,g.y-12,12,8,c);break;}
+ }
+}
+function raidBossArt555(q,f,t,p){
+ const k=p.shape-12,col=p.col,m=p.metal,d=p.dark,H=[119,131,126,112,151,134,148,128,124,153][k],w=[40,44,43,59,48,42,43,48,45,46][k];
+ const R=(x,y,w,h,c)=>{q.fillStyle=c;q.fillRect(Math.round(x),Math.round(y),w,h)},P=(pts,c)=>treasurePoly481(q,pts,c),E=(x,y,rx,ry,c)=>treasureOval481(q,x,y,rx,ry,c),S=(pts,c,w=2)=>seaLine497(q,pts,c,w);
+ E(f.x,312,w+7,7,'#15182699');q.save();q.translate(f.x,310-(f.hop||0)+Math.sin(t*4)*1.4);if(f.dodgeT>0)q.globalAlpha=.65;
+ // Bulb silhouette, papery lobes, stem, no legs.
+ P([[-w,-10],[-w-7,-39],[-w+2,-77],[-19,-H+24],[-6,-H+16],[-6,-H],[9,-H],[15,-H+25],[w-4,-75],[w+7,-40],[w,-10],[21,-2],[-21,-2]],d);
+ P([[-w+6,-18],[-w+2,-46],[-w+9,-69],[-23,-H+27],[-7,-H+19],[5,-H+22],[19,-H+27],[w-8,-69],[w-1,-40],[w-6,-18],[18,-9],[-18,-9]],'#e5d7b6');
+ P([[-29,-16],[-35,-48],[-23,-H+33],[-14,-H+30],[-5,-38],[-11,-10]],'#b2a28f');P([[9,-10],[4,-42],[15,-H+32],[28,-H+25],[35,-43],[26,-16]],'#f7e9cf');R(-4,-H+3,10,22,'#859265');
+ P([[-w,-13],[-w-3,-38],[-24,-49],[0,-36],[25,-48],[w+3,-37],[w,-13],[22,-3],[-24,-3]],col);P([[-w,-13],[-w-3,-35],[-24,-45],[-20,-10]],d);R(-w+4,-19,w*2-8,5,m);
+ const face=-H+55;R(-22,face,13,12,'#27262b');R(9,face,13,12,'#27262b');R(-20,face+1,5,4,'#fff3d4');R(11,face+1,5,4,'#fff3d4');R(-9,face+22,18,4,d);
+ // Individual silhouette/gear, also distinct when viewed from afar.
+ if(k===0){P([[-w-15,-H+35],[-13,-H+9],[0,-H-6],[17,-H+9],[w+15,-H+35]],d);S([[-w-13,-H+33],[0,-H+18],[w+15,-H+33]],m,4);S([[w+8,-23],[w+34,-64],[w+39,-91]],m,7);}
+ else if(k===1){P([[-w-13,-H+42],[-w,-H+18],[w,-H+18],[w+13,-H+42]],col);R(-w-12,-H+37,w*2+24,6,m);for(let i=0;i<4;i++){R(-w+8+i*22,-28,11,14,m);}R(w+7,-64,21,52,d);R(w+11,-61,14,24,m);}
+ else if(k===2){P([[-w-11,-9],[-w-16,-78],[-14,-H+13],[16,-H+13],[w+16,-78],[w+11,-9],[w-12,-25],[0,-5],[-w+12,-25]],'#356867');q.globalAlpha*=.85;E(0,-H+33,31,9,'#c7fae6');R(-17,-H+48,9,8,'#0e4046');R(8,-H+48,9,8,'#0e4046');q.globalAlpha=1;}
+ else if(k===3){for(const v of [-1,1]){P([[v*28,-10],[v*57,-3],[v*76,-31],[v*65,-66],[v*47,-49],[v*51,-35],[v*26,-42]],col);S([[v*29,-42],[v*51,-35],[v*65,-66]],m,5);}R(-33,-H+22,66,12,m);}
+ else if(k===4){P([[-w-10,-H+32],[-31,-H+9],[-9,-H+25],[0,-H-11],[17,-H+8],[37,-H+7],[w+10,-H+32]],d);R(-w,-H+30,w*2,5,m);for(let i=0;i<3;i++){E(-17+i*17,-28,4,4,m);}S([[w+10,-9],[w+28,-H+22]],m,5);P([[w+28,-H+22],[w+58,-H+16],[w+28,-H+2]],col);}
+ else if(k===5){for(let j=0;j<3;j++){P([[-w+5,-54-j*11],[-w-38-j*4,-48-j*19],[-w-30,-26-j*12]],j%2?m:col);P([[w-5,-54-j*11],[w+38+j*4,-48-j*19],[w+30,-26-j*12]],j%2?m:col);}P([[-30,-H+28],[0,-H-13],[30,-H+28]],d);S([[-30,-H+28],[0,-H-13],[30,-H+28]],m,4);}
+ else if(k===6){E(0,-H+21,35,32,d);E(0,-H+21,29,25,m);E(0,-H+21,23,20,col);for(let i=0;i<12;i++){let v=i*Math.PI/6;R(Math.cos(v)*21-1,-H+21+Math.sin(v)*18-1,3,3,m);}S([[0,-H+21],[Math.cos(t*2)*18,-H+21+Math.sin(t*2)*17]],m,3);R(-20,-28,40,11,d);}
+ else if(k===7){P([[-w-11,-H+28],[-28,-H+7],[35,-H+4],[w+10,-H+29]],d);for(let i=-w;i<w;i+=12)S([[i,-43],[i+16,-7],[i-8,-7]],m,2);S([[w,-11],[w+27,-90]],m,5);E(w+27,-92,17,17,col);S([[w+11,-92],[w+43,-92],[w+27,-108],[w+27,-76]],m,2);}
+ else if(k===8){R(-w,-H+13,w*2,27,d);R(-w-5,-H+37,w*2+10,7,m);for(let i of [-1,1]){R(i*36-10,-42,20,34,d);R(i*36-7,-39,14,28,col);R(i*36-7,-33,14,4,m);}P([[w+5,-35],[w+27,-51],[w+36,-25],[w+15,-9]],col);E(w+24,-47,8,8,'#ffb665');}
+ else {P([[-w-7,-H+26],[-23,-H+2],[0,-H-12],[23,-H+2],[w+7,-H+26]],d);R(-w,-H+25,w*2,5,m);S([[w+8,-8],[w+25,-H+3]],m,5);E(w+31,-H+20,16,17,col);for(let i=0;i<4;i++)R(-25+i*14,-33,5,15,m);}
+ if(f.hitFlash>0){q.globalAlpha=.22;E(0,-55,w,50,'#ffffff');}q.restore();return H+15;
+}
+function raidShipArt555(q,x,y,t,i,damage){
+ const p=Object.values(navalCaptains498).find(v=>v.shape===17+i),c=p.metal,b=p.col,d=p.dark;const R=(x,y,w,h,col)=>{q.fillStyle=col;q.fillRect(x,y,w,h)},P=(pts,col)=>treasurePoly481(q,pts,col),S=(pts,col,w=2)=>seaLine497(q,pts,col,w),E=(x,y,rx,ry,col)=>treasureOval481(q,x,y,rx,ry,col);
+ q.save();q.translate(x,y+Math.sin(t*2+i)*2);
+ E(2,26,125,9,'#14314177');P([[-133,-17],[-106,-22],[-98,-45],[86,-42],[105,-17],[135,-18],[105,9],[72,28],[-78,28],[-119,9]],d);
+ P([[-119,-13],[-98,-20],[99,-20],[119,-13],[98,12],[68,23],[-71,23],[-106,8]],b);R(-91,-19,187,6,c);R(-84,7,161,4,d);for(let j=0;j<5;j++){R(-77+j*36,-11,15,12,d);R(-73+j*36,-8,8,6,'#171c28');}
+ S([[-66,-23],[-66,-109]],c,5);S([[19,-23],[19,-153]],c,6);S([[75,-24],[75,-94]],c,4);
+ if(i===0){for(let j=0;j<3;j++){const xx=-66+j*69,hh=91+j%2*34;P([[xx,-hh-25],[xx+48,-hh+6],[xx+44,-hh+39],[xx,-35]],d);P([[xx,-hh-20],[xx+42,-hh+7],[xx+36,-hh+35],[xx,-40]],b);S([[xx,-hh-20],[xx+42,-hh+7],[xx+36,-hh+35]],c,3);}}
+ else if(i===1){P([[-84,-111],[-31,-110],[-39,-38],[-79,-43]],b);P([[-29,-147],[67,-147],[57,-42],[-20,-42]],d);E(19,-94,32,31,c);E(19,-94,26,25,b);for(let k=0;k<12;k++){const a=k*Math.PI/6;R(17+Math.cos(a)*22,-96+Math.sin(a)*22,4,4,c);}S([[19,-94],[19+Math.sin(t)*18,-94-Math.cos(t)*18]],c,4);}
+ else if(i===2){P([[-107,-108],[-30,-108],[-42,-42],[-97,-42]],b);P([[-36,-146],[75,-146],[58,-39],[-24,-39]],b);for(let j=-100;j<67;j+=18){S([[j,-125],[j+50,-40]],c,2);S([[j+50,-125],[j,-40]],c,2);}S([[-109,-29],[-62,-112],[19,-150],[75,-94],[110,-29]],c,3);}
+ else if(i===3){P([[-98,-106],[-34,-106],[-38,-44],[-89,-44]],b);P([[-29,-149],[66,-149],[58,-47],[-22,-47]],d);for(let j=0;j<3;j++){const xx=-35+j*35;P([[xx,-54],[xx-10,-79],[xx+4,-113-Math.sin(t*5+j)*9],[xx+15,-85],[xx+12,-54]],j===1?c:b);}R(-25,-36,50,12,'#412328');for(let j=0;j<4;j++)E(-20+j*13,-31,5,4,c);}
+ else{P([[-100,-107],[-35,-107],[-44,-38],[-92,-38]],d);P([[-35,-145],[72,-145],[59,-43],[-24,-43]],b);S([[19,-153],[108,-118],[108,-55]],c,5);const v=Math.sin(t*1.6)*12;S([[108,-118],[108+v,-58]],c,3);E(108+v,-51,12,12,d);E(108+v,-51,8,8,c);S([[4,-122],[49,-73],[4,-60]],c,4);}
+ P([[19,-153],[57,-146],[45,-134],[19,-138]],b);R(22,-147,8,8,c);if(damage>0)for(let j=0;j<Math.ceil(damage*6);j++)R(-78+j*28,-3,14,5,'#1c2028');q.restore();
+}
+
 function navalCaptainAttack498(a,f,target,phase){
  const p=navalCaptains498[f.captain498];if(!p)return;
  const x=deckClamp478(Number.isFinite(f.aim)?f.aim:target.x),dir=Math.sign(x-f.x)||1,origin=f.x;
@@ -6388,6 +6613,7 @@ function navalCaptainAttack498(a,f,target,phase){
  case 'salt':h.life=4.4;h.r=172;break;
  case 'runes':h.life=3.5;h.r=100;h.x=deckClamp478(x+(x<720?195:-195),140,1300);break;
  case 'barrage':h.life=4.7;h.actors=[{x:40,dir:1,y:281,start:.55,hit:[]},{x:1400,dir:-1,y:201,start:1.7,hit:[]},{x:40,dir:1,y:281,start:2.85,hit:[]}];break;
+ default:raidSpecialInit555(a,h);break;
  }
  (a.captainHazards498??=[]).push(h);f.specialCD499=captainCooldown499(f,phase,pirateDifficulty494(pirateState473.enemy));f.cd=2.7;f.wind=0;f.capMode499='';deckSpark478(a,f.x,240,p.metal,10);
 }
@@ -6414,6 +6640,7 @@ function navalCaptainTick498(a,dt){
    case 'salt':if(t>.65)each(z=>{if(Math.abs(z.x-h.x)<h.r&&!(z===a?z.dashT479:z.dodgeT)){z.slow498=.14;z.x=deckClamp478(z.x+Math.sign(h.x-z.x)*Math.min(Math.abs(h.x-z.x),55*dt),65,1370);}});break;
    case 'runes':if(t>=2.85&&oldT<2.85){each(z=>{if(Math.abs(z.x-h.x)>h.r)captainHit499(a,z,h,h.hit,true,z=>{if(z===a&&a.skillMana496!==undefined)a.skillMana496=Math.max(0,a.skillMana496-3);});});pirateHitSound485('cannon');}break;
    case 'barrage':for(const g of h.actors)if(t>g.start){const old=g.x;g.x+=g.dir*650*dt;cross(old,g.x,18,z=>{if(Math.abs(281-captainHeight499(a,z)-g.y)<27)captainHit499(a,z,h,g.hit,true);});}break;
+ default:raidSpecialTick555(a,h,oldT,dt,actors);break;
   }
  }
  a.captainHazards498=(a.captainHazards498||[]).filter(h=>h.t<h.life&&h.owner.hp>0);
@@ -6423,10 +6650,11 @@ function captainBlock499(a,old,next){if(a.y<221)return next;for(const g of capta
 function captainBreak499(a,x,dir,damage,reach=85){let hit=false;for(const g of captainWalls499(a))if(Math.abs(g.x-x)<reach&&(g.x-x)*dir>=-12){g.hp=Math.max(0,g.hp-damage);deckSpark478(a,g.x,265,'#a8eced',6);pirateHitSound485('hit');hit=true;}return hit;}
 function navalCaptainEffects498(q,a){
  const P=(pts,col)=>treasurePoly481(q,pts,col),R=(x,y,w,h,c)=>{q.fillStyle=c;q.fillRect(x,y,w,h)},S=(pts,c,w=2)=>seaLine497(q,pts,c,w),E=(x,y,rx,ry,c)=>treasureOval481(q,x,y,rx,ry,c);
- for(const h of a.captainHazards498||[]){const c=navalCaptains498[h.owner.captain498]?.metal||'#ffd898',x=h.x,r=h.r,t=h.t,f=h.owner; q.save();
+ for(const h of a.captainHazards498||[]){const c=navalCaptains498[h.owner.captain498]?.metal||'#ffd898',x=h.x,r=h.r,t=h.t,f=h.owner; q.save();q.globalAlpha=Math.min(1,.35+t*3,Math.max(0,(h.life-t)/.18));
  const stripe=(x,r,col=c)=>{R(x-r,306,2*r,3,col);for(let n=-r;n<r;n+=15)R(x+n,301,7,3,col);};
  const ball=(x,y,col)=>{E(x+3,y+4,15,12,'#201d2b88');P([[x-12,y-8],[x-5,y-14],[x+8,y-11],[x+14,y],[x+8,y+12],[x-7,y+12],[x-14,y]],col);R(x-5,y-7,7,4,'#ffe9bd');};
  switch(h.kind){
+ default:raidSpecialDraw555(q,a,h);break;
  case 'trail':for(const xx of h.trails||[]) {q.globalAlpha=Math.max(.15,1-t*.37);P([[xx-18,310],[xx-13,286],[xx-2,294],[xx+4,273+Math.sin(xx+t*10)*6],[xx+16,310]],'#ff6c48');P([[xx-8,309],[xx,290],[xx+7,309]],'#ffd477');}q.globalAlpha=1;if(t<.8)S([[f.x-h.dir*105,286],[f.x,271]],c,5);break;
  case 'lightning':q.globalAlpha=.6;R(x-r,76,r*2,235,h.locked?'#ffe77b35':'#6dc8f329');stripe(x,r,h.locked?'#ffeb99':c);q.globalAlpha=1;E(x,96,23,10,'#4e586a');if(t>=1.72){S([[x-16,70],[x+12,136],[x-13,189],[x+16,236],[x,310]],'#73baff',13);S([[x-16,70],[x+12,136],[x-13,189],[x+16,236],[x,310]],'#fff9cd',5);}break;
  case 'beam':stripe(x,36);P([[f.x-9,207],[f.x+9,207],[x+29,309],[x-29,309]],'#ffe59c62');R(x-7,262,14,48,'#ffe4a0');E(x,307,31,5,c);break;
@@ -6445,7 +6673,7 @@ function navalCaptainEffects498(q,a){
 }
 
 function navalCaptainArt498(q,f,t){
- const p=navalCaptains498[f.captain498];if(!p)return 0;const k=p.shape,col=p.col,m=p.metal,d=p.dark,phase=deckPhase478(f),R=(x,y,w,h,c)=>{q.fillStyle=c;q.fillRect(Math.round(x),Math.round(y),w,h)},P=(pts,c)=>treasurePoly481(q,pts,c),E=(x,y,w,h,c)=>treasureOval481(q,x,y,w,h,c),S=(pts,c,w=2)=>seaLine497(q,pts,c,w);
+ const p=navalCaptains498[f.captain498];if(!p)return 0;if(p.shape>=12)return raidBossArt555(q,f,t,p);const k=p.shape,col=p.col,m=p.metal,d=p.dark,phase=deckPhase478(f),R=(x,y,w,h,c)=>{q.fillStyle=c;q.fillRect(Math.round(x),Math.round(y),w,h)},P=(pts,c)=>treasurePoly481(q,pts,c),E=(x,y,w,h,c)=>treasureOval481(q,x,y,w,h,c),S=(pts,c,w=2)=>seaLine497(q,pts,c,w);
  const H=[111,130,148,136,115,117,131,153,110,142,126,150][k];E(f.x,312,51,7,'#17162188');q.save();q.translate(f.x,310-(f.hop||0)+Math.sin(t*4+f.x*.03)*1.5);if(f.fade498>0)q.globalAlpha=.45;else if(f.dodgeT>0)q.globalAlpha=.7;
  const w=[38,46,28,44,55,43,38,53,60,47,37,48][k];
  const shapes=[
@@ -6611,7 +6839,7 @@ function deckActorMotion478(a,actor,dt){
 }
 // Crew decisions use predicted impacts, escape routes, health percentages and role-specific goals.
 function deckCrewThreat480(a,c,foes){
- const stat=c.stats480,threats=[];for(const h of a.captainHazards498||[]){if(h.kind==='lightning'&&h.locked&&h.t<1.72&&Math.abs(c.x-h.x)<h.r+45)threats.push({x:h.x,center:h.x,time:1.72-h.t,radius:h.r,projectile:false,dir:Math.sign(c.x-h.x)||1});
+ const stat=c.stats480,threats=[];for(const h of a.captainHazards498||[]){if(['rivets','orders','net'].includes(h.kind)){for(const g of h.actors)if(h.t<g.start&&Math.abs(c.x-g.x)<72)threats.push({x:g.x,center:g.x,time:g.start-h.t,radius:55,projectile:false,dir:Math.sign(c.x-g.x)||1});}else if(h.kind==='clock'&&h.t<3.65&&Math.abs(c.x-h.x)<h.r+28)threats.push({x:h.x,center:h.x,time:3.65-h.t,radius:h.r,projectile:false,dir:Math.sign(c.x-h.x)||1});else if(h.kind==='pendulum'&&h.t>.75&&Math.abs(c.x-h.actors[0].x)<105)threats.push({x:h.actors[0].x,center:h.actors[0].x,time:.15,radius:50,projectile:true,dir:Math.sign(c.x-h.actors[0].x)||1});else if(h.kind==='lightning'&&h.locked&&h.t<1.72&&Math.abs(c.x-h.x)<h.r+45)threats.push({x:h.x,center:h.x,time:1.72-h.t,radius:h.r,projectile:false,dir:Math.sign(c.x-h.x)||1});
  else if(['wave','beam','trail','chain'].includes(h.kind)&&Math.abs(c.x-h.x)<h.r+95)threats.push({x:h.x,center:h.x,time:.12,radius:h.r,projectile:true,dir:h.dir});
  else if(h.kind==='barrage'||h.kind==='ghost'){for(const g of h.actors)if(h.t>g.start&&Math.abs(c.x-g.x)<125&&(c.x-g.x)*g.dir>0&&(g.y??280)>250)threats.push({x:g.x,center:c.x,time:Math.abs(c.x-g.x)/500,radius:36,projectile:true,dir:g.dir});}}
  for(const p of a.projectiles){
@@ -6657,8 +6885,8 @@ function deckCrewTick480(a,c,index,dt,foes){
  if(c.hp<=0||!foes.length)return;
  const d=pirateState473,stat=c.stats480??=pirateCrewStats480(c.role,c.level||pirateCrewLevel480(c.role));
  c.maxHp??=stat.hp;c.maxStamina??=stat.stamina;c.level=stat.level;
- deckActorMotion478(a,c,dt);c.cd=(c.cd||0)-dt;c.action=Math.max(0,(c.action||0)-dt);c.stamina=Math.min(c.maxStamina,c.stamina+stat.regen*dt);
- if(c.dodgeT>0){c.moving=true;return}
+ c.slow498=Math.max(0,(c.slow498||0)-dt);deckActorMotion478(a,c,dt);c.cd=(c.cd||0)-dt;c.action=Math.max(0,(c.action||0)-dt);c.stamina=Math.min(c.maxStamina,c.stamina+stat.regen*dt);
+ if(bossKnockMotion555(a,c,dt,false)||c.dodgeT>0){c.moving=true;return}
  const threats=deckCrewThreat480(a,c,foes),threat=threats[0],urgent=threat&&threat.time<=stat.dodgeT-.045;
  if(urgent&&c.dodgeCD<=0&&c.stamina>=18){
   const dir=deckCrewEscape480(a,c,foes,threats),speed=235+(stat.level-1)*15;
@@ -6736,7 +6964,7 @@ function deckTick474(a,dt){
  a.inv=Math.max(0,(a.inv||0)-dt);a.slow498=Math.max(0,(a.slow498||0)-dt);a.cd-=dt;a.swing=Math.max(0,(a.swing||0)-dt*25);deckSyncVitals489(a);
  a.dashCD479=Math.max(0,(a.dashCD479||0)-dt);a.dashT479=Math.max(0,(a.dashT479||0)-dt);
  if(k.dash&&!a.dashHeld479&&a.dashCD479<=0){a.dashCD479=.95;a.dashT479=.25;a.inv=Math.max(a.inv,.27);a.dashDir479=k.right?1:k.left?-1:a.dir||1;a.effects.push({kind:5,from:a.x,target:deckClamp478(a.x+a.dashDir479*130),x:a.x,dir:a.dashDir479,life:.32,max:.32})}a.dashHeld479=!!k.dash;
- const beforeWalk499=a.x;a.x=deckClamp478(a.x+(a.dashT479>0?a.dashDir479*520:((k.right?1:0)-(k.left?1:0))*190*(a.slow498>0?.55:1))*dt,65,1370);a.x=captainBlock499(a,beforeWalk499,a.x);if(dt>0)pirateJump496(a,!!k.jump,a.y>=310,540,505);a.vy+=1300*dt;a.y=Math.min(310,a.y+a.vy*dt);if(a.y===310){a.vy=0;a.doubleJump496=false;}
+ const beforeWalk499=a.x;a.x=deckClamp478(a.x+(a.dashT479>0?a.dashDir479*520:((k.right?1:0)-(k.left?1:0))*190*(a.slow498>0?.55:1))*dt,65,1370);a.x=captainBlock499(a,beforeWalk499,a.x);bossKnockMotion555(a,a,dt,false);if(dt>0)pirateJump496(a,!!k.jump,a.y>=310,540,505);a.vy+=1300*dt;a.y=Math.min(310,a.y+a.vy*dt);if(a.y===310){a.vy=0;a.doubleJump496=false;}
  a.dir=k.right?1:k.left?-1:a.dir||1;
  const live=()=>a.foes.filter(f=>f.hp>0);
  deckSkillTick496(a,dt);
@@ -6758,7 +6986,7 @@ function deckTick474(a,dt){
  for(const f of live()){
    deckActorMotion478(a,f,dt);f.guard498=Math.max(0,(f.guard498||0)-dt);f.fade498=Math.max(0,(f.fade498||0)-dt);if(f.burn483>0){f.burn483=Math.max(0,f.burn483-dt);f.hp=Math.max(0,f.hp-2.8*dt);if(f.hp<=0){deckDeath488(a,f);continue;}}f.freeze483=Math.max(0,(f.freeze483||0)-dt);f.cd-=dt*(f.freeze483>0?.55:1)*(f.boss?1.15:1);if(f.captain498)f.specialCD499=Math.max(0,(f.specialCD499??10)-dt);f.stamina=Math.min(100,(f.stamina??100)+16*dt);
    const phase=deckPhase478(f),living=[a,...a.crew.filter(c=>c.hp>0)],target=living.sort((x,y)=>Math.abs(x.x-f.x)-Math.abs(y.x-f.x))[0];
-   const dist=target.x-f.x;f.dir=Math.sign(dist)||f.dir||-1;
+   if(f.boss)bossContact555(a,f,living,dt,false);const dist=target.x-f.x;f.dir=Math.sign(dist)||f.dir||-1;
    let danger=a.pending&&Math.abs(f.x-a.x)<(a.pending.fire?230:110)&&(f.x-a.x)*a.pending.dir>-8?a:null;
    if(!danger&&a.skillWind496&&Math.abs(f.x-a.x)<a.skillWind496.range+25)danger=a;
    if(!danger){const wave=(a.skillWaves496||[]).find(w=>Math.abs(f.x-w.x)<125&&(f.x-w.x)*w.dir>0);if(wave)danger={x:wave.x};}
@@ -6777,7 +7005,7 @@ function deckTick474(a,dt){
      f.wind-=dt;
      if(f.wind<=0){
        if(f.captain498){if(f.capMode499==="special")navalCaptainAttack498(a,f,target,phase);else captainBasic499(a,f,phase,living,dif);continue;}
-       const from=f.x,range=f.boss?[135,330,190,170,380][f.type]:70;
+       if(f.boss)bossNormalAttack555(a,f,living,false);const from=f.x,range=f.boss?[135,330,190,170,380][f.type]:70;
        if(f.boss&&(f.type===0||f.type===2)){
         const to=f.type===0?deckClamp478(f.x+f.dir*105):deckClamp478(f.x+Math.max(-145,Math.min(145,f.aim+Math.sign(f.x-f.aim)*70-f.x)));
         f.lunge486={from:f.x,to,dir:Math.sign(to-f.x)||f.dir,t:0,duration:f.type===0?.34:.46,range:f.type===0?110:145,phase};
@@ -6808,7 +7036,7 @@ function deckTick474(a,dt){
  }
  navalCaptainTick498(a,dt);
  // Crew evaluates threats and coordinates before picking actions.
- for(let i=0;i<a.crew.length;i++)deckCrewTick480(a,a.crew[i],i,dt,live());
+ for(let i=0;i<a.crew.length;i++){const c=a.crew[i],old=c.x;deckCrewTick480(a,c,i,dt,live());if(c.slow498>0&&!c.dodgeT&&!c.knockT555)c.x=old+(c.x-old)*.38;}
  // Actual cannonball travel makes evasive maneuvers useful. Collision uses swept segment to prevent tunneling.
  for(const shot of a.projectiles){
    const old=shot.x;shot.x+=shot.vx*dt;shot.life-=dt;
