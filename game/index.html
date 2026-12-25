@@ -7570,6 +7570,7 @@ function pirateTools473(){
   btn('Turnieje pirackie • '+[0,1,2].reduce((n,i)=>n+pirateCupWins566(i),0)+' zwycięstw',pirateTournamentJournal566);
    btn('Zlecenia i ładownia • '+pirateContracts563().active.length+'/3',pirateContractJournal563);
   btn('Kolekcja prestiżowa • '+prestigeDefs514.filter(v=>prestigeOwned514(v.id)).length+'/5',prestigeMenu514);
+  btn('Bestiariusz morski • '+pirateBestiaryTotal565()+'/15',()=>pirateBestiaryMenu565(pirateTools473));
   btn('Ryby w ładowni • '+pirateExtra495().fish.reduce((a,b)=>a+b,0),()=>piratePanelList483('Ładownia ryb','Sprzedawaj ryby u wędrownych kupców.',(body)=>{pirateFish495.forEach((f,i)=>{if(i>=4&&!pirateBestiary565()['fish-'+i])return;const el=document.createElement('p');el.textContent=f.name+': '+pirateExtra495().fish[i]+' szt. • '+f.value+' monet/szt.';body.append(el);});}));
   btn('Nagrody za odkrycia • '+pirateDiscovery495().toFixed(1)+'%',pirateExploreMenu495);
   const extra=pirateExtraAt495()||pirateExtraNear495();if(extra)btn(extra.name+' • rozpocznij',()=>{pirateUndock470();pirateExtraAction495(extra);});
