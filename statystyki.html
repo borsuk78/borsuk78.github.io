@@ -42,7 +42,71 @@
 @media(max-width:390px){#porownanie-miasta .pop-city{padding:12px}#porownanie-miasta .pop-grid{gap:6px}#porownanie-miasta .pop-grid div{padding:8px}#porownanie-miasta .pop-grid strong{font-size:clamp(1rem,5vw,1.45rem)}}
 @media(prefers-reduced-motion:reduce){#porownanie-miasta .pop-fill{transition:none}}
 </style>
-</head><body><div aria-hidden="true" class="scroll-progress"></div><div aria-hidden="true" class="sparkles"></div><header><div class="logo-group"><a class="logo" href="#">BORSUK<span>78</span></a><small class="rain-hint">Podobno cierpliwe klikanie potrafi zmienić pogodę…</small></div><button aria-controls="main-nav" aria-expanded="false" class="btn secondary" id="menu-toggle" type="button">☰ Menu</button><nav aria-label="Menu" id="main-nav"><a href="./">Główna</a><a href="historia.html">Historia</a><a aria-current="page" href="statystyki.html">Statystyki</a><a href="galeria.html">Galeria</a><a href="filmy.html">Filmy</a><a href="spolecznosc.html">Społeczność</a><a href="faq.html">FAQ</a><a href="kontakt.html">Kontakt</a><a data-game-nav="" href="sekrety.html">🔒 Gra (0/4)</a></nav></header><main><section id="rozwoj"><div class="eyebrow">Statystyki historyczne</div><h2>Rozwój kanałów</h2><div class="growth-panel"><div class="growth-tabs"><button aria-pressed="true" data-channel="0" type="button">Borsuk78</button><button aria-pressed="false" data-channel="1" type="button">Borsuk78 LIVE</button></div><p id="growth-summary"></p><svg aria-label="Wykres subskrypcji" class="growth-svg" role="group" viewbox="0 0 360 235"></svg><p aria-live="polite" class="growth-detail"></p><p class="small">Dane miesięczne: SocialBlade (mogą być zaokrąglone). Ostatni punkt: <span data-stat="data">11 grudnia 2026</span>. Dotknij punktu, aby zobaczyć szczegóły.</p></div><div class="tile" style="margin-top:16px"><h3 id="goal-title">Droga do 2000 subskrypcji</h3><p id="goal-label"></p><div aria-label="Cel subskrypcji" aria-valuemax="2000" aria-valuemin="0" class="goal-track" role="progressbar"><div class="goal-fill"></div></div></div><div class="tile" style="margin-top:16px"><h3 id="views-goal-title">Droga do 500 000 wyświetleń</h3><p class="small">Łącznie na obu kanałach</p><p id="views-goal-label"></p><div id="views-goal-track" aria-label="Cel wyświetleń" aria-valuemax="500000" aria-valuemin="0" class="goal-track" role="progressbar"><div class="goal-fill"></div></div></div>
+<style>
+#public-prognozy{scroll-margin-top:70px}
+#public-prognozy .pf-panel{background:linear-gradient(145deg,#27272c 0%,#1d1d21 100%);border:1px solid #f5d47732;border-radius:15px;padding:20px;min-width:0;color:#f5f1e6}
+#public-prognozy .pf-head{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:15px}
+#public-prognozy h3{margin:0 0 5px;line-height:1.3}
+#public-prognozy p{margin:0;color:#cfcbc1;line-height:1.5}
+#public-prognozy .pf-muted,#public-prognozy .pf-small{color:#c7c1b4;font-size:.81rem}
+#public-prognozy .pf-small{line-height:1.5}
+#public-prognozy .pf-gold{color:#f5d477}
+#public-prognozy .pf-pos{color:#98dcb3}
+#public-prognozy .pf-neg{color:#ffa8a0}
+#public-prognozy .pf-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin:12px 0}
+#public-prognozy .pf-cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin:14px 0 17px}
+#public-prognozy .pf-stat{background:#ffffff05;border:1px solid #ffffff13;border-radius:10px;padding:13px 12px;min-width:0;min-height:100px;display:flex;flex-direction:column;gap:5px}
+#public-prognozy .pf-stat strong{font-size:clamp(1.13rem,2.4vw,1.8rem);color:#f5d477;line-height:1.16;font-variant-numeric:tabular-nums;letter-spacing:-.03em;overflow-wrap:anywhere}
+#public-prognozy .pf-stat span{font-size:.77rem;color:#c7c1b4;line-height:1.25}
+#public-prognozy .pf-stat small{margin-top:auto;font-size:.72rem;color:#c7c1b4}
+#public-prognozy .pf-tabs{display:flex;gap:5px;flex-wrap:wrap;margin:0 0 14px}
+#public-prognozy .pf-tabs button,#public-prognozy button.pf-btn{background:#ffffff07;color:#f5f1e6;border:1px solid #ffffff23;border-radius:8px;padding:8px 11px;font-size:.85rem;font-weight:650;cursor:pointer;line-height:1.25}
+#public-prognozy .pf-tabs button[aria-pressed=true],#public-prognozy button.pf-btn[aria-pressed=true]{background:#f5d477;color:#29210e;border-color:#f5d477}
+#public-prognozy button:focus-visible,#public-prognozy input:focus-visible,#public-prognozy select:focus-visible{outline:2px solid #f5d477;outline-offset:3px}
+#public-prognozy button:hover:not(:disabled){border-color:#f5d477}
+#public-prognozy button:disabled{opacity:.5;cursor:not-allowed}
+#public-prognozy input,#public-prognozy select{font:inherit;color:#f5f1e6;max-width:100%;min-width:0;background:#19191d;border:1px solid #5b5650;border-radius:8px;padding:9px 10px;box-shadow:none;color-scheme:dark;font-variant-numeric:tabular-nums}
+#public-prognozy input[type=range]{width:100%;accent-color:#f5d477;cursor:pointer;margin:8px 0 13px;padding:0;border:0;background:transparent}
+#public-prognozy label.pf-field{display:flex;flex-direction:column;gap:5px;color:#c7c1b4;font-size:.78rem;min-width:0}
+#public-prognozy .pf-fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;margin:12px 0}
+#public-prognozy .pf-source{padding:10px 12px;border:1px solid #ead27b35;border-radius:9px;background:#a1832f0b;color:#e8dcb9;font-size:.83rem;margin:10px 0}
+#public-prognozy .pf-rate{display:flex;align-items:baseline;gap:8px;margin:5px 0}
+#public-prognozy .pf-rate strong{font-size:clamp(1.6rem,3vw,2.55rem);line-height:1.1;letter-spacing:-.045em;color:#f5d477}
+#public-prognozy .pf-rate span{font-size:.8rem;color:#d4ccbb}
+#public-prognozy .pf-actions{display:flex;flex-wrap:wrap;gap:7px;margin:8px 0 13px}
+#public-prognozy .pf-actions .pf-btn{font-size:.77rem;padding:7px 9px}
+#public-prognozy .pf-progress{height:8px;background:#ffffff13;border-radius:999px;overflow:hidden}
+#public-prognozy .pf-progress span{display:block;height:100%;background:linear-gradient(90deg,#bc984d,#f5d477);border-radius:999px}
+#public-prognozy .pf-goals{display:grid;gap:12px}
+#public-prognozy .pf-goal{display:grid;grid-template-columns:1fr auto;align-items:baseline;gap:4px 10px}
+#public-prognozy .pf-goal .pf-progress,#public-prognozy .pf-goal small{grid-column:1/-1}
+#public-prognozy .pf-goal strong{font-size:.98rem;color:#f5f1e6;font-variant-numeric:tabular-nums}
+#public-prognozy .pf-date{color:#f5d477;font-size:.83rem;text-align:right;font-variant-numeric:tabular-nums}
+#public-prognozy .pf-goal small{color:#c7c1b4;font-size:.74rem;line-height:1.35}
+#public-prognozy .pf-horizon{display:grid;grid-template-columns:1fr auto;gap:4px 10px;margin:11px 0;align-items:baseline;font-variant-numeric:tabular-nums}
+#public-prognozy .pf-horizon .pf-progress{grid-column:1/-1}
+#public-prognozy .pf-horizon strong{color:#f5d477}
+#public-prognozy .pf-horizon span{font-size:.86rem;color:#cfcbc1}
+#public-prognozy .pf-result{background:#17171b;border:1px solid #ffffff12;border-radius:12px;padding:13px;margin-top:12px}
+#public-prognozy .pf-result strong{display:block;font-size:clamp(1.35rem,3vw,2rem);line-height:1.1;color:#f5d477;overflow-wrap:anywhere}
+#public-prognozy .pf-result p{font-size:.8rem;margin-top:7px}
+#public-prognozy .pf-scenarios{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;margin-top:10px}
+#public-prognozy .pf-scenario{padding:9px;border-radius:8px;border:1px solid #ffffff13;background:#ffffff05;font-size:.75rem;min-width:0}
+#public-prognozy .pf-scenario b{display:block;color:#f5d477;margin-top:4px;font-size:.85rem;line-height:1.35;overflow-wrap:anywhere}
+#public-prognozy .pf-scenario small{display:block;color:#c7c1b4;font-size:.71rem;margin-top:3px}
+#public-prognozy .pf-foot{margin:12px 0 0;padding-top:10px;border-top:1px solid #ffffff12}
+#public-prognozy .pf-split{display:flex;height:13px;border-radius:999px;overflow:hidden;margin:12px 0 6px;background:#ffffff11}
+#public-prognozy .pf-split span:first-child{background:#f5d477}
+#public-prognozy .pf-split span:last-child{background:#92bdb0}
+#public-prognozy .pf-split-label{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:.78rem;color:#c7c1b4}
+#public-prognozy .pf-icon-dot{display:inline-block;width:7px;height:7px;border-radius:100%;margin-right:5px;background:#f5d477}
+#public-prognozy .pf-icon-dot.live{background:#92bdb0}
+#public-prognozy [hidden]{display:none!important}
+@media(max-width:720px){#public-prognozy .pf-cards{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}#public-prognozy .pf-panel{padding:15px}#public-prognozy .pf-grid{grid-template-columns:1fr}#public-prognozy .pf-stat{min-height:89px}#public-prognozy .pf-stat strong{font-size:1.32rem}#public-prognozy .pf-scenarios{gap:5px}#public-prognozy .pf-scenario{padding:7px}#public-prognozy .pf-scenario b{font-size:.77rem}#public-prognozy .pf-tabs button{font-size:.78rem;padding:7px 9px}}
+@media(max-width:360px){#public-prognozy .pf-panel{padding:11px}#public-prognozy .pf-stat{padding:10px 8px}#public-prognozy .pf-stat strong{font-size:1.1rem}#public-prognozy .pf-grid{gap:8px}#public-prognozy .pf-goal strong{font-size:.91rem}#public-prognozy .pf-date{font-size:.76rem}#public-prognozy .pf-scenarios{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){#public-prognozy *{transition:none!important;animation:none!important}}
+</style>
+</head><body><div aria-hidden="true" class="scroll-progress"></div><div aria-hidden="true" class="sparkles"></div><header><div class="logo-group"><a class="logo" href="#">BORSUK<span>78</span></a><small class="rain-hint">Podobno cierpliwe klikanie potrafi zmienić pogodę…</small></div><button aria-controls="main-nav" aria-expanded="false" class="btn secondary" id="menu-toggle" type="button">☰ Menu</button><nav aria-label="Menu" id="main-nav"><a href="./">Główna</a><a href="historia.html">Historia</a><a aria-current="page" href="statystyki.html">Statystyki</a><a href="obserwatorium.html">Obserwatorium</a><a href="galeria.html">Galeria</a><a href="filmy.html">Filmy</a><a href="spolecznosc.html">Społeczność</a><a href="faq.html">FAQ</a><a href="kontakt.html">Kontakt</a><a data-game-nav="" href="sekrety.html">🔒 Gra (0/4)</a></nav></header><main><section id="rozwoj"><div class="eyebrow">Statystyki historyczne</div><h2>Rozwój kanałów</h2><p><a href="#public-prognozy" style="color:#f5d477;font-weight:650">Przejdź do prognoz i kalkulatorów ↓</a></p><div class="tile" style="margin:14px 0 16px;padding:18px;border:1px solid #f5d47760;background:linear-gradient(130deg,#302b21,#222328);border-radius:12px"><h3 style="color:#f5d477;margin:0 0 5px">Borsucze Obserwatorium</h3><p class="small" style="margin:0 0 10px">Przeglądaj historię pomiarów, rekordy, porównuj okresy i oblicz prognozy subskrypcji.</p><a class="btn" href="obserwatorium.html">Otwórz Obserwatorium →</a></div><div class="growth-panel"><div class="growth-tabs"><button aria-pressed="true" data-channel="0" type="button">Borsuk78</button><button aria-pressed="false" data-channel="1" type="button">Borsuk78 LIVE</button></div><p id="growth-summary"></p><svg aria-label="Wykres subskrypcji" class="growth-svg" role="group" viewbox="0 0 360 235"></svg><p aria-live="polite" class="growth-detail"></p><p class="small">Dane miesięczne: SocialBlade (mogą być zaokrąglone). Ostatni punkt: <span data-stat="data">11 grudnia 2026</span>. Dotknij punktu, aby zobaczyć szczegóły.</p></div><div class="tile" style="margin-top:16px"><h3 id="goal-title">Droga do 2000 subskrypcji</h3><p id="goal-label"></p><div aria-label="Cel subskrypcji" aria-valuemax="2000" aria-valuemin="0" class="goal-track" role="progressbar"><div class="goal-fill"></div></div></div><div class="tile" style="margin-top:16px"><h3 id="views-goal-title">Droga do 500 000 wyświetleń</h3><p class="small">Łącznie na obu kanałach</p><p id="views-goal-label"></p><div id="views-goal-track" aria-label="Cel wyświetleń" aria-valuemax="500000" aria-valuemin="0" class="goal-track" role="progressbar"><div class="goal-fill"></div></div></div>
 <div id="porownanie-miasta" class="tile">
   <div class="pop-intro">
     <h3>Maślane Borsuki wielkości miasta</h3>
@@ -67,7 +131,80 @@
   </div>
   <p class="small pop-source">Porównanie z bazą 1020 polskich miast, stan na 31 grudnia 2025 r. Źródło: <a href="https://bdl.stat.gov.pl/BDL/" target="_blank" rel="noopener noreferrer">GUS – Bank Danych Lokalnych</a>, dane zebrane w <a href="https://kalkulatorxxl.pl/polska/najwieksze-miasta" target="_blank" rel="noopener noreferrer">rankingu KalkulatorXXL</a>. Dane mieszkańców nie obejmują otaczających wsi. Porównanie zmienia się automatycznie po aktualizacji licznika.</p>
 </div>
-</section><section id="borsucze"><div class="eyebrow">Borsuczy kalendarz</div><h2>Borsucze statystyki</h2><div class="stats"><div class="tile"><strong data-since="2017-08-16">—</strong><span>Od założenia pierwszego kanału • dni</span></div><div class="tile"><strong data-since="2020-04-16">—</strong><span>Od założenia obecnego kanału • dni</span></div><div class="tile"><strong data-since="2021-07-12">—</strong><span>Od pierwszej transmisji • dni</span></div><div class="tile"><strong data-since="2024-07-17">—</strong><span>Od archiwalnego regulaminu Discorda • dni</span></div><div class="tile"><strong data-since="2026-07-05">—</strong><span>Od osiągnięcia 1000 subskrypcji • dni</span></div><div class="tile"><strong data-since="2026-12-11">—</strong><span>Od uruchomienia strony • dni</span></div></div><p class="small">Liczniki aktualizują się automatycznie każdego dnia.</p></section>
+</section>
+<section id="public-prognozy" aria-labelledby="pf-title">
+  <h2 id="pf-title">Prognozy rozwoju</h2>
+  <div class="pf-panel">
+    <div class="pf-head">
+      <div><h3>Oblicz tempo rozwoju kanałów</h3><p class="pf-small">Prognozy na podstawie aktualnego licznika i dostępnych pomiarów historycznych.</p></div>
+      <p class="pf-small" id="pf-updated">Dane: —</p>
+    </div>
+    <div class="pf-tabs" id="pf-metric" role="group" aria-label="Wybór statystyki">
+      <button type="button" data-pf-metric="suby" aria-pressed="true">Borsuk78</button>
+      <button type="button" data-pf-metric="live" aria-pressed="false">Borsuk78 LIVE</button>
+      <button type="button" data-pf-metric="wyswietlenia" aria-pressed="false">Wyświetlenia</button>
+    </div>
+    <div class="pf-cards" id="pf-kpis" aria-live="polite"></div>
+    <div class="pf-source" id="pf-basis"></div>
+    <div class="pf-actions" id="pf-presets" aria-label="Okres obliczania tempa">
+      <button type="button" class="pf-btn" data-pf-preset="milestone" aria-pressed="false" hidden>Od 2000 subów</button>
+      <button type="button" class="pf-btn" data-pf-preset="recent" aria-pressed="true">Ostatni odcinek</button>
+      <button type="button" class="pf-btn" data-pf-preset="90" aria-pressed="false">Około 3 miesięcy</button>
+      <button type="button" class="pf-btn" data-pf-preset="all" aria-pressed="false">Cała historia</button>
+    </div>
+    <div class="pf-grid">
+      <div>
+        <h3>Przewidywane kamienie milowe</h3>
+        <div class="pf-goals" id="pf-goals" style="margin-top:13px"></div>
+      </div>
+      <div>
+        <h3>Jeśli utrzymamy tempo…</h3>
+        <div id="pf-outlook"></div>
+        <div class="pf-foot"><p id="pf-trend" class="pf-small"></p></div>
+      </div>
+    </div>
+    <p class="pf-small pf-foot">To prognozy liniowe, nie gwarancja. Pomiar miesięczny bez znanego dnia jest szacowany na koniec miesiąca. Brak danych nie jest zastępowany zerem. Daty prognoz liczymy od daty ostatniego pomiaru, nie od dnia oglądania strony.</p>
+  </div>
+  <div class="pf-grid">
+    <article class="pf-panel">
+      <h3>Kalkulator prognoz</h3>
+      <p class="pf-small">Sprawdź kiedy osiągniemy dowolny cel przy określonym tempie.</p>
+      <div class="pf-fields">
+        <label class="pf-field">Cel liczbowy<input id="pf-target" type="number" min="1" max="1000000000" step="1" inputmode="numeric"></label>
+        <label class="pf-field">Przyrost dzienny<input id="pf-rate" type="number" min="0" max="100000000" step="0.01" inputmode="decimal"></label>
+      </div>
+      <input id="pf-range" type="range" min="0" max="100" step="0.1" value="10" aria-label="Tempo dzienne kalkulatora">
+      <div class="pf-actions">
+        <button type="button" class="pf-btn" id="pf-auto-rate">Użyj obliczonego tempa</button>
+        <button type="button" class="pf-btn" id="pf-goal-next">Następny próg</button>
+      </div>
+      <div class="pf-result" id="pf-calc" aria-live="polite"></div>
+      <div class="pf-scenarios" id="pf-scenarios"></div>
+      <p class="pf-small pf-foot">Warianty: wolniejszy (−30%), bazowy i szybszy (+30%). To scenariusze, nie przedział ufności.</p>
+    </article>
+    <article class="pf-panel">
+      <h3>Ile potrzeba, aby zdążyć?</h3>
+      <p class="pf-small">Wybierz cel i datę, a kalkulator obliczy wymagane tempo.</p>
+      <div class="pf-fields">
+        <label class="pf-field">Cel liczbowy<input id="pf-deadline-goal" type="number" min="1" max="1000000000" step="1" inputmode="numeric"></label>
+        <label class="pf-field">Data docelowa<input id="pf-deadline-date" type="date"></label>
+      </div>
+      <div class="pf-result" id="pf-required" aria-live="polite"></div>
+      <div class="pf-foot"><p class="pf-small" id="pf-required-note"></p></div>
+    </article>
+  </div>
+  <div class="pf-panel">
+    <div class="pf-head">
+      <div><h3>Maślana matematyka</h3><p class="pf-small">Dodatkowe wskaźniki wyliczane z najnowszego pomiaru w pliku statystyki.js.</p></div>
+    </div>
+    <div class="pf-cards" id="pf-extra"></div>
+    <div class="pf-split" aria-hidden="true"><span id="pf-split-main"></span><span id="pf-split-live"></span></div>
+    <div class="pf-split-label" id="pf-split-label"></div>
+    <p class="pf-small pf-foot">Subskrypcje na dwóch kanałach sumujemy jako subskrypcje, a nie unikalne osoby. Łączne wyświetlenia mogą zawierać wiele odsłon jednej osoby.</p>
+  </div>
+</section>
+
+<section id="borsucze"><div class="eyebrow">Borsuczy kalendarz</div><h2>Borsucze statystyki</h2><div class="stats"><div class="tile"><strong data-since="2017-08-16">—</strong><span>Od założenia pierwszego kanału • dni</span></div><div class="tile"><strong data-since="2020-04-16">—</strong><span>Od założenia obecnego kanału • dni</span></div><div class="tile"><strong data-since="2021-07-12">—</strong><span>Od pierwszej transmisji • dni</span></div><div class="tile"><strong data-since="2024-07-17">—</strong><span>Od archiwalnego regulaminu Discorda • dni</span></div><div class="tile"><strong data-since="2026-07-05">—</strong><span>Od osiągnięcia 1000 subskrypcji • dni</span></div><div class="tile"><strong data-since="2026-12-11">—</strong><span>Od uruchomienia strony • dni</span></div></div><p class="small">Liczniki aktualizują się automatycznie każdego dnia.</p></section>
 
 
 </main><button aria-label="Wróć na górę" class="btn top-button" hidden="" id="back-top" type="button">↑</button><footer>© 2026 Borsuk78 • Oficjalna strona twórcy<p><button aria-label="Masło" class="secret-trigger" id="secret-butter">🧈</button> <button aria-label="Borsuk" class="secret-trigger" id="secret-game">🦡</button> <button aria-label="Kod 78" class="secret-trigger" id="secret-code">78</button> · Sekrety: <span id="secret-count">0</span>/4</p><div aria-live="polite" class="tile" id="secret-reward"><p id="reward-hint">🔒 Odkryj wszystkie cztery sekrety, aby odblokować grę.</p><div hidden="" id="reward-unlocked"><h2>🦡 Odblokowano sekretną grę!</h2><p>Gratulacje! Jesteś prawdziwym Maślanym Borsukiem.</p><a class="btn" href="/game/">🎮 Rozpocznij przygodę</a></div></div></footer><dialog id="butter-game"><h2>Maślana minigra</h2><p>Łap masło koszykiem! Przesuwaj palcem, myszką lub strzałkami. Masz 30 sekund.</p><p aria-live="polite" id="game-score">Wynik: 0</p><canvas aria-label="Pole gry" height="320" tabindex="0" width="360"></canvas><div class="buttons"><button class="btn" id="game-start">Start</button><button class="btn secondary" id="game-close">Zamknij</button></div></dialog><div class="butter-toast" hidden="" role="status"></div>
@@ -118,5 +255,126 @@
   // Reconcile on page restore. No polling, third-party fetches or new tracking.
   addEventListener('pageshow',update);
 })();
+</script>
+<script>
+/* BORSUK78: publiczne prognozy. Dane bieżące wyłącznie z BORSUK w statystyki.js. */
+'use strict';
+const PFCore = (() => {
+ const DAY=86400000,keys=['suby','live','wyswietlenia'],monthNames=['styczeń','luty','marzec','kwiecień','maj','czerwiec','lipiec','sierpień','wrzesień','październik','listopad','grudzień'],genitive=['stycznia','lutego','marca','kwietnia','maja','czerwca','lipca','sierpnia','września','października','listopada','grudnia'];
+ const nf=new Intl.NumberFormat('pl-PL'),df=new Intl.NumberFormat('pl-PL',{maximumFractionDigits:2}),dates=new Intl.DateTimeFormat('pl-PL',{day:'numeric',month:'long',year:'numeric',timeZone:'UTC'}),months=new Intl.DateTimeFormat('pl-PL',{month:'long',year:'numeric',timeZone:'UTC'});
+ const fmt=n=>Number.isFinite(n)?nf.format(n):'—',dec=n=>Number.isFinite(n)?df.format(n):'—',sign=n=>Number.isFinite(n)?(n>0?'+':n<0?'−':'')+dec(Math.abs(n)):'—',pad=n=>String(n).padStart(2,'0');
+ function dateKey(v){if(typeof v!=='string')return null;let s=v.trim().toLowerCase().replace(/\s+/g,' '),m;if((m=s.match(/^(\d{4})-(\d{2})(?:-(\d{2}))?$/))){let y=+m[1],mo=+m[2],d=m[3]?+m[3]:1;if(y<1900||y>9999||mo<1||mo>12||d<1||d>new Date(Date.UTC(y,mo,0)).getUTCDate())return null;return y+'-'+pad(mo)+(m[3]?'-'+pad(d):'');}if((m=s.match(/^(\d{1,2})[./](\d{1,2})[./](\d{4})$/)))return dateKey(m[3]+'-'+pad(m[2])+'-'+pad(m[1]));if((m=s.match(/^(?:(\d{1,2}) )?([\p{L}]+) (\d{4})(?: r\.?)?$/u))){let i=monthNames.indexOf(m[2]);if(i<0)i=genitive.indexOf(m[2]);if(i>=0)return dateKey(m[3]+'-'+pad(i+1)+(m[1]?'-'+pad(m[1]):''));}return null;}
+ function ms(key){if(!key)return NaN;if(key.length===7){const [y,m]=key.split('-').map(Number);return Date.UTC(y,m,0);}return Date.parse(key+'T00:00:00Z');}
+ function label(key){return key?key.length===7?months.format(new Date(ms(key))):dates.format(new Date(ms(key))):'—';}
+ function num(v){if(!['number','string'].includes(typeof v)||v==='')return null;if(typeof v==='string'){v=v.replace(/[\s\u00a0\u202f]/g,'');if(!/^\d+$/.test(v))return null;}const n=Number(v);return Number.isSafeInteger(n)&&n>=0?n:null;}
+ function safeRate(v){if(v===''||v===null||v===undefined)return null;let n=Number(v);return Number.isFinite(n)&&n>=0&&n<=1e8?n:null;}
+ const milestones={suby:[2500,3000,5000,10000,25000,50000,100000,250000,500000,1000000],live:[125,150,200,250,500,1000,2500,5000,10000,25000,50000,100000],wyswietlenia:[500000,750000,1000000,1500000,2000000,5000000,10000000,25000000,50000000,100000000]};
+ const names={suby:'Borsuk78',live:'Borsuk78 LIVE',wyswietlenia:'Łączne wyświetlenia'};
+ // Potwierdzone historyczne pomiary z dokumentacji i archiwalnego statystyki.js.
+ // Nie zastępują danych bieżących; są wyłącznie punktami odniesienia do tempa prognoz.
+ const anchors=[
+  {date:'2026-12-07',suby:1918},
+  {date:'2026-12-11',suby:1967,live:116,wyswietlenia:401564},
+  {date:'2026-12-16',suby:2000},
+  {date:'2026-12-18',suby:2004,live:118,wyswietlenia:414240},
+  {date:'2026-12-26',live:120,wyswietlenia:436600},
+  {date:'2026-12-28',suby:2106}
+ ];
+ function snapshot(b,k){let date=dateKey(b?.data),v=num(b?.[k]);return {v,date,t:ms(date),approx:date?.length!==10};}
+ function history(b,k){
+  const cur=snapshot(b,k),a=new Map(),add=(raw,v,source)=>{let date=dateKey(raw),value=num(v);if(!date||value===null||!Number.isFinite(cur.t)||ms(date)>=cur.t)return;
+   const t=ms(date),approx=date.length===7,previous=a.get(t);if(previous&&!previous.approx&&approx)return;a.set(t,{date,t,v:value,approx,source});};
+  // Legacy history rows: [date, suby, live], optional fourth value = total views.
+  for(const raw of anchors)add(raw.date,raw[k],'Datowany pomiar archiwalny');
+  for(const row of Array.isArray(b?.historia)?b.historia:[]){
+   if(Array.isArray(row))add(row[0],row[keys.indexOf(k)+1],'historia w statystyki.js');
+   else if(row&&typeof row==='object')add(row.date??row.data,row[k],'historia w statystyki.js');
+  }
+  return [...a.values()].sort((x,y)=>x.t-y.t);
+ }
+ function pair(a,b){if(!a||!b||a.v===null||b.v===null||!Number.isFinite(b.t)||b.t<=a.t)return null;const span=Math.round((b.t-a.t)/DAY),delta=b.v-a.v;if(span<1)return null;return {a,b,span,delta,rate:delta/span,pct:a.v>0?delta/a.v*100:null,approx:!!a.approx||!!b.approx};}
+ function basis(b,k,mode='recent'){const cur=snapshot(b,k),a=history(b,k);if(cur.v===null||!a.length)return null;
+  let start;if(mode==='all')start=a[0];else if(mode==='90'){const target=cur.t-90*DAY;start=a.reduce((best,p)=>Math.abs(p.t-target)<Math.abs(best.t-target)?p:best,a[0]);}
+  else if(mode==='milestone'){start=a.find(p=>p.date==='2026-12-16'&&p.v===2000);if(!start)return null;}
+  else start=a.findLast(p=>cur.t-p.t>=7*DAY)||a.at(-1);
+  return pair(start,cur);
+ }
+ function defaultMode(b,k){const m=k==='suby'?basis(b,k,'milestone'):null;return m&&m.span<=45?'milestone':'recent';}
+ function trend(b,k){const cur=snapshot(b,k),a=history(b,k),last=a.at(-1),prev=a.at(-2);return [pair(prev,last),pair(last,cur)];}
+ function goals(k,v){if(v===null)return [];let list=milestones[k].filter(n=>n>v);if(!list.length){const step=k==='wyswietlenia'?10000000:100000;list=[Math.ceil((v+1)/step)*step,Math.ceil((v+1)/step)*step+step];}return list.slice(0,7);}
+ function predict(cur,target,rate){if(cur.v===null||target===null)return {state:'missing'};if(target<=cur.v)return {state:'achieved',days:0};if(!Number.isFinite(rate)||rate<=0)return {state:'no-growth'};const days=Math.ceil((target-cur.v)/rate-1e-10);if(days>365*500)return {state:'too-far',days};let date=null;if(Number.isFinite(cur.t)&&!cur.approx){let t=cur.t+days*DAY;const d=new Date(t);if(Number.isFinite(+d)&&d.getUTCFullYear()<=9999)date=d.toISOString().slice(0,10);}return {state:'ok',days,date};}
+ function requirement(cur,target,date){if(cur.v===null||target===null)return {state:'missing'};if(target<=cur.v)return {state:'achieved'};let t=ms(dateKey(date));if(!Number.isFinite(cur.t)||cur.approx||!Number.isFinite(t)||dateKey(date)?.length!==10)return {state:'invalid-date'};let days=Math.round((t-cur.t)/DAY);if(days<=0)return {state:'invalid-date'};return {state:'ok',days,delta:target-cur.v,rate:(target-cur.v)/days};}
+ function future(cur,rate,days){if(cur.v===null||!Number.isFinite(rate))return null;return Math.max(0,Math.round(cur.v+rate*days));}
+ function dateAfter(cur,days){if(cur.approx||!Number.isFinite(cur.t))return '';const d=new Date(cur.t+days*DAY);return Number.isFinite(+d)?d.toISOString().slice(0,10):'';}
+ function extras(b){const s=num(b?.suby),l=num(b?.live),v=num(b?.wyswietlenia);const total=s!==null&&l!==null?s+l:null;return {total,mainShare:total>0?s/total*100:null,liveShare:total>0?l/total*100:null,viewRatio:total>0&&v!==null?v/total:null,round100:s!==null?Math.floor(s/100)*100+100:null,roundViews:v!==null?Math.floor(v/100000)*100000+100000:null,suby:s,live:l,views:v};}
+ return {DAY,fmt,dec,sign,dateKey,ms,label,num,safeRate,names,snapshot,history,pair,basis,defaultMode,trend,goals,predict,requirement,future,dateAfter,extras};
+})();
+if(typeof module!=='undefined'&&module.exports)module.exports=PFCore;
+
+(() => {
+ 'use strict';
+ const C=PFCore,root=document.getElementById('public-prognozy');if(!root)return;
+ const $=id=>document.getElementById(id), E=x=>String(x??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])), get=()=>typeof BORSUK==='undefined'?{}:BORSUK||{};
+ let metric='suby',mode=C.defaultMode(get(),'suby'),cur=C.snapshot(get(),metric),lastSourceSignature='',manualRate=false,manualTarget=false,manualDeadline=false;
+ const unit=()=>metric==='wyswietlenia'?'wyświetleń':'subów';
+ function cls(n){return n>0?'pf-pos':n<0?'pf-neg':'pf-muted'}
+ function card(label,value,note=''){return '<div class="pf-stat"><span>'+E(label)+'</span><strong>'+E(value)+'</strong><small>'+E(note)+'</small></div>'}
+ function duration(days){if(!Number.isFinite(days))return '—';if(days<60)return C.fmt(days)+' dni';if(days<365)return C.fmt(days)+' dni (ok. '+C.dec(days/30.4375)+' mies.)';return C.fmt(days)+' dni (ok. '+C.dec(days/365.25)+' lat)';}
+ function predictionText(p){switch(p.state){case 'achieved':return 'Cel osiągnięty';case 'no-growth':return 'Brak dodatniego tempa';case 'too-far':return 'Powyżej 500 lat';case 'ok':return p.date?C.label(p.date):C.fmt(p.days)+' dni';default:return 'Brak danych'}}
+ function setPressed(container,attr,value){$(container).querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',String(b.dataset[attr]===value)))}
+ function nextGoal(){return C.goals(metric,cur.v)[0]??null;}
+ function actual(){return C.basis(get(),metric,mode);}
+ function setRate(n){const val=n===null?'':String(Math.max(0,Math.round(n*100)/100));$('pf-rate').value=val;syncRange();}
+ function syncRange(){let n=C.safeRate($('pf-rate').value),base=metric==='wyswietlenia'?10000:metric==='live'?20:100;const maximum=Math.max(base,Math.ceil((n??0)*1.25));$('pf-range').max=maximum;$('pf-range').step=metric==='wyswietlenia'?1:0.1;$('pf-range').value=n??0;}
+ function initInputs(reset=false){
+  cur=C.snapshot(get(),metric);const currentBasis=actual(),next=nextGoal();
+  if(reset||!manualRate)setRate(currentBasis?Math.max(0,currentBasis.rate):null);
+  if(reset||!manualTarget)$('pf-target').value=next??'';
+  if(reset||!manualDeadline){$('pf-deadline-goal').value=next??'';$('pf-deadline-date').value=C.dateAfter(cur,90);}
+  $('pf-auto-rate').disabled=!currentBasis;
+ }
+ function renderForecast(){
+  cur=C.snapshot(get(),metric);let p=actual(),r=p?.rate??null;
+  $('pf-updated').textContent='Dane: '+(cur.date?C.label(cur.date):'brak daty w statystyki.js');
+  let next=nextGoal(),nextPrediction=next===null?{state:'missing'}:C.predict(cur,next,r);
+  $('pf-kpis').innerHTML=card('Aktualny wynik',C.fmt(cur.v),C.names[metric])+card('Średni przyrost dzienny',r===null?'—':C.sign(r),p?'Na podstawie '+p.span+' dni':'Brak wcześniejszych danych')+card('Tempo w 30 dni',r===null?'—':C.sign(r*30),'Estymacja liniowa')+card('Najbliższy próg',next===null?'—':C.fmt(next),nextPrediction.state==='ok'?predictionText(nextPrediction):' '+predictionText(nextPrediction));
+  if(p){$('pf-basis').textContent='Podstawa tempa: '+C.label(p.a.date)+' ('+C.fmt(p.a.v)+') → '+C.label(p.b.date)+' ('+C.fmt(p.b.v)+') • '+C.sign(p.delta)+' w '+p.span+' dni'+(p.approx?' • przybliżony okres (wartość miesięczna)':' • rzeczywiste daty pomiarów')+'.';}
+  else $('pf-basis').textContent='Brak porównywalnego pomiaru dla tego wskaźnika. W kalkulatorze możesz wpisać własne tempo — będzie wyraźnie hipotetyczne.';
+  let presets=$('pf-presets').querySelectorAll('button');presets.forEach(b=>b.disabled=!C.basis(get(),metric,b.dataset.pfPreset));setPressed('pf-presets','pfPreset',mode);
+  const a=C.goals(metric,cur.v);
+  $('pf-goals').innerHTML=a.length?a.map(t=>{let p=C.predict(cur,t,r),pc=cur.v!==null?Math.min(100,cur.v/t*100):0;return '<div class="pf-goal"><strong>'+E(C.fmt(t))+' '+E(unit())+'</strong><span class="pf-date">'+E(predictionText(p))+'</span><div class="pf-progress" role="progressbar" aria-label="Cel '+t+'" aria-valuemin="0" aria-valuemax="'+t+'" aria-valuenow="'+Math.min(cur.v||0,t)+'"><span style="width:'+pc+'%"></span></div><small>'+E(C.dec(pc))+'% • brakuje '+E(C.fmt(t-cur.v))+(p.state==='ok'?' • '+E(C.fmt(p.days))+' dni':'')+'</small></div>';}).join(''):'<p class="pf-small">Brak aktualnego wyniku.</p>';
+  const periods=[30,90,180,365],vs=periods.map(d=>C.future(cur,r,d)),scale=Math.max(cur.v||0,1,...vs.filter(v=>v!==null));
+  $('pf-outlook').innerHTML=periods.map((d,i)=>'<div class="pf-horizon"><span>Za '+(d===365?'rok':d+' dni')+'</span><strong>'+E(C.fmt(vs[i]))+'</strong><div class="pf-progress"><span style="width:'+(vs[i]===null?0:Math.min(100,vs[i]/scale*100))+'%"></span></div></div>').join('');
+  let [old,now]=C.trend(get(),metric);
+  $('pf-trend').textContent=old&&now?'Zmiana tempa między dwoma ostatnimi odcinkami: '+C.sign(now.rate-old.rate)+' / dzień ('+C.sign(old.rate)+' → '+C.sign(now.rate)+')'+(old.approx||now.approx?' • szacunek.':'.'):'Za mało pomiarów, aby porównać prędkość wzrostu.';
+  $('pf-auto-rate').disabled=!p;renderCalc();renderDeadline();
+ }
+ function renderCalc(){
+  let target=C.num($('pf-target').value),rate=C.safeRate($('pf-rate').value);if(target!==null&&target>1e9)target=null;
+  if(target===null||target===0||rate===null){$('pf-calc').innerHTML='<p>Wpisz poprawny cel i nieujemne tempo dzienne.</p>';$('pf-scenarios').innerHTML='';return;}
+  let p=C.predict(cur,target,rate);let txt=predictionText(p),detail=p.state==='ok'?duration(p.days)+(p.date?' od daty pomiaru.':' • data nieznana.')+' Przy tempie '+C.dec(rate)+' / dzień.':p.state==='achieved'?'Aktualny wynik już spełnia ten cel.':p.state==='no-growth'?'Zwiększ tempo powyżej zera, żeby osiągnąć cel.':p.state==='too-far'?'Wybrane tempo oznacza wyjątkowo odległy termin.':'Brak aktualnego wyniku.';
+  $('pf-calc').innerHTML='<strong>'+E(txt)+'</strong><p>'+E(detail)+'</p>';
+  $('pf-scenarios').innerHTML=[[-.3,'Ostrożny'],[0,'Bazowy'],[.3,'Szybszy']].map(([m,label])=>{let r=rate*(1+m),x=C.predict(cur,target,r);return '<div class="pf-scenario">'+E(label)+'<b>'+E(predictionText(x))+'</b><small>'+E(C.dec(r))+' / dzień</small></div>'}).join('');
+ }
+ function renderDeadline(){
+  let target=C.num($('pf-deadline-goal').value);if(target!==null&&(target>1e9||target===0))target=null;let p=C.requirement(cur,target,$('pf-deadline-date').value),basis=actual();
+  if(p.state==='ok'){$('pf-required').innerHTML='<strong>'+E(C.dec(p.rate))+' / dzień</strong><p>'+E(C.fmt(p.delta))+' do celu w '+E(C.fmt(p.days))+' dni. Około '+E(C.dec(p.rate*7))+' tygodniowo • '+E(C.dec(p.rate*30))+' na 30 dni.</p>';$('pf-required-note').textContent=basis?'Obliczone obecne tempo: '+C.sign(basis.rate)+' dziennie. Różnica do wymaganego tempa: '+C.sign(p.rate-basis.rate)+' / dzień.':'Brak historycznego tempa — wymagany wynik to czysta kalkulacja.';}
+  else {$('pf-required').innerHTML='<strong>'+E(p.state==='achieved'?'Cel osiągnięty':'—')+'</strong><p>'+E(p.state==='invalid-date'?'Wybierz datę po ostatnim dokładnym pomiarze.':p.state==='missing'?'Wpisz cel i sprawdź bieżący wynik.':'Nie potrzeba dodatkowego przyrostu.')+'</p>';$('pf-required-note').textContent='Podstawa: '+(cur.date?C.label(cur.date):'brak daty pomiaru')+'.';}
+ }
+ function extras(){const x=C.extras(get());$('pf-extra').innerHTML=card('Łącznie subskrypcji',C.fmt(x.total),'Oba kanały razem')+card('Wyświetleń na subskrypcję',C.dec(x.viewRatio),'Łączne wyświetlenia ÷ suma subów')+card('Do kolejnej setki',x.round100===null?'—':C.fmt(x.round100-x.suby),x.round100===null?'':'Próg '+C.fmt(x.round100)+' na głównym')+card('Do kolejnych 100 tys. wyświetleń',x.roundViews===null?'—':C.fmt(x.roundViews-x.views),x.roundViews===null?'':'Próg '+C.fmt(x.roundViews));
+  $('pf-split-main').style.width=(x.mainShare??0)+'%';$('pf-split-live').style.width=(x.liveShare??0)+'%';$('pf-split-label').innerHTML='<span><i class="pf-icon-dot"></i>Borsuk78 '+E(x.mainShare===null?'—':C.dec(x.mainShare)+'%')+'</span><span><i class="pf-icon-dot live"></i>LIVE '+E(x.liveShare===null?'—':C.dec(x.liveShare)+'%')+'</span>';
+ }
+ function refresh(reset=false){let b=get(),sig=JSON.stringify([b.data,b.suby,b.live,b.wyswietlenia,b.historia]);if(reset||sig!==lastSourceSignature){lastSourceSignature=sig;if(reset||!C.basis(b,metric,mode))mode=C.defaultMode(b,metric);if(!manualRate&&reset)mode=C.defaultMode(b,metric);initInputs(reset);renderForecast();extras();}}
+ $('pf-metric').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>{metric=b.dataset.pfMetric;mode=C.defaultMode(get(),metric);manualRate=manualTarget=manualDeadline=false;setPressed('pf-metric','pfMetric',metric);syncMilestone();initInputs(true);renderForecast();}));
+ function syncMilestone(){let old=$('pf-presets').querySelector('[data-pf-preset="milestone"]');if(old)old.hidden=metric!=='suby'||!C.basis(get(),metric,'milestone');}
+ function preset(b){if(!C.basis(get(),metric,b.dataset.pfPreset))return;mode=b.dataset.pfPreset;manualRate=false;initInputs();renderForecast();}
+ $('pf-presets').querySelectorAll('button').forEach(b=>b.addEventListener('click',()=>preset(b)));
+ $('pf-rate').addEventListener('input',()=>{manualRate=true;syncRange();renderCalc()});$('pf-range').addEventListener('input',e=>{manualRate=true;$('pf-rate').value=e.target.value;renderCalc()});$('pf-target').addEventListener('input',()=>{manualTarget=true;renderCalc()});
+ $('pf-auto-rate').addEventListener('click',()=>{manualRate=false;setRate(actual()?.rate??null);renderCalc()});$('pf-goal-next').addEventListener('click',()=>{manualTarget=false;$('pf-target').value=nextGoal()??'';renderCalc()});
+ for(const id of ['pf-deadline-goal','pf-deadline-date'])$(id).addEventListener('input',()=>{manualDeadline=true;renderDeadline()});
+ syncMilestone();refresh(true);
+ window.addEventListener('pageshow',()=>{syncMilestone();refresh()});
+})();
+
 </script>
 <script src="strona.js?v=3"></script></body></html>
