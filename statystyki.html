@@ -29,18 +29,12 @@
 #porownanie-miasta .pop-grid div{padding:12px;min-width:0;background:#ffffff08;border:1px solid #ffffff0f;border-radius:8px}
 #porownanie-miasta .pop-grid strong{display:block;font-size:clamp(1.2rem,4vw,1.65rem);color:#f5d477;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}
 #porownanie-miasta .pop-grid span{font-size:.87rem;color:#e3ddcf}
-#porownanie-miasta .pop-row{display:flex;align-items:center;gap:8px;margin:0 0 7px;font-size:.8rem}
-#porownanie-miasta .pop-row>span{width:7.7rem;max-width:45%;flex-shrink:0;color:#e8e2d4}
-#porownanie-miasta .pop-track{height:8px;flex:1;background:#ffffff15;border-radius:7px;overflow:hidden}
-#porownanie-miasta .pop-fill{display:block;height:100%;width:0;background:#f5d477;border-radius:7px;transition:width .5s ease}
-#porownanie-miasta .pop-row:nth-of-type(even) .pop-fill{background:#98b8b0}
 #porownanie-miasta [data-pop="difference"]{margin:12px 0 0;color:#f5e3a9;font-size:.95rem;line-height:1.5}
 #porownanie-miasta .pop-next{margin:14px 0 0;padding-top:12px;border-top:1px solid #f5d47730;font-size:.9rem;line-height:1.5}
 #porownanie-miasta .pop-source{margin:12px 0 0;line-height:1.5}
 #porownanie-miasta .pop-source a{text-decoration:underline}
 #porownanie-miasta [hidden]{display:none!important}
 @media(max-width:390px){#porownanie-miasta .pop-city{padding:12px}#porownanie-miasta .pop-grid{gap:6px}#porownanie-miasta .pop-grid div{padding:8px}#porownanie-miasta .pop-grid strong{font-size:clamp(1rem,5vw,1.45rem)}}
-@media(prefers-reduced-motion:reduce){#porownanie-miasta .pop-fill{transition:none}}
 </style>
 <style>
 #public-prognozy{scroll-margin-top:70px}
@@ -106,7 +100,7 @@
 @media(max-width:360px){#public-prognozy .pf-panel{padding:11px}#public-prognozy .pf-stat{padding:10px 8px}#public-prognozy .pf-stat strong{font-size:1.1rem}#public-prognozy .pf-grid{gap:8px}#public-prognozy .pf-goal strong{font-size:.91rem}#public-prognozy .pf-date{font-size:.76rem}#public-prognozy .pf-scenarios{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){#public-prognozy *{transition:none!important;animation:none!important}}
 </style>
-</head><body><div aria-hidden="true" class="scroll-progress"></div><div aria-hidden="true" class="sparkles"></div><header><div class="logo-group"><a class="logo" href="#">BORSUK<span>78</span></a><small class="rain-hint">Podobno cierpliwe klikanie potrafi zmienić pogodę…</small></div><button aria-controls="main-nav" aria-expanded="false" class="btn secondary" id="menu-toggle" type="button">☰ Menu</button><nav aria-label="Menu" id="main-nav"><a href="./">Główna</a><a href="historia.html">Historia</a><a aria-current="page" href="statystyki.html">Statystyki</a><a href="obserwatorium.html">Obserwatorium</a><a href="galeria.html">Galeria</a><a href="filmy.html">Filmy</a><a href="spolecznosc.html">Społeczność</a><a href="faq.html">FAQ</a><a href="kontakt.html">Kontakt</a><a data-game-nav="" href="sekrety.html">🔒 Gra (0/4)</a></nav></header><main><section id="rozwoj"><div class="eyebrow">Statystyki historyczne</div><h2>Rozwój kanałów</h2><p><a href="#public-prognozy" style="color:#f5d477;font-weight:650">Przejdź do prognoz i kalkulatorów ↓</a></p><div class="tile" style="margin:14px 0 16px;padding:18px;border:1px solid #f5d47760;background:linear-gradient(130deg,#302b21,#222328);border-radius:12px"><h3 style="color:#f5d477;margin:0 0 5px">Borsucze Obserwatorium</h3><p class="small" style="margin:0 0 10px">Przeglądaj historię pomiarów, rekordy, porównuj okresy i oblicz prognozy subskrypcji.</p><a class="btn" href="obserwatorium.html">Otwórz Obserwatorium →</a></div><div class="growth-panel"><div class="growth-tabs"><button aria-pressed="true" data-channel="0" type="button">Borsuk78</button><button aria-pressed="false" data-channel="1" type="button">Borsuk78 LIVE</button></div><p id="growth-summary"></p><svg aria-label="Wykres subskrypcji" class="growth-svg" role="group" viewbox="0 0 360 235"></svg><p aria-live="polite" class="growth-detail"></p><p class="small">Dane miesięczne: SocialBlade (mogą być zaokrąglone). Ostatni punkt: <span data-stat="data">11 grudnia 2026</span>. Dotknij punktu, aby zobaczyć szczegóły.</p></div><div class="tile" style="margin-top:16px"><h3 id="goal-title">Droga do 2000 subskrypcji</h3><p id="goal-label"></p><div aria-label="Cel subskrypcji" aria-valuemax="2000" aria-valuemin="0" class="goal-track" role="progressbar"><div class="goal-fill"></div></div></div><div class="tile" style="margin-top:16px"><h3 id="views-goal-title">Droga do 500 000 wyświetleń</h3><p class="small">Łącznie na obu kanałach</p><p id="views-goal-label"></p><div id="views-goal-track" aria-label="Cel wyświetleń" aria-valuemax="500000" aria-valuemin="0" class="goal-track" role="progressbar"><div class="goal-fill"></div></div></div>
+</head><body><div aria-hidden="true" class="scroll-progress"></div><div aria-hidden="true" class="sparkles"></div><header><div class="logo-group"><a class="logo" href="#">BORSUK<span>78</span></a><small class="rain-hint">Podobno cierpliwe klikanie potrafi zmienić pogodę…</small></div><button aria-controls="main-nav" aria-expanded="false" class="btn secondary" id="menu-toggle" type="button">☰ Menu</button><nav aria-label="Menu" id="main-nav"><a href="./">Główna</a><a href="historia.html">Historia</a><a aria-current="page" href="statystyki.html">Statystyki</a><a href="galeria.html">Galeria</a><a href="filmy.html">Filmy</a><a href="spolecznosc.html">Społeczność</a><a href="faq.html">FAQ</a><a href="kontakt.html">Kontakt</a><a data-game-nav="" href="sekrety.html">🔒 Gra (0/4)</a></nav></header><main><section id="rozwoj"><div class="eyebrow">Statystyki historyczne</div><h2>Rozwój kanałów</h2><p><a href="#public-prognozy" style="color:#f5d477;font-weight:650">Przejdź do prognoz i kalkulatorów ↓</a></p><div class="growth-panel"><div class="growth-tabs"><button aria-pressed="true" data-channel="0" type="button">Borsuk78</button><button aria-pressed="false" data-channel="1" type="button">Borsuk78 LIVE</button></div><p id="growth-summary"></p><svg aria-label="Wykres subskrypcji" class="growth-svg" role="group" viewbox="0 0 360 235"></svg><p aria-live="polite" class="growth-detail"></p><p class="small">Dane miesięczne: SocialBlade (mogą być zaokrąglone). Ostatni punkt: <span data-stat="data">11 grudnia 2026</span>. Dotknij punktu, aby zobaczyć szczegóły.</p></div><div class="tile" style="margin-top:16px"><h3 id="goal-title">Droga do 2000 subskrypcji</h3><p id="goal-label"></p><div aria-label="Cel subskrypcji" aria-valuemax="2000" aria-valuemin="0" class="goal-track" role="progressbar"><div class="goal-fill"></div></div></div><div class="tile" style="margin-top:16px"><h3 id="views-goal-title">Droga do 500 000 wyświetleń</h3><p class="small">Łącznie na obu kanałach</p><p id="views-goal-label"></p><div id="views-goal-track" aria-label="Cel wyświetleń" aria-valuemax="500000" aria-valuemin="0" class="goal-track" role="progressbar"><div class="goal-fill"></div></div></div>
 <div id="porownanie-miasta" class="tile">
   <div class="pop-intro">
     <h3>Maślane Borsuki wielkości miasta</h3>
@@ -120,10 +114,6 @@
       <div class="pop-grid">
         <div><strong data-pop="subs"></strong><span>Subskrybenci Borsuka78</span></div>
         <div><strong data-pop="population"></strong><span>Mieszkańcy miasta</span></div>
-      </div>
-      <div aria-hidden="true">
-        <div class="pop-row"><span>Borsuk78</span><div class="pop-track"><div class="pop-fill" data-pop="subbar"></div></div></div>
-        <div class="pop-row"><span>Ludność miasta</span><div class="pop-track"><div class="pop-fill" data-pop="citybar"></div></div></div>
       </div>
       <p data-pop="difference"></p>
       <p data-pop="next" class="pop-next"></p>
@@ -238,13 +228,11 @@
     // Reads the same main-channel counter as the existing statistics and milestone.
     const n=parseCount(typeof BORSUK==='undefined'?null:BORSUK.suby);
     if(n===null){get('status').textContent='Brak aktualnych danych licznika subskrypcji.';get('status').hidden=false;get('content').hidden=true;return;}
-    const city=nearest(n),p=city[1],delta=n-p,scale=Math.max(n,p,1);
+    const city=nearest(n),p=city[1],delta=n-p;
     get('name').textContent=city[0];
     get('region').textContent='woj. '+city[2]+' • powiat: '+city[3];
     get('subs').textContent=fmt(n);
     get('population').textContent=fmt(p);
-    get('subbar').style.width=(n/scale*100)+'%';
-    get('citybar').style.width=(p/scale*100)+'%';
     const diff=Math.abs(delta);
     get('difference').textContent=delta===0?'Dokładnie tyle subskrybentów, ilu mieszkańców ma to miasto!':delta>0?'Społeczność jest większa od tego miasta o '+people(diff)+'.':'Do liczby mieszkańców tego miasta brakuje '+fmt(diff)+' subskrypcji.';
     const next=nextAbove(Math.max(p,n));
