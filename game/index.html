@@ -640,7 +640,7 @@ body.title-start481 #stage{container-type:inline-size}
 #endlessUpgrades482[hidden],body.endless-active482 #shop,body.endless-active482.game-full:not(.pirate-open481) main>div:has(>#pause) #shop{display:none!important;visibility:hidden!important;pointer-events:none!important}
 #endlessUpgrades482:not([hidden]){background:#3a3125;border:1px solid #d5ab58;color:#ffe9a8;white-space:nowrap;touch-action:manipulation}
 </style>
-<main><a href="https://borsuk78.github.io/">← Strona główna</a><h1>Borsuk78: The Game</h1><div id="installArea" style="margin:8px"><button id="installApp">Zainstaluj grę</button><small id="installHint" style="display:block" aria-live="polite"></small></div><small>Legenda zaginionych 6 zł • Powstanie Czosnkowego Imperium • 4.8.0 Beta 4</small><div id="hud"></div><small id="buildVersion" style="position:fixed;top:2px;right:5px;z-index:1000;pointer-events:none;color:#f5d477;font-size:10px">v4.8.0 Beta 4</small><button id="fullscreenGame" aria-pressed="false">⛶ Pełny ekran</button><div id="stage"><canvas id="c" width="1920" height="1008" aria-label="Platformówka Borsuk78"></canvas><div id="panel"></div></div><div id="controls"><div><button data-k="left">◀</button> <button data-k="right">▶</button></div><div><button data-k="dash" aria-label="Unik">»</button> <button data-k="jump" aria-label="Skok">↑</button> <button data-k="attack">⚔</button> <button data-k="fire" aria-label="Armata">🧈</button><button data-k="silk" aria-label="Rzuć pajęczą nić">🕸</button></div></div><div><button id="pause">Menu / pauza</button> <button id="shop">Sklep</button> <button id="endlessUpgrades482" hidden title="Ulepszenia wyłącznie w tym podejściu">Ulepszenia areny</button> <button id="inventory">🎒 Ekwipunek</button> <button id="badges">Odznaki</button> <button id="sound">Dźwięk: wł.</button></div><p id="notice" aria-live="polite"></p><section id="aboutGame" aria-labelledby="aboutGameTitle" style="max-width:760px;margin:28px auto 12px;text-align:left;line-height:1.6"><h2 id="aboutGameTitle">O grze Borsuk78: The Game</h2><p>Maślana to darmowa polska gra platformowa pixel art, w której walczysz z Czosnkowym Imperium. Kampania obejmuje 31 poziomów, walki z bossami, rozwój wyposażenia, wyprawy po Maślanych Morzach i sekretne krainy.</p><p>Graj w przeglądarce na komputerze lub telefonie, korzystając z klawiatury, sterowania dotykowego albo kontrolera. Grę można również zainstalować jako aplikację PWA.</p><p><a href="https://borsuk78.github.io/">Poznaj twórcę i społeczność Borsuk78</a>.</p></section></main><script src="/analytics.js"></script>
+<main><a href="https://borsuk78.github.io/">← Strona główna</a><h1>Borsuk78: The Game</h1><div id="installArea" style="margin:8px"><button id="installApp">Zainstaluj grę</button><small id="installHint" style="display:block" aria-live="polite"></small></div><small>Legenda zaginionych 6 zł • Powstanie Czosnkowego Imperium • 4.8.0</small><div id="hud"></div><small id="buildVersion" style="position:fixed;top:2px;right:5px;z-index:1000;pointer-events:none;color:#f5d477;font-size:10px">v4.8.0</small><button id="fullscreenGame" aria-pressed="false">⛶ Pełny ekran</button><div id="stage"><canvas id="c" width="1920" height="1008" aria-label="Platformówka Borsuk78"></canvas><div id="panel"></div></div><div id="controls"><div><button data-k="left">◀</button> <button data-k="right">▶</button></div><div><button data-k="dash" aria-label="Unik">»</button> <button data-k="jump" aria-label="Skok">↑</button> <button data-k="attack">⚔</button> <button data-k="fire" aria-label="Armata">🧈</button><button data-k="silk" aria-label="Rzuć pajęczą nić">🕸</button></div></div><div><button id="pause">Menu / pauza</button> <button id="shop">Sklep</button> <button id="endlessUpgrades482" hidden title="Ulepszenia wyłącznie w tym podejściu">Ulepszenia areny</button> <button id="inventory">🎒 Ekwipunek</button> <button id="badges">Odznaki</button> <button id="sound">Dźwięk: wł.</button></div><p id="notice" aria-live="polite"></p><section id="aboutGame" aria-labelledby="aboutGameTitle" style="max-width:760px;margin:28px auto 12px;text-align:left;line-height:1.6"><h2 id="aboutGameTitle">O grze Borsuk78: The Game</h2><p>Maślana to darmowa polska gra platformowa pixel art, w której walczysz z Czosnkowym Imperium. Kampania obejmuje 31 poziomów, walki z bossami, rozwój wyposażenia, wyprawy po Maślanych Morzach i sekretne krainy.</p><p>Graj w przeglądarce na komputerze lub telefonie, korzystając z klawiatury, sterowania dotykowego albo kontrolera. Grę można również zainstalować jako aplikację PWA.</p><p><a href="https://borsuk78.github.io/">Poznaj twórcę i społeczność Borsuk78</a>.</p></section></main><script src="/analytics.js"></script>
 <script>
 
 'use strict';const $=s=>document.querySelector(s),c=$('#c'),g=c.getContext('2d'),panel=$('#panel'),keys={},W=800,H=420;const stages=[['Maślana Polana','#375b58','#86a963','Witaj, Borsuku! Ktoś ukradł legendarne 6 zł. Ruszaj za śladami masła!'],['Jaskinia Bez Masła','#29263e','#8b79ae','Uważaj na kolce i latające czosnki. Ukryte masło czeka wysoko.'],['Lodowe Wzgórza','#33556e','#b6e0e7','Lód skrywa skarb. Nie daj się zamrozić!'],['Bagna Czosnku','#384b37','#9da54c','Czosnkowy strażnik pluje pociskami. Użyj uniku!'],['Maślana Kuźnia','#603b35','#e5a060','Kuźnia czosnkowej armii. Kup ulepszenia w sklepie.'],['Twierdza Zaginionej Monety','#382b48','#c5a16d','Czosnkowy generał strzeże drogi do skarbca.'],['Pustynia Grzanek','#785333','#f1c27a','Przeskakuj kolce i unikaj czosnkowych magów.'],['Las Ząbków','#294638','#87a96c','Latające ząbki patrolują las.'],['Kopalnia Masła','#514536','#f5d477','Zbierz zapasy przed oblężeniem.'],['Czosnkowa Cytadela','#49354e','#c5a5d6','Generał broni wejścia do pałacu.'],['Pałac Białego Ząbka','#39445b','#e6e1d4','Ostatnie zapasy przed królem.'],['Skarbiec 6 zł','#4b3038','#f5d477','Król Czosnku strzeże przejścia do katakumb!'],["Zapomniane Katakumby", "#343044", "#a99bb8", "Serca ukryte wysoko pomagają przetrwać."],["Wulkan Roztopionego Masła", "#843b2d", "#ffad54", "Przejdź po skalnych stopniach."],["Czosnkowe Laboratorium", "#254e50", "#75e0bd", "Uważaj na eksperymenty czosnków."],["Świątynia Masła", "#6d5835", "#ffe49a", "Strażnik świątyni nie odda klucza bez walki."],["Kraina Wiecznej Zimy", "#426b88", "#d8f6ff", "Szukaj serc na lodowych półkach."],["Podniebna Forteca", "#647ba4", "#e4d7ff", "Wspinaj się po bocznych stopniach."],["Otchłań Czosnku", "#39213e", "#e183b0", "Ostatnie zapasy przed finałem."],["Tron Maślanego Imperium", "#523b25", "#ffdf72", "Pokonaj cesarza i odzyskaj 6 zł!"],["Ruiny Maślanego Tronu","#443b36","#aa8d68","Unikaj spadających odłamków."],["Przeklęty Las","#203c32","#69ad79","Pnącza unieruchamiają bez obrażeń."],["Morze Roztopionego Masła","#773b22","#ffb54d","Wskakuj na platformy przed falami gorącego masła."],["Nekropolia Czosnków","#343044","#b7a4da","Duchy przywołuje wyłącznie Nekromanta."],["Kryształowe Jaskinie","#264b60","#73d9ef","Spadają sople; bezruch powoduje mróz."],["Mechaniczna Twierdza","#414954","#aab8c7","Ostrza przemierzają ziemię."],["Kraina Cieni","#28213e","#9978c5","Ciemność ogranicza widoczność."],["Piekielna Kuźnia","#633027","#f47b45","Ogień i boss Czosnkowy Kowal."],["Pęknięcie Rzeczywistości","#493354","#e890dc","Okresowo zanika grawitacja."],["Pałac Czosnkowego Cesarza","#51402c","#f5d477","Deszcz odłamków i Cesarz w sześciu fazach."]];const fresh=()=>({level:0,butter:0,hpUp:0,staminaUp:0,power:0,butterShieldLevel473:0,butterShieldActive473:0,butterShieldWait473:0,saveSchema:3,xp:0,rank:1,points:0,skills:{},loot:{},armor:"none",weapon:"classic",reputation:0,damageDone:0,broken:0,dashUp:0,ach:[],secrets:[],deaths:0,difficulty:'normal',won:false,ticks:0,kills:0,collected:0,picked:[],cannon:false,rate:0,damage:0,range:0,pierce:0,economy:0,blast:0,gear:[],skins:["classic"],skin:"classic",plus:0,chests:[],heartPicked:[],health:null,endurance:null});function profile465Copy(v){return JSON.parse(JSON.stringify(v))}
@@ -1000,7 +1000,7 @@ function difficultyName440(d){return ({easy:'Łatwy',normal:'Normalny',hard:'Tru
 function difficultyMenu440(){mode='difficulty';screen('Poziom trudności',hardcore?'HARDCORE • jedno serce, osobny zapis.':'Osobne wyposażenie i masło dla każdej trudności. Poziomy i statek są wspólne.',[...['easy','normal','hard','hell'].map(d=>[difficultyName440(d)+(s.difficulty===d?' ✓':''),()=>changeDifficulty465(d)]),[hardcore?'Wróć do zwykłej kampanii':'Włącz / kontynuuj Hardcore',()=>switchHardcore440(!hardcore)],['Wróć',menu]])}
 function switchHardcore440(on){if(dev||replay||challenge||training||voyage||village)return;if(!save())return;try{let key=on?'borsukHardcore440':'borsukGame05';let v=JSON.parse(localStorage.getItem(key)||'null');let ns={...fresh(),...(v||{})};let nc=Number(localStorage.getItem(on?'borsukHardcoreCompleted440':'borsukCompleted09'))||0;localStorage.setItem('borsukHardcoreActive440',on?'1':'0');hardcore=on;s=ns;if(!on){if(v)profile465Migrate(s);else s.profiles465={easy:profile465Extract(fresh())}}completed=Math.max(nc,s.level,s.won||s.plus>0?30:0);if(on)s.health=1;init();introPending=true;save();difficultyMenu440()}catch(e){notify('Nie udało się przełączyć zapisu.')}}
 function hardcoreDeath440(){let d=s.difficulty;voyage=null;village=null;travel421=null;completed=0;s=fresh();s.difficulty=d;s.health=1;Object.keys(keys).forEach(k=>keys[k]=false);try{localStorage.setItem('borsukHardcoreCompleted440','0')}catch{}init();introPending=true;save();mode='dead';screen('HARDCORE • koniec próby','Utracono jedyne życie. Zapis Hardcore został zresetowany. Zwykła kampania jest bez zmian.',[['Rozpocznij od poziomu 1',()=>{init();levelIntro()}],['Menu główne',menu]])}
-function menu(){if(titleActive481){titleScreen481();return;}if(endlessActive480()){endlessPause480();return;}if(mode==='menu')endlessGateAccess480=false;if(typeof piratePanel482!=='undefined'&&piratePanel482){pirateOpenPanel482('menu');return;}if(voyage){seaPause();return}if(village){villagePause();return}legacyMenu();if(mode!=='menu')return;frontMusic481=true;let buttons=[...panel.querySelectorAll('.group button')];let find=t=>buttons.find(b=>b.textContent.startsWith(t));let group=(title,names)=>()=>{if(hardcore&&title==='Tryby gry'){mode='submenu';screen(title,'Hardcore: kampania bez powtórek i trybów treningowych.',[['Wróć',menu]]);return}mode='submenu';screen(title,'Wybierz opcję',[...names.map(n=>find(n)).filter(Boolean).map(b=>[b.textContent,()=>b.click(),b.disabled]),['← Menu główne',menu]])};screen('Borsuk78: The Game','Maślana Ewolucja • 4.8.0 Beta 4',[['▶ Kontynuuj przygodę',()=>find('Kontynuuj').click()],['⌂ Maślana Wioska',enterVillage],['🏴‍☠️ Maślane Morza',seaMenu],['🧪 Tryb testowy Maślanych Mórz 🔒',pirateTestGate470],['∞ Tryb nieskończony • BETA 🔒',endlessGate480],['▤ Wybór poziomu',levelMenu,hardcore],['⚔ Tryby gry',group('Tryby gry',['Boss Rush','Arena','Codzienne','Trening','Sekretne','Strażnik'])],['◆ Rozwój postaci',group('Rozwój postaci',['Rozwój RPG','Skórki'])],['▣ Kolekcje',group('Kolekcje',['Scenki','Maślane muzeum','Odznaki','Bestiariusz','📖'])],['Poziom trudności • '+difficultyName440(s.difficulty)+(hardcore?' • HARDCORE':''),difficultyMenu440],['⚔ Umiejętności bojowe',combatMenu450],['Rozbudowana walka: '+(combatEnabled450()?'WŁ.':'WYŁ.')+' (zalecana na komputerze)',()=>{localStorage.setItem('combat450',combatEnabled450()?'off':'on');menu()}],['🎮 Tryb kontrolera',padHub462],['⚙ Ustawienia',()=>find('Ustawienia').click()],['Kod specjalny',()=>find('Kod specjalny').click(),hardcore],['Informacje prawne',legalMenu444],['← Wyjdź do ekranu startowego',returnToTitle481]]);panel.classList.add('village-title');let info=document.createElement('small');info.className='save-card';info.textContent='KRAINA '+(s.level+1)+'/31 • RPG '+s.rank+' • 🧈 '+s.butter;panel.append(info);let copyright=document.createElement('small');copyright.textContent='© 2026 Borsuk78 – Maślana Ewolucja. Wszelkie prawa zastrzeżone.';panel.append(copyright)}
+function menu(){if(titleActive481){titleScreen481();return;}if(endlessActive480()){endlessPause480();return;}if(typeof piratePanel482!=='undefined'&&piratePanel482){pirateOpenPanel482('menu');return;}if(voyage){seaPause();return}if(village){villagePause();return}legacyMenu();if(mode!=='menu')return;frontMusic481=true;let buttons=[...panel.querySelectorAll('.group button')];let find=t=>buttons.find(b=>b.textContent.startsWith(t));let group=(title,names)=>()=>{if(hardcore&&title==='Tryby gry'){mode='submenu';screen(title,'Hardcore: kampania bez powtórek i trybów treningowych.',[['Wróć',menu]]);return}mode='submenu';screen(title,'Wybierz opcję',[...names.map(n=>find(n)).filter(Boolean).map(b=>[b.textContent,()=>b.click(),b.disabled]),['← Menu główne',menu]])};screen('Borsuk78: The Game','Maślana Ewolucja • 4.8.0',[['▶ Kontynuuj przygodę',()=>find('Kontynuuj').click()],['⌂ Maślana Wioska',enterVillage],['🏴‍☠️ Maślane Morza',seaMenu],['🧪 Tryb testowy Maślanych Mórz 🔒',pirateTestGate470],['∞ Tryb nieskończony',endlessLobby480],['▤ Wybór poziomu',levelMenu,hardcore],['⚔ Tryby gry',group('Tryby gry',['Boss Rush','Arena','Codzienne','Trening','Sekretne','Strażnik'])],['◆ Rozwój postaci',group('Rozwój postaci',['Rozwój RPG','Skórki'])],['▣ Kolekcje',group('Kolekcje',['Scenki','Maślane muzeum','Odznaki','Bestiariusz','📖'])],['Poziom trudności • '+difficultyName440(s.difficulty)+(hardcore?' • HARDCORE':''),difficultyMenu440],['⚔ Umiejętności bojowe',combatMenu450],['Rozbudowana walka: '+(combatEnabled450()?'WŁ.':'WYŁ.')+' (zalecana na komputerze)',()=>{localStorage.setItem('combat450',combatEnabled450()?'off':'on');menu()}],['🎮 Tryb kontrolera',padHub462],['⚙ Ustawienia',()=>find('Ustawienia').click()],['Kod specjalny',()=>find('Kod specjalny').click(),hardcore],['Informacje prawne',legalMenu444],['← Wyjdź do ekranu startowego',returnToTitle481]]);panel.classList.add('village-title');let info=document.createElement('small');info.className='save-card';info.textContent='KRAINA '+(s.level+1)+'/31 • RPG '+s.rank+' • 🧈 '+s.butter;panel.append(info);let copyright=document.createElement('small');copyright.textContent='© 2026 Borsuk78 – Maślana Ewolucja. Wszelkie prawa zastrzeżone.';panel.append(copyright)}
 function legalMenu444(){mode='submenu';screen('Informacje prawne','© 2026 Borsuk78 – Maślana Ewolucja. Wszelkie prawa zastrzeżone.',[['← Menu główne',menu]]);let text=document.createElement('p');text.style.cssText='max-width:680px;text-align:left;font-size:12px;line-height:1.45';text.textContent='Gra jest udostępniana bezpłatnie do osobistej rozgrywki. Kopiowanie techniczne niezbędne do uruchomienia gry, w tym zapis offline, jest dozwolone. Bez zgody uprawnionego nie wolno rozpowszechniać, publikować kopii, sprzedawać ani modyfikować i rozpowszechniać chronionych elementów gry. Dozwolone jest publikowanie nagrań rozgrywki, transmisji i zrzutów ekranu. Postanowienia nie ograniczają uprawnień wynikających z prawa, w tym dozwolonego użytku i ustawowych wyjątków dotyczących programów komputerowych. Ochrona dotyczy elementów, do których Borsuk78 posiada prawa; elementy osób trzecich podlegają ich własnym zasadom. Gra powstała z pomocą AI. Kontakt: kontakt.borsuk78@gmail.com.';panel.insertBefore(text,panel.querySelector('.group'));panel.style.removeProperty('justify-content');panel.scrollTop=0;}
 function enterVillage(){if(dev||replay||challenge||village)return;save();villageData();village={x:100,dir:1,inside:null,t:0,from:mode};villageResume()}
 function villageResume(){mode='village';panel.hidden=true;Object.keys(keys).forEach(k=>keys[k]=false)}
@@ -1183,7 +1183,7 @@ function pirateLabPanel515(title,desc,build,back=pirateLabMenu515){
 }
 function pirateLabMenu515(){
  if(!pirateLabReady515())return false;const d=pirateState473;
- return pirateLabPanel515('Laboratorium Maślanych Mórz', '4.8.0 Beta 4 • WYŁĄCZNIE ZAPIS TESTOWY • '+pirateDifficulty494().name+' • 🧈 '+s.butter+' • '+d.coins+' monet • '+(pirateLabProtect515()?'Ochrona testowa':'Naturalne obrażenia')+' • '+(pirateLabFree515()?'Darmowe zakupy':'Normalne ceny'),(body,btn)=>{
+ return pirateLabPanel515('Laboratorium Maślanych Mórz', '4.8.0 • WYŁĄCZNIE ZAPIS TESTOWY • '+pirateDifficulty494().name+' • 🧈 '+s.butter+' • '+d.coins+' monet • '+(pirateLabProtect515()?'Ochrona testowa':'Naturalne obrażenia')+' • '+(pirateLabFree515()?'Darmowe zakupy':'Normalne ceny'),(body,btn)=>{
   const categories=[
    ['🧭 Eksploracja i pogoda','Mapa, mgła, prądy, dzień/noc, miny, odkrycia',pirateLabExplore515],
    ['⚓ Porty i ekonomia','90 portów, wszystkie stoiska, ceny i zasoby',pirateLabPorts515],
@@ -1410,7 +1410,7 @@ function pirateLabDiagnostics515(){
   btn('Test powiadomienia o osiągnięciu',()=>pirateAchToast508('Test powiadomienia','Przykładowe osiągnięcie — nie zostanie zapisane'));
   btn('Raport stanu • skopiuj',()=>pirateLabPanel515('Raport techniczny','Zaznacz i skopiuj dane. Dodaj opis problemu i nagranie.',(body,btn)=>{
    const report=document.createElement('textarea');report.className='labReport515';report.readOnly=true;
-   report.value=['4.8.0 Beta 4','Tryb testowy','Trudność '+pirateDifficulty494().name,'Pozycja '+(piratePos470.x+1)+','+(piratePos470.y+1),'Pogoda '+pirateState473.weather,'Ekran '+(typeof innerWidth==='number'?innerWidth:0)+' × '+(typeof innerHeight==='number'?innerHeight:0),'FPS '+(pirateLabFps515?.textContent||'nieaktywny'),'Przeglądarka '+(typeof navigator!=='undefined'?navigator.userAgent:''),'Opis błędu: '].join('\n');body.append(report);
+   report.value=['4.8.0','Tryb testowy','Trudność '+pirateDifficulty494().name,'Pozycja '+(piratePos470.x+1)+','+(piratePos470.y+1),'Pogoda '+pirateState473.weather,'Ekran '+(typeof innerWidth==='number'?innerWidth:0)+' × '+(typeof innerHeight==='number'?innerHeight:0),'FPS '+(pirateLabFps515?.textContent||'nieaktywny'),'Przeglądarka '+(typeof navigator!=='undefined'?navigator.userAgent:''),'Opis błędu: '].join('\n');body.append(report);
    btn('Kopiuj raport',()=>{if(typeof navigator!=='undefined'&&navigator.clipboard?.writeText)navigator.clipboard.writeText(report.value).catch(()=>{report.focus();report.select();});else{report.focus();report.select();}});
   },pirateLabDiagnostics515));
  });
@@ -10881,7 +10881,7 @@ function islandTileCached509(q,a,p){
 }
 
 
-// 4.8.0 Beta 4 — optional folklore-based encounter. No campaign or island IDs are changed.
+// 4.8.0 — optional folklore-based encounter. No campaign or island IDs are changed.
 const davyHP4701=Object.freeze({captain:4500,kraken:3600});
 function davyProgress568(){
  const x=pirateExtra495();if(!x.davy568||typeof x.davy568!=='object'||Array.isArray(x.davy568))x.davy568={wins:0};
@@ -11306,8 +11306,7 @@ function davyCinema568(q,a,t){
 
 
 
-// 4.8.0 Beta 4 — independent, password-gated land survival campaign.
-var endlessGateAccess480=false;
+// 4.8.0 — public, independent land survival mode.
 var krakenCache480;
 function krakenUnlocked480(){
  if(challenge?.kind==='endless480')return !!challenge.kraken;
@@ -11331,44 +11330,25 @@ function endlessRecords480(){
 }
 function endlessBest480(d){const a=endlessRecords480()[d];return a&&Number.isFinite(a.waves)?Math.max(0,Math.floor(a.waves)):0;}
 function endlessRecord480(){
- const a=challenge;if(!endlessActive480()||a.practice||!a.cleared)return false;
+ const a=challenge;if(!endlessActive480()||!a.cleared)return false;
  const records=endlessRecords480(),old=records[a.difficulty]||{};
  if((old.waves||0)>=a.cleared)return false;
  records[a.difficulty]={waves:a.cleared,kills:s.kills||0,seconds:Math.floor(s.ticks/60),butter:s.butter,date:new Date().toISOString()};
  try{localStorage.setItem(endlessRecordKey480(),JSON.stringify(records));a.record=true;a.recordError=false;return true;}catch{a.recordError=true;return false;}
 }
-function endlessGate480(){
- if(endlessActive480()||pirateOverlay470||replay||training||dev||voyage||village)return;
- endlessGateAccess480=false;mode='submenu';
- let input,msg;
- const submit=()=>{
-  if(input.value.trim()!=='MASLO-7848-927'){input.value='';msg.textContent='Nieprawidłowy kod.';input.focus();return;}
-  endlessGateAccess480=true;endlessLobby480();
- };
- screen('Tryb nieskończony • beta 🔒','Lądowa próba przetrwania. Dostęp wyłącznie dla testerów. Zapis kampanii nie jest modyfikowany.',[['Odblokuj testy',submit],['← Menu główne',menu]]);
- input=document.createElement('input');input.type='password';input.placeholder='Hasło do bety';input.autocomplete='off';input.setAttribute('aria-label','Hasło trybu nieskończonego');input.style.cssText='max-width:90%;padding:12px;font-size:16px;border:1px solid #d5ad60;border-radius:8px;background:#172031;color:#fff;';
- msg=document.createElement('p');msg.setAttribute('aria-live','polite');msg.style.color='#ffb7a4';
- input.addEventListener('keydown',e=>{e.stopPropagation();if(e.key==='Enter'){e.preventDefault();submit();}});input.addEventListener('keyup',e=>e.stopPropagation());
- panel.insertBefore(input,panel.querySelector('.group'));panel.insertBefore(msg,panel.querySelector('.group'));
-}
 function endlessLobby480(){
- if(!endlessGateAccess480){endlessGate480();return;}
+ if(titleActive481||endlessActive480()||pirateAccess470||pirateOverlay470||replay||training||dev||voyage||village)return;
  mode='submenu';
- screen('∞ Tryb nieskończony','Endless Update 4.8.0 • BETA 4. Start od równych szans. Miniboss co 5 fal, boss co 10. Ulepszenia tylko na czas podejścia. Rekordy są osobne dla każdej trudności.',[
+ screen('∞ Tryb nieskończony','Endless Update 4.8.0. Start od równych szans. Miniboss co 5 fal, boss co 10. Ulepszenia tylko na czas podejścia. Rekordy są osobne dla każdej trudności.',[
   ...['easy','normal','hard','hell'].map(d=>[difficultyName440(d)+' • rekord: '+endlessBest480(d)+' fal',()=>endlessStart480(d)]),
-  ['Laboratorium fal (bez rekordu)',endlessLab480],['← Menu główne',()=>{endlessGateAccess480=false;menu()}]
+  ['← Menu główne',menu]
  ]);
 }
-function endlessLab480(){
- if(!endlessGateAccess480){endlessGate480();return;}
- mode='submenu';screen('Laboratorium fal','Szybkie testy minibossa, bossa i późniejszych przeciwników. Wyniki nie zmieniają rekordów.',[
- ...[5,10,20,50].map(w=>['Test fali '+w,()=>endlessStart480(s.difficulty,w)]),['← Tryb nieskończony',endlessLobby480]]);
-}
-function endlessStart480(d,start=1){
- if(!endlessGateAccess480||challenge||replay||training||dev||pirateAccess470||pirateOverlay470||voyage||village||!['easy','normal','hard','hell'].includes(d))return;
+function endlessStart480(d){
+ if(titleActive481||challenge||replay||training||dev||pirateAccess470||pirateOverlay470||voyage||village||!['easy','normal','hard','hell'].includes(d))return;
  const original=JSON.stringify(s),kraken=krakenUnlocked480(),skin=s.skin||'classic';
- replay=original;challenge={kind:'endless480',wave:start,start,cleared:0,day:0,difficulty:d,practice:start!==1,kraken,record:false,phase:'transition',countdown:70};
- s=fresh();s.difficulty=d;s.skin=skin;s.skins=[...new Set(['classic',skin])];s.power=Math.min(24,3+Math.floor((start-1)/5)*3);s.staminaUp=1+Math.min(3,Math.floor(start/15));s.cannon=true;s.butter=65+Math.max(0,start-1)*3;s.butterShieldLevel473=1;s.hpUp=Math.min(3,Math.floor(start/10));s.health=null;s.endurance=null;
+ replay=original;challenge={kind:'endless480',wave:1,cleared:0,day:0,difficulty:d,kraken,record:false,phase:'transition',countdown:70};
+ s=fresh();s.difficulty=d;s.skin=skin;s.skins=[...new Set(['classic',skin])];s.power=3;s.staminaUp=1;s.cannon=true;s.butter=65;s.butterShieldLevel473=1;s.hpUp=0;s.health=null;s.endurance=null;
  challenge.upgrades482=Object.fromEntries(endlessShopDefs481().map(d=>[d.id,endlessReadLevel482(d.id)]));
  endlessUI482();endlessStage480();
 }
@@ -11432,8 +11412,8 @@ function endlessFinish480(dead){
  const a=challenge;if(!endlessActive480())return;
  endlessRecord480();const kills=s.kills||0,seconds=Math.floor(s.ticks/60),butter=s.butter,original=JSON.parse(replay);
  challenge=null;replay=null;s=original;endlessUI482();init();mode='result';
- screen(dead?'Koniec podejścia':'Podejście zakończone','Ukończone fale: '+a.cleared+' • osiągnięta fala: '+a.wave+' • pokonani: '+kills+' • czas: '+Math.floor(seconds/60)+'m '+seconds%60+'s • masło: '+butter+' • '+(a.practice?'test laboratoryjny, bez rekordu':a.recordError?'nie udało się zapisać rekordu':a.record?'nowy rekord!':'rekord: '+endlessBest480(a.difficulty)+' fal'),[
- ['Zagraj ponownie',()=>endlessStart480(a.difficulty,a.start)],['Tryb nieskończony',endlessLobby480],['← Menu główne',()=>{endlessGateAccess480=false;menu()}]]);
+ screen(dead?'Koniec podejścia':'Podejście zakończone','Ukończone fale: '+a.cleared+' • osiągnięta fala: '+a.wave+' • pokonani: '+kills+' • czas: '+Math.floor(seconds/60)+'m '+seconds%60+'s • masło: '+butter+' • '+(a.recordError?'nie udało się zapisać rekordu':a.record?'nowy rekord!':'rekord: '+endlessBest480(a.difficulty)+' fal'),[
+ ['Zagraj ponownie',()=>endlessStart480(a.difficulty)],['Tryb nieskończony',endlessLobby480],['← Menu główne',menu]]);
 }
 function endlessTick480(){
  if(!endlessActive480()||mode!=='endless-transition')return false;
@@ -11451,7 +11431,7 @@ function endlessBanner480(){
 }
 
 
-// 4.8.0 Beta 4 — live, isolated survival shop and explicit start/audio UX.
+// 4.8.0 — live, isolated survival shop and explicit start/audio UX.
 var titleActive481=true,frontMusic481=false,menuGain481=null,menuGainContext481=null,menuFade481=null;
 function menuAudioBus481(){
  if(!audio)return null;
@@ -11490,7 +11470,7 @@ function menuAudioTick481(){
  if(want)menuMusic457();
 }
 function titleScreen481(){
- titleActive481=true;frontMusic481=false;endlessGateAccess480=false;
+ titleActive481=true;frontMusic481=false;
  document.body.classList.add('title-start481');mode='title-start481';
  Object.keys(keys).forEach(k=>keys[k]=false);menuFadeTo481(false);
  screen('Maślana Ewolucja','Legenda zaginionych 6 zł',[
@@ -11644,7 +11624,7 @@ function endlessReward481(){
  ['Kontynuuj bez nagrody',choose('continue')],['Zakończ podejście',()=>endlessFinish480(false)]]);
 }
 
-// 4.8.0 Beta 4 — cinematic title screen, using the actual campaign and sea sprites.
+// 4.8.0 — cinematic title screen, using the actual campaign and sea sprites.
 // All scene geometry is independent of the save, physics, and gameplay camera.
 var titleLandscapeCache482=null,titleMotionQuery482=null;
 function titleHash482(n){return ((Math.sin(n*127.1+311.7)*43758.5453)%1+1)%1;}
