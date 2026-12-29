@@ -5,7 +5,7 @@ const BORSUK = {
   live: 123,
   wyswietlenia: 445552,
   rekord: 31,
-  data: '28 grudnia 2026',
+  data: '29 grudnia 2026',
   historia: [
     ['Lipiec 2026',1100,80],
     ['Sierpień 2026',1290,82],
