@@ -1,7 +1,7 @@
 
 // ===== AKTUALIZUJ STATYSTYKI TUTAJ =====
 const BORSUK = {
-  suby: 2139,
+  suby: 2140,
   live: 124,
   wyswietlenia: 445552,
   rekord: 31,
