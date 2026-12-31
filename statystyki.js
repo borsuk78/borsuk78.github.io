@@ -11,7 +11,8 @@ const BORSUK = {
     ['Sierpień 2026',1290,82],
     ['Wrzesień 2026',1450,83],
     ['Październik 2026',1700,86],
-    ['Listopad 2026',1890,111]
+    ['Listopad 2026',1890,111],
+    ['Grudzień 2026',2169,124]
   ]
 };
 // Przed zmianą miesiąca możesz dopisać poprzedni wynik do historii.
